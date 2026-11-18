@@ -262,9 +262,11 @@ document.documentElement.dataset.theme=t;}})();</script>
 <body>
 <div class="topbar"><div class="wrap">
 <a class="brand" href="{rel}index.html"><span class="brand-dot" aria-hidden="true"></span>MCP Health Index</a>
-<button id="theme-toggle" type="button" aria-label="Switch color theme" title="Switch theme">
-<svg class="ic-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
-<svg class="ic-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg>
+<button id="theme-toggle" type="button" aria-label="Switch color theme" title="Switch theme" aria-pressed="false">
+<span class="knob" aria-hidden="true">
+<svg class="i-sun" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+<svg class="i-moon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg>
+</span>
 </button>
 </div></div>
 {body}
@@ -868,15 +870,26 @@ var reduced=false;
 try{ reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches; }catch(e){}
 root.classList.add("js");
 
-/* theme toggle: 150ms surface transition, persisted, respects prefers-color-scheme */
+/* theme toggle: pill switch (sun/moon knob) + View Transition cross-fade,
+ * persisted, respects prefers-color-scheme */
 var btn=d.getElementById("theme-toggle");
-if(btn){ btn.addEventListener("click",function(){
-  var cur=root.getAttribute("data-theme")==="light"?"dark":"light";
-  root.classList.add("theming");
-  root.setAttribute("data-theme",cur);
-  try{ localStorage.setItem("mcphi-theme",cur); }catch(e){}
-  setTimeout(function(){ root.classList.remove("theming"); },180);
-});}
+if(btn){
+  var knob=btn.querySelector(".knob");
+  var syncBtn=function(){
+    var dark=root.getAttribute("data-theme")==="dark";
+    if(knob){
+      btn.setAttribute("aria-pressed",dark?"true":"false");
+      btn.setAttribute("aria-label",dark?"Switch to light mode":"Switch to dark mode");
+    }
+  };
+  syncBtn();
+  btn.addEventListener("click",function(){
+    var next=root.getAttribute("data-theme")==="light"?"dark":"light";
+    var apply=function(){ root.setAttribute("data-theme",next); syncBtn(); };
+    try{ if(d.startViewTransition&&!reduced){ d.startViewTransition(apply); } else { apply(); } }catch(e){ apply(); }
+    try{ localStorage.setItem("mcphi-theme",next); }catch(e){}
+  });
+}
 
 function onView(el,fn){
   if(reduced||!("IntersectionObserver" in window)){ fn(); return; }
@@ -991,11 +1004,18 @@ main.wrap{padding-top:34px;padding-bottom:56px}
 .brand{display:flex;align-items:center;gap:9px;color:var(--ink);font:600 15px var(--font-head);letter-spacing:-.01em}
 .brand:hover{text-decoration:none}
 .brand-dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px rgba(138,180,255,.15)}
-#theme-toggle{display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:9px;border:1px solid var(--border);background:var(--card);color:var(--muted);cursor:pointer;transition:border-color .15s ease,color .15s ease,transform .15s ease}
-#theme-toggle:hover{border-color:var(--border2);color:var(--ink);transform:translateY(-1px)}
-[data-theme="light"] .ic-sun{display:none}
-.ic-moon{display:none}
-[data-theme="light"] .ic-moon{display:block}
+/* pill theme switch (family design language): 44x24 track, sliding knob */
+#theme-toggle{position:relative;display:inline-flex;align-items:center;justify-content:center;width:44px;height:24px;padding:0;border:1px solid var(--border);border-radius:999px;background:color-mix(in srgb,var(--ink) 7%,transparent);box-shadow:inset 0 1px 2px rgba(15,23,42,.2);color:transparent;font-size:0;cursor:pointer;overflow:hidden;flex:0 0 auto;transition:background-color .25s ease,border-color .15s ease}
+#theme-toggle:hover{border-color:color-mix(in srgb,var(--accent) 45%,var(--border))}
+#theme-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#theme-toggle .knob{position:absolute;top:2px;left:2px;width:18px;height:18px;border-radius:999px;background:#fff;box-shadow:0 1px 2px rgba(15,23,42,.25);display:grid;place-items:center;transition:transform .2s cubic-bezier(.4,0,.2,1)}
+[data-theme="dark"] #theme-toggle .knob{background:#f1f5f9}
+#theme-toggle[aria-pressed="true"] .knob{transform:translateX(20px)}
+#theme-toggle .knob svg{position:absolute;inset:0;margin:auto;transition:opacity .2s ease}
+#theme-toggle .i-sun{color:#f59e0b}
+#theme-toggle .i-moon{color:#94a3b8;opacity:0}
+#theme-toggle[aria-pressed="true"] .i-sun{opacity:0}
+#theme-toggle[aria-pressed="true"] .i-moon{opacity:1}
 
 /* hero */
 .hero{padding:52px 0 44px}
@@ -1138,11 +1158,11 @@ details p code{color:var(--ink)}
 .js [data-reveal]{opacity:0;transform:translateY(12px)}
 .js [data-reveal].in{opacity:1;transform:none;transition:opacity .5s ease-out,transform .5s ease-out}
 
-/* theme switch: short transitions on the big surfaces ONLY (applied while switching).
- * Never `.theming *` here: the results table has hundreds of rows and a universal
- * transition forces tens of thousands of simultaneous interpolations per click. */
-.theming, .theming body, .theming .topbar, .theming .hero, .theming .card,
-.theming .callout, .theming footer {transition:background-color .15s ease, color .15s ease, border-color .15s ease !important}
+/* theme switch: compositor-driven cross-fade via the View Transitions API
+ * (Chrome/Brave/Edge). No per-element transitions — those janked on the
+ * 268-row table. Firefox/Safari without support switch instantly. */
+::view-transition-old(root),::view-transition-new(root){animation-duration:.28s;animation-timing-function:ease}
+@media (prefers-reduced-motion: reduce){::view-transition-old(root),::view-transition-new(root){animation:none !important}}
 
 /* reduced motion: ALL animation off — non-negotiable (design-language.md §5) */
 @media (prefers-reduced-motion: reduce){
