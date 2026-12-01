@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Live smoke-test report for MCP server ai.zils/zils: UNTESTED.">
+<meta name="description" content="Live smoke-test report for MCP server ai.zils/zils: FAIL.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fd">
 <meta property="og:title" content="MCP Health Index — Zils">
-<meta property="og:description" content="Live smoke-test report for MCP server ai.zils/zils: UNTESTED.">
+<meta property="og:description" content="Live smoke-test report for MCP server ai.zils/zils: FAIL.">
 <meta property="og:image" content="https://itsxwang.github.io/mcp-health/og/ai.zils-zils.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MCP Health Index — Zils">
-<meta name="twitter:description" content="Live smoke-test report for MCP server ai.zils/zils: UNTESTED.">
+<meta name="twitter:description" content="Live smoke-test report for MCP server ai.zils/zils: FAIL.">
 <meta name="twitter:image" content="https://itsxwang.github.io/mcp-health/og/ai.zils-zils.png">
 <title>MCP Health Index — Zils</title>
 <link rel="preload" href="../fonts/spacegrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,22 +37,31 @@ document.documentElement.dataset.theme=t;})();</script>
 <header class="hero"><div class="wrap">
 <p class="eyebrow">smoke-test report</p>
 <div class="verdict">
-<div class="verdict-chip v-untested"><span>UNTESTED</span></div>
+<div class="verdict-chip v-fail"><span>FAIL</span></div>
 <div class="verdict-meta">
 <h1>Zils</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>–</code>
-<span class="dotsep">·</span> not yet tested (queued)</p>
+<p class="tagline"><span class="mute">stage:</span> <code>handshake</code>
+<span class="dotsep">·</span> last tested <strong>2026-12-01</strong> · full run took 5.91s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.zils-zils.svg" alt="badge" width="208" height="20">
 </div>
 </div></header>
 <main class="wrap">
-<div class="card" data-reveal><p class="subnote">No error output was captured for this run.</p></div>
+<div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>captured error — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl err">handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</span></pre>
+</div><div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>harness errors — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl err">handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</span></pre>
+</div><div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl mut">Setting up Zils CLI dependencies (first use only)...</span><span class="tl mut">The virtual environment was not created successfully because ensurepip is not</span><span class="tl mut">available.  On Debian/Ubuntu systems, you need to install the python3-venv</span><span class="tl mut">package using the following command.</span><span class="tl mut">    apt install python3.14-venv</span><span class="tl mut">You may need to use sudo with that command.  After installing the python3-venv</span><span class="tl mut">package, recreate your virtual environment.</span><span class="tl mut">Failing command: /tmp/opencode/mcphi-runs/mcphi-run-924r2hdy/.cache/zils/cli/0.4.22-38c21faabe95272f-py3.14/runtime/bin/python3</span><span class="tl err">Zils setup failed: /usr/bin/python3 cannot create a virtual environment (python3 -m venv failed). On Debian or Ubuntu run: sudo apt install python3-venv (or python3.X-venv for your Python), then retry. Check Python&#x27;s venv/pip installation and network, then retry.</span></pre>
+</div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>❌</td><td>–</td><td></td></tr></tbody></table>
-<p>Launch argv: <code></code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>4.57s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>❌</td><td>–</td><td>handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-924r2hdy/node_modules/@zils/cli/bin/zils.cjs</code>
 </p>
 </div>
 <div class="card" data-reveal>
@@ -97,7 +106,7 @@ run, or email <a href="mailto:xion.dev7@gmail.com">xion.dev7@gmail.com</a>.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-11-18 08:51 UTC</p>
+generated 2026-12-01 08:50 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

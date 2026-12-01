@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Live smoke-test report for MCP server ai.shiwake/mcp: UNTESTED.">
+<meta name="description" content="Live smoke-test report for MCP server ai.shiwake/mcp: PARTIAL, 9 tools.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fd">
 <meta property="og:title" content="MCP Health Index — ISZ Shiwake AI (Japanese tax &amp; accounting)">
-<meta property="og:description" content="Live smoke-test report for MCP server ai.shiwake/mcp: UNTESTED.">
+<meta property="og:description" content="Live smoke-test report for MCP server ai.shiwake/mcp: PARTIAL, 9 tools.">
 <meta property="og:image" content="https://itsxwang.github.io/mcp-health/og/ai.shiwake-mcp.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MCP Health Index — ISZ Shiwake AI (Japanese tax &amp; accounting)">
-<meta name="twitter:description" content="Live smoke-test report for MCP server ai.shiwake/mcp: UNTESTED.">
+<meta name="twitter:description" content="Live smoke-test report for MCP server ai.shiwake/mcp: PARTIAL, 9 tools.">
 <meta name="twitter:image" content="https://itsxwang.github.io/mcp-health/og/ai.shiwake-mcp.png">
 <title>MCP Health Index — ISZ Shiwake AI (Japanese tax &amp; accounting)</title>
 <link rel="preload" href="../fonts/spacegrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,11 +37,11 @@ document.documentElement.dataset.theme=t;})();</script>
 <header class="hero"><div class="wrap">
 <p class="eyebrow">smoke-test report</p>
 <div class="verdict">
-<div class="verdict-chip v-untested"><span>UNTESTED</span></div>
+<div class="verdict-chip v-partial"><span>PARTIAL</span></div>
 <div class="verdict-meta">
 <h1>ISZ Shiwake AI (Japanese tax &amp; accounting)</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>–</code>
-<span class="dotsep">·</span> not yet tested (queued)</p>
+<p class="tagline"><span class="mute">stage:</span> <code>list_tools</code>
+<span class="dotsep">·</span> last tested <strong>2026-12-01</strong> · full run took 7.78s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.shiwake-mcp.svg" alt="badge" width="208" height="20">
 </div>
@@ -51,13 +51,13 @@ document.documentElement.dataset.theme=t;})();</script>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>❌</td><td>–</td><td></td></tr></tbody></table>
-<p>Launch argv: <code></code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>5.45s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>1.93s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.14s</td><td></td></tr><tr><td><code>list_resources</code></td><td>❌</td><td>–</td><td>MCPError: Method not found</td></tr><tr><td><code>call</code></td><td>⏭</td><td>–</td><td>tool= args={} — no read-only-looking tool name found; call skipped by policy</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-c9bf6xxx/node_modules/shiwake-ai-mcp/dist/index.js</code>
 </p>
 </div>
 <div class="card" data-reveal>
-<h3>Tools <span class="num">(0)</span></h3>
-<p class="subnote">none listed</p>
+<h3>Tools <span class="num">(9)</span></h3>
+<table class="tools"><thead><tr><th>name</th><th>description</th><th>required args</th></tr></thead><tbody><tr><td><code>nencho_kanpu_shisan</code></td><td>年末調整の還付額（超過額）・追加徴収額（不足額）を試算します。令和8年分（2026年分）が既定で、令和7年分も計算できます。給与の収入金額・社会保険料・源泉徴収済みの税額と、配偶者・扶養親族・障害者・寡婦／ひとり親・勤労学生・生命保険料控除・地震保険料控除・小規模企業共済等掛金・住宅ローン控除・特定</td><td><code></code></td></tr><tr><td><code>kanjo_kamoku_kensaku</code></td><td>取引の内容（例: タクシー代、ChatGPT の利用料、パソコンの購入、取引先との会食）から、使う勘定科目と仕訳例を探します。主な科目と条件によって使う別の科目、借方・貸方の仕訳例（金額・摘要つき）、消費税の税区分、要確認の点（金額・用途・相手で科目が変わるところ）、国税庁などの根拠を返します。日本</td><td><code></code></td></tr><tr><td><code>invoice_toroku_bango_check</code></td><td>適格請求書発行事業者の登録番号（T＋13桁）を確認します。全角・ハイフン・空白を取り除いて正規化し、形式（T＋数字13桁）と、法人番号のチェックディジット（国税庁の算式）が合うかを検算します。請求書・領収書から読み取った番号の読み違いを見つけるのに使えます。あわせて、国税庁が公表している適格請求書発</td><td><code></code></td></tr><tr><td><code>shohizei_hoshiki_hikaku</code></td><td>同じ売上・仕入で、消費税の納付税額（国税＋地方消費税）を一般課税（本則課税）・簡易課税・2割特例・3割特例の4つの方式で計算して並べ、使える方式の中で最も少ないものを示します。申告書と同じ端数処理（課税標準額は千円未満切捨て、納付税額は百円未満切捨て）。一般課税の仕入税額は、積上げ計算（インボイスの</td><td><code></code></td></tr><tr><td><code>gensen_kyuyo_zeigaku</code></td><td>毎月の給与から天引きする所得税（源泉徴収税額。復興特別所得税を含む）を、国税庁「給与所得の源泉徴収税額表（月額表）」で求めます。令和7年分〜令和9年分に対応し、支給日で年分を決めます。入力は、その月の「社会保険料等控除後の給与等の金額」（総支給額 − 非課税の通勤手当 − 社会保険料）と扶養親族等の</td><td><code></code></td></tr><tr><td><code>furusato_nozei_jogen</code></td><td>ふるさと納税で、自己負担が2,000円で済む寄附額の上限（控除上限額の目安）を計算します。令和8年（2026年）中の寄附が対象で、令和8年分の所得税と令和9年度の住民税で計算します。給与の年収（または事業所得など）・社会保険料・配偶者・扶養親族・iDeCo・生命保険料・地震保険料・医療費控除から、住</td><td><code></code></td></tr><tr><td><code>entaizei_keisan</code></td><td>国税（所得税・法人税・消費税など）を期限までに納めなかったときの延滞税を計算します。本税の額・法定納期限・納付した日から、納期限の翌日から2か月以内の低い割合と、2か月を過ぎた後の高い割合を、年ごとの割合（延滞税特例基準割合。平成26年〜令和8年）で区切って計算し、期間ごとの内訳を返します。期限内申</td><td><code></code></td></tr><tr><td><code>genka_shokyaku_keisan</code></td><td>固定資産の減価償却費を、取得価額・耐用年数・償却方法（定額法／200%定率法）・事業の用に供した日・決算月から計算し、償却が終わるまでの各事業年度の償却額と期末帳簿価額（備忘価額1円まで）を返します。平成24年4月1日以後に取得した資産の法人の計算で、初年度は月数按分、定率法は保証率・改定償却率への</td><td><code></code></td></tr><tr><td><code>kyuyo_tedori_keisan</code></td><td>月給の手取り額を計算します。総支給額・年齢・都道府県（協会けんぽ）から、健康保険料（40〜64歳は介護保険料を含む）・子ども・子育て支援金・厚生年金保険料・雇用保険料の本人負担と、源泉所得税（月額表）を求め、住民税を引いた手取り額を返します。会社が負担する社会保険料（法定福利費）と標準報酬月額もあわ</td><td><code></code></td></tr></tbody></table>
 
 </div>
 
@@ -97,7 +97,7 @@ run, or email <a href="mailto:xion.dev7@gmail.com">xion.dev7@gmail.com</a>.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-11-18 08:51 UTC</p>
+generated 2026-12-01 08:50 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

@@ -41,7 +41,7 @@ document.documentElement.dataset.theme=t;})();</script>
 <div class="verdict-meta">
 <h1>note1</h1>
 <p class="tagline"><span class="mute">stage:</span> <code>handshake</code>
-<span class="dotsep">·</span> last tested <strong>2026-11-15</strong> · full run took 11.84s</p>
+<span class="dotsep">·</span> last tested <strong>2026-12-01</strong> · full run took 8.04s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.note1-mcp.svg" alt="badge" width="208" height="20">
 </div>
@@ -55,13 +55,13 @@ document.documentElement.dataset.theme=t;})();</script>
 <pre class="term-body"><span class="tl err">handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</span></pre>
 </div><div class="term" data-reveal>
 <div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl mut">mory for new instance</span><span class="tl mut">      at lazyllhttp (/tmp/opencode/mcphi-runs/mcphi-run-hywegbd2/node_modules/undici/lib/dispatcher/client-h1.js:103:10)</span><span class="tl mut">      at connectH1 (/tmp/opencode/mcphi-runs/mcphi-run-hywegbd2/node_modules/undici/lib/dispatcher/client-h1.js:833:22)</span><span class="tl mut">      at /tmp/opencode/mcphi-runs/mcphi-run-hywegbd2/node_modules/undici/lib/dispatcher/client.js:491:13</span><span class="tl mut">      at TLSSocket.&lt;anonymous&gt; (/tmp/opencode/mcphi-runs/mcphi-run-hywegbd2/node_modules/undici/lib/core/connect.js:142:11)</span><span class="tl mut">      at Object.onceWrapper (node:events:633:28)</span><span class="tl mut">      at TLSSocket.emit (node:events:519:28)</span><span class="tl mut">      at TLSSocket.onConnectSecure (node:_tls_wrap:1734:8)</span><span class="tl mut">      at TLSSocket.emit (node:events:519:28)</span><span class="tl mut">      at TLSSocket._finishInit (node:_tls_wrap:1095:8)</span><span class="tl mut">      at ssl.onhandshakedone (node:_tls_wrap:881:12)</span><span class="tl mut">}</span></pre>
+<pre class="term-body"><span class="tl err">[cause]: Error: getaddrinfo EAI_AGAIN api.note1.ai</span><span class="tl mut">      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26) {</span><span class="tl mut">    errno: -3001,</span><span class="tl mut">    code: &#x27;EAI_AGAIN&#x27;,</span><span class="tl mut">    syscall: &#x27;getaddrinfo&#x27;,</span><span class="tl mut">    hostname: &#x27;api.note1.ai&#x27;</span><span class="tl mut">  }</span><span class="tl mut">}</span><span class="tl err">[18251] Fatal error: TypeError: fetch failed</span><span class="tl mut">    at node:internal/deps/undici/undici:16381:13</span><span class="tl mut">    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)</span><span class="tl mut">    at async StreamableHTTPClientTransport.send (file:///tmp/opencode/mcphi-runs/mcphi-run-6btf_m5x/node_modules/mcp-remote/dist/chunk-LGVRJZE2.js:28338:24) {</span><span class="tl err">  [cause]: Error: getaddrinfo EAI_AGAIN api.note1.ai</span><span class="tl mut">      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26) {</span><span class="tl mut">    errno: -3001,</span><span class="tl mut">    code: &#x27;EAI_AGAIN&#x27;,</span><span class="tl mut">    syscall: &#x27;getaddrinfo&#x27;,</span><span class="tl mut">    hostname: &#x27;api.note1.ai&#x27;</span><span class="tl mut">  }</span><span class="tl mut">}</span></pre>
 </div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>✅</td><td>4.07s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>❌</td><td>–</td><td>handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</td></tr></tbody></table>
-<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-hywegbd2/node_modules/@note1ai/mcp/bin/note1-mcp.js</code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>6.08s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>❌</td><td>–</td><td>handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-6btf_m5x/node_modules/@note1ai/mcp/bin/note1-mcp.js</code>
 </p>
 </div>
 <div class="card" data-reveal>
@@ -106,7 +106,7 @@ run, or email <a href="mailto:xion.dev7@gmail.com">xion.dev7@gmail.com</a>.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-11-18 08:51 UTC</p>
+generated 2026-12-01 08:50 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

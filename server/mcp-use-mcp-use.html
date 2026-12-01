@@ -41,7 +41,7 @@ document.documentElement.dataset.theme=t;})();</script>
 <div class="verdict-meta">
 <h1>mcp-use</h1>
 <p class="tagline"><span class="mute">stage:</span> <code>handshake</code>
-<span class="dotsep">·</span> last tested <strong>2026-11-15</strong> · full run took 48.74s</p>
+<span class="dotsep">·</span> last tested <strong>2026-12-01</strong> · full run took 100.38s</p>
 </div>
 <img class="verdict-badge" src="../badges/mcp-use-mcp-use.svg" alt="badge" width="208" height="20">
 </div>
@@ -49,10 +49,10 @@ document.documentElement.dataset.theme=t;})();</script>
 <main class="wrap">
 <div class="term" data-reveal>
 <div class="term-bar"><i></i><i></i><i></i><span>captured error — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl err">handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</span></pre>
+<pre class="term-body"><span class="tl err">handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed; CLI-style package: prints usage/help and exits when invoked bare (no MCP server subcommand declared in registry metadata)</span></pre>
 </div><div class="term" data-reveal>
 <div class="term-bar"><i></i><i></i><i></i><span>harness errors — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl err">handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</span></pre>
+<pre class="term-body"><span class="tl err">handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed | CLI-style package: prints usage/help and exits when invoked bare (no MCP server subcommand declared in registry metadata)</span></pre>
 </div><div class="term" data-reveal>
 <div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
 <pre class="term-body"><span class="tl mut">ytics</span><span class="tl mut">  domains      Manage server domains</span><span class="tl mut">  github       Manage GitHub App access</span><span class="tl mut">  alerts       Manage alert rules</span><span class="tl mut">  checklist    Run publishing checks</span><span class="tl mut">Account:</span><span class="tl mut">  login        Sign in to Manufact Cloud</span><span class="tl mut">  logout       Sign out</span><span class="tl mut">  whoami       Show the authenticated identity</span><span class="tl mut">  org          Manage organizations and choose the active organization</span><span class="tl mut">Tools:</span><span class="tl mut">  client       Connect to and invoke MCP servers</span><span class="tl mut">  feedback     Send CLI feedback to Manufact</span><span class="tl mut">  screenshot   Capture an MCP Apps view</span><span class="tl mut">  skills       Install version-matched coding agent skills</span><span class="tl mut">  help         Show help for a command</span><span class="tl mut">Options:</span><span class="tl mut">  -h, --help     Show help</span><span class="tl mut">  -v, --version  Print the version</span><span class="tl mut">Examples:</span><span class="tl mut">  mcp-use org --help</span><span class="tl mut">  mcp-use org use --help</span><span class="tl mut">  mcp-use help deploy</span><span class="tl mut">Run &#x27;mcp-use &lt;command&gt; --help&#x27; for command-specific options.</span></pre>
@@ -60,8 +60,8 @@ document.documentElement.dataset.theme=t;})();</script>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>✅</td><td>47.46s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>❌</td><td>–</td><td>handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</td></tr></tbody></table>
-<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-qw36vfa9/node_modules/mcp-use/dist/bin.js</code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>99.94s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>❌</td><td>–</td><td>handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-haqcf9o9/node_modules/mcp-use/dist/bin.js</code>
 </p>
 </div>
 <div class="card" data-reveal>
@@ -106,7 +106,7 @@ run, or email <a href="mailto:xion.dev7@gmail.com">xion.dev7@gmail.com</a>.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-11-18 08:51 UTC</p>
+generated 2026-12-01 08:50 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

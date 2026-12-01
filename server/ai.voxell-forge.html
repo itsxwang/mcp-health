@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Live smoke-test report for MCP server ai.voxell/forge: UNTESTED.">
+<meta name="description" content="Live smoke-test report for MCP server ai.voxell/forge: PASS, 2 tools.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fd">
 <meta property="og:title" content="MCP Health Index — ai.voxell/forge">
-<meta property="og:description" content="Live smoke-test report for MCP server ai.voxell/forge: UNTESTED.">
+<meta property="og:description" content="Live smoke-test report for MCP server ai.voxell/forge: PASS, 2 tools.">
 <meta property="og:image" content="https://itsxwang.github.io/mcp-health/og/ai.voxell-forge.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MCP Health Index — ai.voxell/forge">
-<meta name="twitter:description" content="Live smoke-test report for MCP server ai.voxell/forge: UNTESTED.">
+<meta name="twitter:description" content="Live smoke-test report for MCP server ai.voxell/forge: PASS, 2 tools.">
 <meta name="twitter:image" content="https://itsxwang.github.io/mcp-health/og/ai.voxell-forge.png">
 <title>MCP Health Index — ai.voxell/forge</title>
 <link rel="preload" href="../fonts/spacegrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,28 +37,33 @@ document.documentElement.dataset.theme=t;})();</script>
 <header class="hero"><div class="wrap">
 <p class="eyebrow">smoke-test report</p>
 <div class="verdict">
-<div class="verdict-chip v-untested"><span>UNTESTED</span></div>
+<div class="verdict-chip v-pass"><span>PASS</span></div>
 <div class="verdict-meta">
 <h1>ai.voxell/forge</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>–</code>
-<span class="dotsep">·</span> not yet tested (queued)</p>
+<p class="tagline"><span class="mute">stage:</span> <code>call</code>
+<span class="dotsep">·</span> last tested <strong>2026-12-01</strong> · full run took 14.69s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.voxell-forge.svg" alt="badge" width="208" height="20">
 </div>
 </div></header>
 <main class="wrap">
-<div class="card" data-reveal><p class="subnote">No error output was captured for this run.</p></div>
+<div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl err">forge-mcp: FORGE_API_KEY not set — tools are listed, but `embed` will error until you provide it. Get a key at https://dash.voxell.ai</span><span class="tl mut">forge-mcp 0.1.6 running on stdio (base=https://api.voxell.ai)</span></pre>
+</div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>❌</td><td>–</td><td></td></tr></tbody></table>
-<p>Launch argv: <code></code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>11.89s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>2.21s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.09s</td><td></td></tr><tr><td><code>list_resources</code></td><td>❌</td><td>–</td><td>MCPError: Method not found</td></tr><tr><td><code>call</code></td><td>✅</td><td>0.25s</td><td>tool=list_models args={}</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-n3tg6e2w/node_modules/@voxell/forge-mcp/dist/cli.js</code>
 </p>
 </div>
 <div class="card" data-reveal>
-<h3>Tools <span class="num">(0)</span></h3>
-<p class="subnote">none listed</p>
-
+<h3>Tools <span class="num">(2)</span></h3>
+<table class="tools"><thead><tr><th>name</th><th>description</th><th>required args</th></tr></thead><tbody><tr><td><code>embed</code></td><td>Generate vector embeddings for one or more texts with Forge (Voxell&#x27;s hosted embedding API). Use it to turn text into vectors for semantic search, RAG</td><td><code></code></td></tr><tr><td><code>list_models</code></td><td>List the available Forge embedding models and their dimensions. Call this to pick a model before embedding.</td><td><code></code></td></tr></tbody></table>
+<h4>Call result preview</h4><pre class="call">turbo (1024d) [default]
+pro (2560d)
+ultra (4096d)</pre>
 </div>
 
 <div class="card" data-reveal>
@@ -97,7 +102,7 @@ run, or email <a href="mailto:xion.dev7@gmail.com">xion.dev7@gmail.com</a>.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-11-18 08:51 UTC</p>
+generated 2026-12-01 08:50 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

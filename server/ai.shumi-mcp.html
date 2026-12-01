@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Live smoke-test report for MCP server ai.shumi/mcp: UNTESTED.">
+<meta name="description" content="Live smoke-test report for MCP server ai.shumi/mcp: PASS, 33 tools.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fd">
 <meta property="og:title" content="MCP Health Index — ai.shumi/mcp">
-<meta property="og:description" content="Live smoke-test report for MCP server ai.shumi/mcp: UNTESTED.">
+<meta property="og:description" content="Live smoke-test report for MCP server ai.shumi/mcp: PASS, 33 tools.">
 <meta property="og:image" content="https://itsxwang.github.io/mcp-health/og/ai.shumi-mcp.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MCP Health Index — ai.shumi/mcp">
-<meta name="twitter:description" content="Live smoke-test report for MCP server ai.shumi/mcp: UNTESTED.">
+<meta name="twitter:description" content="Live smoke-test report for MCP server ai.shumi/mcp: PASS, 33 tools.">
 <meta name="twitter:image" content="https://itsxwang.github.io/mcp-health/og/ai.shumi-mcp.png">
 <title>MCP Health Index — ai.shumi/mcp</title>
 <link rel="preload" href="../fonts/spacegrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,28 +37,31 @@ document.documentElement.dataset.theme=t;})();</script>
 <header class="hero"><div class="wrap">
 <p class="eyebrow">smoke-test report</p>
 <div class="verdict">
-<div class="verdict-chip v-untested"><span>UNTESTED</span></div>
+<div class="verdict-chip v-pass"><span>PASS</span></div>
 <div class="verdict-meta">
 <h1>ai.shumi/mcp</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>–</code>
-<span class="dotsep">·</span> not yet tested (queued)</p>
+<p class="tagline"><span class="mute">stage:</span> <code>call</code>
+<span class="dotsep">·</span> last tested <strong>2026-12-01</strong> · full run took 21.23s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.shumi-mcp.svg" alt="badge" width="208" height="20">
 </div>
 </div></header>
 <main class="wrap">
-<div class="card" data-reveal><p class="subnote">No error output was captured for this run.</p></div>
+<div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl err">shumi-mcp: stdio server ready</span></pre>
+</div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>❌</td><td>–</td><td></td></tr></tbody></table>
-<p>Launch argv: <code></code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>12.20s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>4.37s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.31s</td><td></td></tr><tr><td><code>list_resources</code></td><td>✅</td><td>0.04s</td><td></td></tr><tr><td><code>call</code></td><td>✅</td><td>0.09s</td><td>tool=get_coin_risk args={}</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-8z896fel/node_modules/@shumi-ai/mcp/bin/shumi-mcp.js</code>
 </p>
 </div>
 <div class="card" data-reveal>
-<h3>Tools <span class="num">(0)</span></h3>
-<p class="subnote">none listed</p>
-
+<h3>Tools <span class="num">(33)</span></h3>
+<table class="tools"><thead><tr><th>name</th><th>description</th><th>required args</th></tr></thead><tbody><tr><td><code>get_coin_risk</code></td><td>Bundled risk context for one or more coins: price, funding APR, deterministic funding_paying_side, funding_receiving_side, carry_if_long and carry_if_</td><td><code></code></td></tr><tr><td><code>lookup_coin</code></td><td>Look up a single coin and its core metrics (price, trend, metadata) by symbol, name, CoinGecko/internal id, or on-chain contract address. Read the coi</td><td><code></code></td></tr><tr><td><code>resolve_coin</code></td><td>Fuzzily resolve a symbol, name, or contract to canonical coin candidates. Use this first when the user input is ambiguous, before calling other tools.</td><td><code></code></td></tr><tr><td><code>get_coin_sentiment</code></td><td>On-chain/social sentiment aggregates for a single coin.</td><td><code></code></td></tr><tr><td><code>get_coin_historical</code></td><td>Market cap, volume, open interest, funding rate and price for a coin AS OF a chosen point in the past. Returns a single snapshot, not a series: call i</td><td><code></code></td></tr><tr><td><code>get_market_health</code></td><td>Overall market health: the UP/HODL/DOWN trend distribution and extreme movers. Set context for the full bundle.</td><td><code></code></td></tr><tr><td><code>get_global_market</code></td><td>Global market aggregates: BTC dominance, total market cap, total volume.</td><td><code></code></td></tr><tr><td><code>get_market_crossing</code></td><td>The most recent regime crossing — when one trend cohort (UP/HODL/DOWN) overtook another market-wide. Answers &quot;has the market flipped?&quot;. Returns an emp</td><td><code></code></td></tr><tr><td><code>get_prices</code></td><td>Bulk live prices, optionally with 4h/24h/7d baseline overlays. Omit symbols for the full tracked set.</td><td><code></code></td></tr><tr><td><code>scan_trends</code></td><td>Trend scanner. state=fresh (newly started), stale (longest running), aligned (multi-timeframe agreement), extreme (biggest moves), historical.</td><td><code></code></td></tr><tr><td><code>scan_coins</code></td><td>Filter the tracked universe by trend direction, category and market-cap band, and sort the result. For movers questions (&quot;what&#x27;s pumping&quot;, &quot;top gainer</td><td><code></code></td></tr><tr><td><code>get_market_sentiment</code></td><td>Aggregate market sentiment. view=market/latest/summary (overall), narratives, categories, slopes/entity-slopes (what is trending), health (pipeline st</td><td><code></code></td></tr><tr><td><code>list_narratives</code></td><td>List the currently active market narratives (e.g. &quot;AI coins&quot;, &quot;DeFi summer&quot;).</td><td><code></code></td></tr><tr><td><code>get_narrative</code></td><td>Sentiment and momentum for a single named narrative.</td><td><code></code></td></tr><tr><td><code>list_categories</code></td><td>List tracked crypto categories by their exact names (e.g. &quot;Meme&quot;, &quot;Layer-2&quot;), the names scan_coins expects.</td><td><code></code></td></tr><tr><td><code>get_category</code></td><td>Detail for one category. view=info (trend breakdown), coins (member coins), sentiment.</td><td><code></code></td></tr><tr><td><code>get_funding_momentum</code></td><td>Perpetual funding-rate positioning context, market-wide or for one symbol. APR is already in percent units (1.7 = 1.7%). Positive funding means longs </td><td><code></code></td></tr><tr><td><code>get_funding_alerts</code></td><td>Discrete funding-rate alert events (asset, trigger zone, funding at trigger, fired-at time).</td><td><code></code></td></tr><tr><td><code>get_regime</code></td><td>Market regime signals. view=active (current positions), signals (all), confidence (scores). Provide symbol to get that symbol&#x27;s regime history instead</td><td><code></code></td></tr><tr><td><code>get_signal</code></td><td>Synthesized verdict for a coin, combining trend, funding, sentiment and regime.</td><td><code></code></td></tr><tr><td><code>get_signal_quality</code></td><td>Signal validation envelope for an asset: Sharpe ratio, win rate, sample size, reliability tier.</td><td><code></code></td></tr><tr><td><code>get_pair_suggestions</code></td><td>Pair-trading and delta-neutral funding-arbitrage intelligence. mode=suggestions (pair ideas), delta-neutral (funding arb), history (backtest), signal </td><td><code></code></td></tr><tr><td><code>list_rwa_assets</code></td><td>List the tradable real-world assets — stocks and ETFs (AAPL, NVDA, SPY), metals and commodities (GOLD, SILVER, BRENT), stock indices (SP500, JP225) an</td><td><code></code></td></tr><tr><td><code>get_rwa_asset</code></td><td>Price, daily/weekly trend and perp funding for one real-world asset (stock, ETF, commodity, index, FX). Look up by ticker (AAPL, GOLD) or by namespace</td><td><code></code></td></tr><tr><td><code>get_unlocks</code></td><td>Scheduled token unlocks for ONE coin: the next unlock (date, days until, tokens, USD value, % of market cap, recipients such as team/investors/ecosyst</td><td><code></code></td></tr><tr><td><code>get_unlock_calendar</code></td><td>Upcoming token unlocks ACROSS THE MARKET when no single coin is named: each row has date, days until, coin, tokens, USD value, % of market cap, recipi</td><td><code></code></td></tr><tr><td><code>get_holders</code></td><td>Tracked token-holder cohorts. view=watchlist (which token contracts are tracked), movements (recent holder-count changes for one contract). Answers &quot;i</td><td><code></code></td></tr><tr><td><code>get_wallets</code></td><td>Tracked wallets. view=watchlist (which wallets are tracked), movements (recent balance changes for one wallet address). Answers &quot;what did this wallet </td><td><code></code></td></tr><tr><td><code>get_futures_signals</code></td><td>Perpetual-futures signal engine. view=state (currently open signals), log (recent fires), history (one asset&#x27;s past signals — needs asset).</td><td><code></code></td></tr><tr><td><code>get_basket</code></td><td>Daily snapshots of the tracked basket — composition and performance over time.</td><td><code></code></td></tr><tr><td><code>get_transcripts</code></td><td>Highlights mined from tracked video/podcast transcripts. view=highlights (extracted claims with the coins, sectors and macro tags they mention), sourc</td><td><code></code></td></tr><tr><td><code>ask_shumi</code></td><td>Ask Shumi any crypto-market question in natural language. Shumi classifies the query, fetches the relevant data, and returns a synthesized answer. Use</td><td><code></code></td></tr><tr><td><code>search_web</code></td><td>Search the web for crypto information, or get a direct answer. Backed by Shumi&#x27;s web-search tool.</td><td><code></code></td></tr></tbody></table>
+<h4>Call result preview</h4><pre class="call">Input validation error: Invalid arguments for tool get_coin_risk: symbols: Invalid input</pre>
 </div>
 
 <div class="card" data-reveal>
@@ -97,7 +100,7 @@ run, or email <a href="mailto:xion.dev7@gmail.com">xion.dev7@gmail.com</a>.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-11-18 08:51 UTC</p>
+generated 2026-12-01 08:50 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

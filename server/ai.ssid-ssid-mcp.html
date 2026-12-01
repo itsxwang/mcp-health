@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Live smoke-test report for MCP server ai.ssid/ssid-mcp: UNTESTED.">
+<meta name="description" content="Live smoke-test report for MCP server ai.ssid/ssid-mcp: PASS, 4 tools.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fd">
 <meta property="og:title" content="MCP Health Index — ai.ssid/ssid-mcp">
-<meta property="og:description" content="Live smoke-test report for MCP server ai.ssid/ssid-mcp: UNTESTED.">
+<meta property="og:description" content="Live smoke-test report for MCP server ai.ssid/ssid-mcp: PASS, 4 tools.">
 <meta property="og:image" content="https://itsxwang.github.io/mcp-health/og/ai.ssid-ssid-mcp.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MCP Health Index — ai.ssid/ssid-mcp">
-<meta name="twitter:description" content="Live smoke-test report for MCP server ai.ssid/ssid-mcp: UNTESTED.">
+<meta name="twitter:description" content="Live smoke-test report for MCP server ai.ssid/ssid-mcp: PASS, 4 tools.">
 <meta name="twitter:image" content="https://itsxwang.github.io/mcp-health/og/ai.ssid-ssid-mcp.png">
 <title>MCP Health Index — ai.ssid/ssid-mcp</title>
 <link rel="preload" href="../fonts/spacegrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,28 +37,31 @@ document.documentElement.dataset.theme=t;})();</script>
 <header class="hero"><div class="wrap">
 <p class="eyebrow">smoke-test report</p>
 <div class="verdict">
-<div class="verdict-chip v-untested"><span>UNTESTED</span></div>
+<div class="verdict-chip v-pass"><span>PASS</span></div>
 <div class="verdict-meta">
 <h1>ai.ssid/ssid-mcp</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>–</code>
-<span class="dotsep">·</span> not yet tested (queued)</p>
+<p class="tagline"><span class="mute">stage:</span> <code>call</code>
+<span class="dotsep">·</span> last tested <strong>2026-12-01</strong> · full run took 15.73s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.ssid-ssid-mcp.svg" alt="badge" width="208" height="20">
 </div>
 </div></header>
 <main class="wrap">
-<div class="card" data-reveal><p class="subnote">No error output was captured for this run.</p></div>
+<div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl err">[ssid-mcp 0.4.1] ready on stdio</span></pre>
+</div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>❌</td><td>–</td><td></td></tr></tbody></table>
-<p>Launch argv: <code></code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>14.73s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>0.84s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.01s</td><td></td></tr><tr><td><code>list_resources</code></td><td>❌</td><td>–</td><td>MCPError: Method not found</td></tr><tr><td><code>call</code></td><td>✅</td><td>0.01s</td><td>tool=get_router_defaults args={}</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-s_a1b49r/node_modules/ssid-mcp/index.js</code>
 </p>
 </div>
 <div class="card" data-reveal>
-<h3>Tools <span class="num">(0)</span></h3>
-<p class="subnote">none listed</p>
-
+<h3>Tools <span class="num">(4)</span></h3>
+<table class="tools"><thead><tr><th>name</th><th>description</th><th>required args</th></tr></thead><tbody><tr><td><code>get_router_defaults</code></td><td>Default gateway IP, admin username and password (or the fact that there is none), credential type and factory-reset steps for a router or gateway mode</td><td><code></code></td></tr><tr><td><code>check_router_compliance</code></td><td>Whether a router model still ships a universal default password, the pattern prohibited for consumer connectable products under the UK PSTI Act and ta</td><td><code></code></td></tr><tr><td><code>lookup_mac</code></td><td>Identify the organisation behind a MAC address and detect randomized/private (locally-administered) addresses used by modern phones. Resolves the IEEE</td><td><code></code></td></tr><tr><td><code>submit_correction</code></td><td>Propose a fix to a router model&#x27;s default gateway IP, username, password, credential type, or reset steps on ssid.ai. Requires an official manufacture</td><td><code></code></td></tr></tbody></table>
+<h4>Call result preview</h4><pre class="call">Pass slug, or brand and model, not both.</pre>
 </div>
 
 <div class="card" data-reveal>
@@ -97,7 +100,7 @@ run, or email <a href="mailto:xion.dev7@gmail.com">xion.dev7@gmail.com</a>.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-11-18 08:51 UTC</p>
+generated 2026-12-01 08:50 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

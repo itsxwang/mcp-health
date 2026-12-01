@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Live smoke-test report for MCP server ai.tensorfeed/x402-base-mcp: UNTESTED.">
+<meta name="description" content="Live smoke-test report for MCP server ai.tensorfeed/x402-base-mcp: PASS, 15 tools.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fd">
 <meta property="og:title" content="MCP Health Index — TensorFeed x402 Base Reader">
-<meta property="og:description" content="Live smoke-test report for MCP server ai.tensorfeed/x402-base-mcp: UNTESTED.">
+<meta property="og:description" content="Live smoke-test report for MCP server ai.tensorfeed/x402-base-mcp: PASS, 15 tools.">
 <meta property="og:image" content="https://itsxwang.github.io/mcp-health/og/ai.tensorfeed-x402-base-mcp.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MCP Health Index — TensorFeed x402 Base Reader">
-<meta name="twitter:description" content="Live smoke-test report for MCP server ai.tensorfeed/x402-base-mcp: UNTESTED.">
+<meta name="twitter:description" content="Live smoke-test report for MCP server ai.tensorfeed/x402-base-mcp: PASS, 15 tools.">
 <meta name="twitter:image" content="https://itsxwang.github.io/mcp-health/og/ai.tensorfeed-x402-base-mcp.png">
 <title>MCP Health Index — TensorFeed x402 Base Reader</title>
 <link rel="preload" href="../fonts/spacegrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,28 +37,31 @@ document.documentElement.dataset.theme=t;})();</script>
 <header class="hero"><div class="wrap">
 <p class="eyebrow">smoke-test report</p>
 <div class="verdict">
-<div class="verdict-chip v-untested"><span>UNTESTED</span></div>
+<div class="verdict-chip v-pass"><span>PASS</span></div>
 <div class="verdict-meta">
 <h1>TensorFeed x402 Base Reader</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>–</code>
-<span class="dotsep">·</span> not yet tested (queued)</p>
+<p class="tagline"><span class="mute">stage:</span> <code>call</code>
+<span class="dotsep">·</span> last tested <strong>2026-12-01</strong> · full run took 15.61s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.tensorfeed-x402-base-mcp.svg" alt="badge" width="208" height="20">
 </div>
 </div></header>
 <main class="wrap">
-<div class="card" data-reveal><p class="subnote">No error output was captured for this run.</p></div>
+<div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl err">[tensorfeed-x402-base-mcp] v0.2.0 ready on stdio</span></pre>
+</div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>❌</td><td>–</td><td></td></tr></tbody></table>
-<p>Launch argv: <code></code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>13.54s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>1.91s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.03s</td><td></td></tr><tr><td><code>list_resources</code></td><td>❌</td><td>–</td><td>MCPError: Method not found</td></tr><tr><td><code>call</code></td><td>✅</td><td>0.02s</td><td>tool=get_tx_receipt args={}</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-vlhske4n/node_modules/@tensorfeed/x402-base-mcp/dist/index.js</code>
 </p>
 </div>
 <div class="card" data-reveal>
-<h3>Tools <span class="num">(0)</span></h3>
-<p class="subnote">none listed</p>
-
+<h3>Tools <span class="num">(15)</span></h3>
+<table class="tools"><thead><tr><th>name</th><th>description</th><th>required args</th></tr></thead><tbody><tr><td><code>balance</code></td><td>Returns the native ETH balance of an address on Base mainnet.</td><td><code></code></td></tr><tr><td><code>usdc_balance</code></td><td>Returns the USDC balance of an address on Base mainnet (Circle native bridged USDC).</td><td><code></code></td></tr><tr><td><code>block_number</code></td><td>Returns the latest block number on Base mainnet.</td><td><code></code></td></tr><tr><td><code>get_tx_receipt</code></td><td>Returns the receipt for a transaction on Base mainnet, including status, gas used, and a summary of emitted logs.</td><td><code></code></td></tr><tr><td><code>call</code></td><td>Performs an eth_call against a contract on Base mainnet. Read-only; never broadcasts a transaction.</td><td><code></code></td></tr><tr><td><code>recent_transfers</code></td><td>Returns USDC Transfer events involving the given address over the last N blocks on Base mainnet. Direction filter: in, out, or both.</td><td><code></code></td></tr><tr><td><code>verify_x402_settlement</code></td><td>Given a tx hash, expected recipient, and expected USDC amount, returns a structured verdict on whether the on-chain USDC Transfer event actually match</td><td><code></code></td></tr><tr><td><code>parse_x402_manifest</code></td><td>Fetches https://{domain}/.well-known/x402.json (or x402) and returns the structured manifest. Used to discover what an x402-paid publisher accepts (sc</td><td><code></code></td></tr><tr><td><code>usdc_recent_payments_to</code></td><td>Returns USDC transfers TO the given address over the last N blocks on Base mainnet. A convenience wrapper for x402 merchants verifying incoming agent </td><td><code></code></td></tr><tr><td><code>probe_x402_endpoint</code></td><td>Performs a GET against an https URL and reports whether the response looks like a canonical x402-paid endpoint (HTTP 402 with a JSON body containing a</td><td><code></code></td></tr><tr><td><code>decode_x402_payment_payload</code></td><td>Decodes a base64-encoded X-PAYMENT header payload per the Coinbase x402 V2 spec. Returns the parsed scheme, network, x402Version, EIP-3009 authorizati</td><td><code></code></td></tr><tr><td><code>verify_afta_federation</code></td><td>Calls TensorFeed&#x27;s canonical AFTA certification endpoint for a domain. Returns a scored checklist of which Agent Fair-Trade Agreement tenets the domai</td><td><code></code></td></tr><tr><td><code>tf_payment_lookup</code></td><td>On-chain lookup: was this transaction hash a USDC payment to TensorFeed&#x27;s canonical payment wallet (0x549c82e6bFC54bdaE9A2073744CBC2AF5D1FC6D1) on Bas</td><td><code></code></td></tr><tr><td><code>x402_publisher_health</code></td><td>Returns the latest x402 status snapshot for a given domain from TensorFeed&#x27;s canonical hourly monitor: current outcome, latency, 24h/7d uptime, and th</td><td><code></code></td></tr><tr><td><code>afta_federation_members</code></td><td>Returns the canonical list of confirmed Agent Fair-Trade Agreement (AFTA) federation members as of this package version. Static curated list; chain th</td><td><code></code></td></tr></tbody></table>
+<h4>Call result preview</h4><pre class="call">MCP error -32602: Input validation error: Invalid arguments for tool get_tx_receipt: Required at tx_hash</pre>
 </div>
 
 <div class="card" data-reveal>
@@ -97,7 +100,7 @@ run, or email <a href="mailto:xion.dev7@gmail.com">xion.dev7@gmail.com</a>.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-11-18 08:51 UTC</p>
+generated 2026-12-01 08:50 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

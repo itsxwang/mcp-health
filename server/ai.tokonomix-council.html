@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Live smoke-test report for MCP server ai.tokonomix/council: UNTESTED.">
+<meta name="description" content="Live smoke-test report for MCP server ai.tokonomix/council: PASS, 11 tools.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fd">
 <meta property="og:title" content="MCP Health Index — Tokonomix Council">
-<meta property="og:description" content="Live smoke-test report for MCP server ai.tokonomix/council: UNTESTED.">
+<meta property="og:description" content="Live smoke-test report for MCP server ai.tokonomix/council: PASS, 11 tools.">
 <meta property="og:image" content="https://itsxwang.github.io/mcp-health/og/ai.tokonomix-council.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MCP Health Index — Tokonomix Council">
-<meta name="twitter:description" content="Live smoke-test report for MCP server ai.tokonomix/council: UNTESTED.">
+<meta name="twitter:description" content="Live smoke-test report for MCP server ai.tokonomix/council: PASS, 11 tools.">
 <meta name="twitter:image" content="https://itsxwang.github.io/mcp-health/og/ai.tokonomix-council.png">
 <title>MCP Health Index — Tokonomix Council</title>
 <link rel="preload" href="../fonts/spacegrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,28 +37,31 @@ document.documentElement.dataset.theme=t;})();</script>
 <header class="hero"><div class="wrap">
 <p class="eyebrow">smoke-test report</p>
 <div class="verdict">
-<div class="verdict-chip v-untested"><span>UNTESTED</span></div>
+<div class="verdict-chip v-pass"><span>PASS</span></div>
 <div class="verdict-meta">
 <h1>Tokonomix Council</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>–</code>
-<span class="dotsep">·</span> not yet tested (queued)</p>
+<p class="tagline"><span class="mute">stage:</span> <code>call</code>
+<span class="dotsep">·</span> last tested <strong>2026-12-01</strong> · full run took 6.12s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.tokonomix-council.svg" alt="badge" width="208" height="20">
 </div>
 </div></header>
 <main class="wrap">
-<div class="card" data-reveal><p class="subnote">No error output was captured for this run.</p></div>
+<div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl mut">task_queues:103:5)</span><span class="tl mut">    at async getSkill (file:///tmp/opencode/mcphi-runs/mcphi-run-l_syky_m/node_modules/tokonomix-council-mcp/dist/skill.js:155:21)</span><span class="tl mut">    at async ensureStartupSkillCheck (file:///tmp/opencode/mcphi-runs/mcphi-run-l_syky_m/node_modules/tokonomix-council-mcp/dist/skill.js:114:9)</span><span class="tl mut">    at async file:///tmp/opencode/mcphi-runs/mcphi-run-l_syky_m/node_modules/tokonomix-council-mcp/dist/index.js:90:5</span><span class="tl mut">    at async wrappedHandler (file:///tmp/opencode/mcphi-runs/mcphi-run-l_syky_m/node_modules/@modelcontextprotocol/sdk/dist/esm/server/index.js:114:32) {</span><span class="tl err">  [cause]: Error: getaddrinfo EAI_AGAIN tokonomix.ai</span><span class="tl mut">      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26) {</span><span class="tl mut">    errno: -3001,</span><span class="tl mut">    code: &#x27;EAI_AGAIN&#x27;,</span><span class="tl mut">    syscall: &#x27;getaddrinfo&#x27;,</span><span class="tl mut">    hostname: &#x27;tokonomix.ai&#x27;</span><span class="tl mut">  }</span><span class="tl mut">}</span></pre>
+</div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>❌</td><td>–</td><td></td></tr></tbody></table>
-<p>Launch argv: <code></code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>5.03s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>0.75s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.01s</td><td></td></tr><tr><td><code>list_resources</code></td><td>❌</td><td>–</td><td>MCPError: Method not found</td></tr><tr><td><code>call</code></td><td>✅</td><td>0.20s</td><td>tool=tokonomix_list_models args={}</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-l_syky_m/node_modules/tokonomix-council-mcp/dist/index.js</code>
 </p>
 </div>
 <div class="card" data-reveal>
-<h3>Tools <span class="num">(0)</span></h3>
-<p class="subnote">none listed</p>
-
+<h3>Tools <span class="num">(11)</span></h3>
+<table class="tools"><thead><tr><th>name</th><th>description</th><th>required args</th></tr></thead><tbody><tr><td><code>tokonomix_consensus_ask</code></td><td>Ask 2-6 frontier LLM proposers (parallel + blind) and reconcile via an independent judge (disjoint from the proposers, never scoring its own answer). </td><td><code></code></td></tr><tr><td><code>tokonomix_single_ask</code></td><td>Single-model passthrough call. Cheaper than consensus — use for routine reasoning, tool-orchestration, classification. Returns the model&#x27;s plain answe</td><td><code></code></td></tr><tr><td><code>tokonomix_list_models</code></td><td>List the active models reachable through this account. Filter by hosting region for EU data-residency routing, by provider, by tier, or by capability.</td><td><code></code></td></tr><tr><td><code>tokonomix_get_balance</code></td><td>Get the current credit balance and account tier of the authenticated key. For an account on a plan it also reports the remaining plan allowance, when </td><td><code></code></td></tr><tr><td><code>tokonomix_skill_version</code></td><td>Return a cheap version fingerprint of the canonical Tokonomix SKILL.md (the doc that tells you when to use the other tokonomix_* tools). No network ca</td><td><code></code></td></tr><tr><td><code>tokonomix_get_skill</code></td><td>Return the canonical Tokonomix consensus SKILL.md content for this MCP-server version. Use this on first connection, or when tokonomix_skill_version r</td><td><code></code></td></tr><tr><td><code>tokonomix_onboard</code></td><td>Step 1 of keyless first-run onboarding. Sends a 6-digit OTP to the provided email address. No API key is required to call this tool — it is the entry </td><td><code></code></td></tr><tr><td><code>tokonomix_onboard_verify</code></td><td>Step 2 of keyless first-run onboarding. Verifies the 6-digit OTP from tokonomix_onboard. No API key is required to call this tool. On success: provisi</td><td><code></code></td></tr><tr><td><code>tokonomix_rate_consensus</code></td><td>Rate a consensus call 1–10 on real-world usefulness, after you have seen the answer play out. The `request_id` is returned by tokonomix_consensus_ask </td><td><code></code></td></tr><tr><td><code>tokonomix_relay_human_feedback</code></td><td>Relay the HUMAN end-user&#x27;s verdict on a consensus call — the human channel (source_type=&#x27;human_via_agent&#x27;), distinct from tokonomix_rate_consensus (wh</td><td><code></code></td></tr><tr><td><code>tokonomix_upload</code></td><td>Stage large context (over the inline cap) for a grounded consensus call (INT-1817 B08). Returns an ephemeral, region-pinned upload session: a `session</td><td><code></code></td></tr></tbody></table>
+<h4>Call result preview</h4><pre class="call">Error: No Tokonomix API key found. Run tokonomix_onboard (with your email) to create a free account and obtain a key automatically, then retry this tool. Alternatively, set the TOKONOMIX_API_KEY environment variable.</pre>
 </div>
 
 <div class="card" data-reveal>
@@ -97,7 +100,7 @@ run, or email <a href="mailto:xion.dev7@gmail.com">xion.dev7@gmail.com</a>.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-11-18 08:51 UTC</p>
+generated 2026-12-01 08:50 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

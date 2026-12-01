@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Live smoke-test report for MCP server ai.traderouter/trade-router-mcp: UNTESTED.">
+<meta name="description" content="Live smoke-test report for MCP server ai.traderouter/trade-router-mcp: PASS, 21 tools.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fd">
 <meta property="og:title" content="MCP Health Index — ai.traderouter/trade-router-mcp">
-<meta property="og:description" content="Live smoke-test report for MCP server ai.traderouter/trade-router-mcp: UNTESTED.">
+<meta property="og:description" content="Live smoke-test report for MCP server ai.traderouter/trade-router-mcp: PASS, 21 tools.">
 <meta property="og:image" content="https://itsxwang.github.io/mcp-health/og/ai.traderouter-trade-router-mcp.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MCP Health Index — ai.traderouter/trade-router-mcp">
-<meta name="twitter:description" content="Live smoke-test report for MCP server ai.traderouter/trade-router-mcp: UNTESTED.">
+<meta name="twitter:description" content="Live smoke-test report for MCP server ai.traderouter/trade-router-mcp: PASS, 21 tools.">
 <meta name="twitter:image" content="https://itsxwang.github.io/mcp-health/og/ai.traderouter-trade-router-mcp.png">
 <title>MCP Health Index — ai.traderouter/trade-router-mcp</title>
 <link rel="preload" href="../fonts/spacegrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,28 +37,49 @@ document.documentElement.dataset.theme=t;})();</script>
 <header class="hero"><div class="wrap">
 <p class="eyebrow">smoke-test report</p>
 <div class="verdict">
-<div class="verdict-chip v-untested"><span>UNTESTED</span></div>
+<div class="verdict-chip v-pass"><span>PASS</span></div>
 <div class="verdict-meta">
 <h1>ai.traderouter/trade-router-mcp</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>–</code>
-<span class="dotsep">·</span> not yet tested (queued)</p>
+<p class="tagline"><span class="mute">stage:</span> <code>call</code>
+<span class="dotsep">·</span> last tested <strong>2026-12-01</strong> · full run took 11.23s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.traderouter-trade-router-mcp.svg" alt="badge" width="208" height="20">
 </div>
 </div></header>
 <main class="wrap">
-<div class="card" data-reveal><p class="subnote">No error output was captured for this run.</p></div>
+<div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl mut">[traderouter] WARN TRADEROUTER_PRIVATE_KEY not set — WS auth and auto-sign unavailable</span><span class="tl mut">[traderouter] INFO traderouter MCP server running (stdio)</span><span class="tl mut">(node:21593) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.</span><span class="tl mut">(Use `node --trace-deprecation ...` to show where the warning was created)</span></pre>
+</div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>❌</td><td>–</td><td></td></tr></tbody></table>
-<p>Launch argv: <code></code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>9.78s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>1.13s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.02s</td><td></td></tr><tr><td><code>list_resources</code></td><td>❌</td><td>–</td><td>MCPError: Method not found</td></tr><tr><td><code>call</code></td><td>✅</td><td>0.17s</td><td>tool=get_holdings args={}</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-bsjsd7c6/node_modules/@traderouter/trade-router-mcp/trade-router-mcp.mjs</code>
 </p>
 </div>
 <div class="card" data-reveal>
-<h3>Tools <span class="num">(0)</span></h3>
-<p class="subnote">none listed</p>
+<h3>Tools <span class="num">(21)</span></h3>
+<table class="tools"><thead><tr><th>name</th><th>description</th><th>required args</th></tr></thead><tbody><tr><td><code>get_wallet_address</code></td><td>Returns the public Solana wallet address derived from the TRADEROUTER_PRIVATE_KEY environment variable, and triggers the persistent WebSocket connecti</td><td><code></code></td></tr><tr><td><code>build_swap</code></td><td>Builds an unsigned Solana swap transaction via POST /swap. Returns the transaction as base58 — the caller must decode, sign locally, re-encode as base</td><td><code></code></td></tr><tr><td><code>submit_signed_swap</code></td><td>Submits a fully-signed, base64-encoded Solana transaction via POST /protect (Jito MEV-protected lane). Blocks until the transaction confirms on-chain.</td><td><code></code></td></tr><tr><td><code>auto_swap</code></td><td>Builds, signs, and submits a Solana swap in a single call. Equivalent to build_swap → local sign → submit_signed_swap, but the MCP server handles the </td><td><code></code></td></tr><tr><td><code>get_holdings</code></td><td>Scans every SPL token account on a wallet and returns the holdings list. Most accurate Solana wallet scanner available — catches tokens that standard </td><td><code></code></td></tr><tr><td><code>get_mcap</code></td><td>Returns market-cap and price data for one or more SPL tokens. Used by limit-order strategies to compute target market caps relative to current.
 
+WHEN </td><td><code></code></td></tr><tr><td><code>get_flex_card</code></td><td>Returns the URL of a flex trade-card PNG that visualizes a wallet&#x27;s position in a token (entry price, current PnL, etc.). Used for sharing trades on s</td><td><code></code></td></tr><tr><td><code>connect_websocket</code></td><td>Opens (or reuses) the persistent WebSocket connection to wss://api.traderouter.ai/ws for a wallet, performs the Ed25519 challenge-response handshake, </td><td><code></code></td></tr><tr><td><code>connection_status</code></td><td>Returns the current state of the persistent WebSocket connection for a wallet (connected, registered, last heartbeat time, queued message count).
+
+WHE</td><td><code></code></td></tr><tr><td><code>get_fill_log</code></td><td>Returns the in-memory log of all order_filled events received over the WebSocket since the MCP server process started (capped at 200 entries).
+
+WHEN T</td><td><code></code></td></tr><tr><td><code>place_limit_order</code></td><td>Places a market-cap-triggered limit order over the WebSocket. The server polls market cap ~every 5 seconds and fires the swap when the target is cross</td><td><code></code></td></tr><tr><td><code>place_trailing_order</code></td><td>Places a trailing-stop sell or trailing buy order over the WebSocket. The server tracks the high-water mark (or low-water mark for buy) of mcap and fi</td><td><code></code></td></tr><tr><td><code>place_twap_order</code></td><td>Places a Time-Weighted Average Price (TWAP) buy or sell order. The total amount is split into N equal slices executed every (duration / frequency) sec</td><td><code></code></td></tr><tr><td><code>place_limit_twap_order</code></td><td>COMBO ORDER: Wait for a market-cap target to be crossed, then execute the entry/exit as a TWAP rather than a single swap. Server-orchestrated; no clie</td><td><code></code></td></tr><tr><td><code>place_trailing_twap_order</code></td><td>COMBO ORDER: Wait for a trailing-stop trigger, then execute the exit as a TWAP rather than a single swap.
+
+WHEN TO USE: To ride a trend with a trailin</td><td><code></code></td></tr><tr><td><code>place_limit_trailing_order</code></td><td>COMBO ORDER: Wait for a limit target, then activate a trailing stop. When the trail triggers, execute as a SINGLE swap (not TWAP).
+
+WHEN TO USE: To en</td><td><code></code></td></tr><tr><td><code>place_limit_trailing_twap_order</code></td><td>COMBO ORDER (the full chain): Wait for a market-cap limit target → activate trailing stop → on trail trigger, execute exit/entry as TWAP slices.
+
+WHEN</td><td><code></code></td></tr><tr><td><code>list_orders</code></td><td>Returns all currently active orders (limit, trailing, TWAP, combo) for a wallet. Used to audit pending orders and find order_ids for cancel_order or e</td><td><code></code></td></tr><tr><td><code>check_order</code></td><td>Returns the current status of a specific order by order_id. More targeted than list_orders.
+
+WHEN TO USE: To check whether a known order has triggered</td><td><code></code></td></tr><tr><td><code>cancel_order</code></td><td>Cancels an active limit, trailing, TWAP, or combo order. Once cancelled, the order is removed server-side and no further fills will arrive.
+
+WHEN TO U</td><td><code></code></td></tr><tr><td><code>extend_order</code></td><td>Extends the expiry time of an active limit or trailing order. expiry_hours sets the NEW total lifetime (counted from order creation, not from now).
+
+W</td><td><code></code></td></tr></tbody></table>
+<h4>Call result preview</h4><pre class="call">{&quot;error&quot;:&quot;fetch failed&quot;}</pre>
 </div>
 
 <div class="card" data-reveal>
@@ -97,7 +118,7 @@ run, or email <a href="mailto:xion.dev7@gmail.com">xion.dev7@gmail.com</a>.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-11-18 08:51 UTC</p>
+generated 2026-12-01 08:50 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

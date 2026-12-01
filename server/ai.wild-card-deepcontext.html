@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Live smoke-test report for MCP server ai.wild-card/deepcontext: UNTESTED.">
+<meta name="description" content="Live smoke-test report for MCP server ai.wild-card/deepcontext: PASS, 4 tools.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fd">
 <meta property="og:title" content="MCP Health Index — ai.wild-card/deepcontext">
-<meta property="og:description" content="Live smoke-test report for MCP server ai.wild-card/deepcontext: UNTESTED.">
+<meta property="og:description" content="Live smoke-test report for MCP server ai.wild-card/deepcontext: PASS, 4 tools.">
 <meta property="og:image" content="https://itsxwang.github.io/mcp-health/og/ai.wild-card-deepcontext.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MCP Health Index — ai.wild-card/deepcontext">
-<meta name="twitter:description" content="Live smoke-test report for MCP server ai.wild-card/deepcontext: UNTESTED.">
+<meta name="twitter:description" content="Live smoke-test report for MCP server ai.wild-card/deepcontext: PASS, 4 tools.">
 <meta name="twitter:image" content="https://itsxwang.github.io/mcp-health/og/ai.wild-card-deepcontext.png">
 <title>MCP Health Index — ai.wild-card/deepcontext</title>
 <link rel="preload" href="../fonts/spacegrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,28 +37,53 @@ document.documentElement.dataset.theme=t;})();</script>
 <header class="hero"><div class="wrap">
 <p class="eyebrow">smoke-test report</p>
 <div class="verdict">
-<div class="verdict-chip v-untested"><span>UNTESTED</span></div>
+<div class="verdict-chip v-pass"><span>PASS</span></div>
 <div class="verdict-meta">
 <h1>ai.wild-card/deepcontext</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>–</code>
-<span class="dotsep">·</span> not yet tested (queued)</p>
+<p class="tagline"><span class="mute">stage:</span> <code>call</code>
+<span class="dotsep">·</span> last tested <strong>2026-12-01</strong> · full run took 12.89s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.wild-card-deepcontext.svg" alt="badge" width="208" height="20">
 </div>
 </div></header>
 <main class="wrap">
-<div class="card" data-reveal><p class="subnote">No error output was captured for this run.</p></div>
+<div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl mut">q6w3d76/.codex-context/indexed-codebases.json&#x27;</span><span class="tl mut">[2026-12-01T08:49:26.107Z] [NamespaceManagerService] [INFO] 📂 Starting with empty indexed codebases (no existing data)</span><span class="tl mut">[2026-12-01T08:49:26.108Z] [STANDALONE-INTEGRATION] [INFO] Initialized with 0 indexed codebases</span><span class="tl mut">🔍 Registry initialized successfully</span><span class="tl err">[DEBUG] Failed to load registry: ENOENT: no such file or directory, open &#x27;/tmp/opencode/mcphi-runs/mcphi-run-kq6w3d76/.codex-context/indexed-codebases.json&#x27;</span><span class="tl mut">[2026-12-01T08:49:26.108Z] [NamespaceManagerService] [INFO] 📂 Starting with empty indexed codebases (no existing data)</span><span class="tl mut">[2026-12-01T08:49:26.108Z] [STANDALONE-INTEGRATION] [INFO] Initialized with 0 indexed codebases</span><span class="tl mut">🚀 Intelligent Context MCP Server ready!</span><span class="tl mut">🔄 Result Reranking: ❌ Disabled</span><span class="tl mut">📝 Local BM25 Search: ✅ Always Available</span><span class="tl mut">🔌 Transport: stdio</span></pre>
+</div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>❌</td><td>–</td><td></td></tr></tbody></table>
-<p>Launch argv: <code></code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>11.38s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>1.22s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.02s</td><td></td></tr><tr><td><code>list_resources</code></td><td>✅</td><td>0.01s</td><td></td></tr><tr><td><code>call</code></td><td>✅</td><td>0.02s</td><td>tool=index_codebase args={}</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-kq6w3d76/node_modules/@wildcard-ai/deepcontext/dist/standalone-mcp-integration.js</code>
 </p>
 </div>
 <div class="card" data-reveal>
-<h3>Tools <span class="num">(0)</span></h3>
-<p class="subnote">none listed</p>
+<h3>Tools <span class="num">(4)</span></h3>
+<table class="tools"><thead><tr><th>name</th><th>description</th><th>required args</th></tr></thead><tbody><tr><td><code>index_codebase</code></td><td>&lt;tool&gt;
+  &lt;purpose&gt;Prepares a codebase for intelligent search by creating a searchable index&lt;/purpose&gt;
 
+  &lt;when_to_use&gt;
+    &lt;scenario&gt;Call this first b</td><td><code></code></td></tr><tr><td><code>search_codebase</code></td><td>&lt;tool&gt;
+  &lt;purpose&gt;Finds relevant code in an indexed codebase using natural language or keyword queries&lt;/purpose&gt;
+
+  &lt;when_to_use&gt;
+    &lt;scenario&gt;Find s</td><td><code></code></td></tr><tr><td><code>get_indexing_status</code></td><td>&lt;tool&gt;
+  &lt;purpose&gt;Check if codebases are indexed and get their status information&lt;/purpose&gt;
+
+  &lt;enhanced_features&gt;
+    &lt;feature&gt;Shows completion stati</td><td><code></code></td></tr><tr><td><code>clear_index</code></td><td>&lt;tool&gt;
+  &lt;purpose&gt;Permanently removes all indexed data for a codebase&lt;/purpose&gt;
+
+  &lt;when_to_use&gt;
+    &lt;scenario&gt;Clear stale data before reindexing afte</td><td><code></code></td></tr></tbody></table>
+<h4>Call result preview</h4><pre class="call">❌ Indexing error: The &quot;paths[0]&quot; argument must be of type string. Received undefined
+
+Stack trace:
+TypeError [ERR_INVALID_ARG_TYPE]: The &quot;paths[0]&quot; argument must be of type string. Received undefined
+    at Module.resolve (node:path:1272:7)
+    at file:///tmp/opencode/mcphi-runs/mcphi-run-kq6w3d76/node_modules/@wildcard-ai/deepcontext/dist/standalone-mcp-integration.js:630:55
+    at file:///tmp/op</pre>
 </div>
 
 <div class="card" data-reveal>
@@ -97,7 +122,7 @@ run, or email <a href="mailto:xion.dev7@gmail.com">xion.dev7@gmail.com</a>.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-11-18 08:51 UTC</p>
+generated 2026-12-01 08:50 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

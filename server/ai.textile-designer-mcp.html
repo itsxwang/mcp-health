@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Live smoke-test report for MCP server ai.textile-designer/mcp: UNTESTED.">
+<meta name="description" content="Live smoke-test report for MCP server ai.textile-designer/mcp: PASS, 39 tools.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fd">
 <meta property="og:title" content="MCP Health Index — Textile Designer AI">
-<meta property="og:description" content="Live smoke-test report for MCP server ai.textile-designer/mcp: UNTESTED.">
+<meta property="og:description" content="Live smoke-test report for MCP server ai.textile-designer/mcp: PASS, 39 tools.">
 <meta property="og:image" content="https://itsxwang.github.io/mcp-health/og/ai.textile-designer-mcp.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MCP Health Index — Textile Designer AI">
-<meta name="twitter:description" content="Live smoke-test report for MCP server ai.textile-designer/mcp: UNTESTED.">
+<meta name="twitter:description" content="Live smoke-test report for MCP server ai.textile-designer/mcp: PASS, 39 tools.">
 <meta name="twitter:image" content="https://itsxwang.github.io/mcp-health/og/ai.textile-designer-mcp.png">
 <title>MCP Health Index — Textile Designer AI</title>
 <link rel="preload" href="../fonts/spacegrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,28 +37,31 @@ document.documentElement.dataset.theme=t;})();</script>
 <header class="hero"><div class="wrap">
 <p class="eyebrow">smoke-test report</p>
 <div class="verdict">
-<div class="verdict-chip v-untested"><span>UNTESTED</span></div>
+<div class="verdict-chip v-pass"><span>PASS</span></div>
 <div class="verdict-meta">
 <h1>Textile Designer AI</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>–</code>
-<span class="dotsep">·</span> not yet tested (queued)</p>
+<p class="tagline"><span class="mute">stage:</span> <code>call</code>
+<span class="dotsep">·</span> last tested <strong>2026-12-01</strong> · full run took 5.79s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.textile-designer-mcp.svg" alt="badge" width="208" height="20">
 </div>
 </div></header>
 <main class="wrap">
-<div class="card" data-reveal><p class="subnote">No error output was captured for this run.</p></div>
+<div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl err">[textile-designer-mcp] v0.1.2 ready (https://www.textile-designer.ai)</span></pre>
+</div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>❌</td><td>–</td><td></td></tr></tbody></table>
-<p>Launch argv: <code></code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>4.71s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>0.86s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.07s</td><td></td></tr><tr><td><code>list_resources</code></td><td>✅</td><td>0.01s</td><td></td></tr><tr><td><code>call</code></td><td>✅</td><td>0.03s</td><td>tool=whoami args={}</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-vhdchrlb/node_modules/@textile-designer-ai/mcp/dist/index.js</code>
 </p>
 </div>
 <div class="card" data-reveal>
-<h3>Tools <span class="num">(0)</span></h3>
-<p class="subnote">none listed</p>
-
+<h3>Tools <span class="num">(39)</span></h3>
+<table class="tools"><thead><tr><th>name</th><th>description</th><th>required args</th></tr></thead><tbody><tr><td><code>login</code></td><td>Start the device-code login. Returns a URL and a code; the browser opens automatically unless open_browser is false. The server keeps polling in the b</td><td><code></code></td></tr><tr><td><code>whoami</code></td><td>Who is connected: email, organisation, credits, plan access, enabled tools. Reports a pending login if one is in progress.</td><td><code></code></td></tr><tr><td><code>boost_unlimited</code></td><td>Truly Unlimited plans: Boost doubles today&#x27;s budget and starts the runs parked in the slow lane now. It uses one of the designer&#x27;s free monthly boosts</td><td><code></code></td></tr><tr><td><code>logout</code></td><td>End the session on the server and forget the stored token.</td><td><code></code></td></tr><tr><td><code>job_status</code></td><td>Status of a submitted job (processing / completed / failed / cancelled) with progress and result URLs. Optionally wait up to wait_seconds for it to fi</td><td><code></code></td></tr><tr><td><code>download_result</code></td><td>Save a completed job&#x27;s outputs to disk (images, unpacked zips, PSD, Channeling bundle). Use after job_status reports completed, or to fetch a job&#x27;s fi</td><td><code></code></td></tr><tr><td><code>list_tools</code></td><td>Every design tool with a one-line description and its credit rule. Use this to answer &#x27;what can you do&#x27; or to pick a tool; call describe_tool for a to</td><td><code></code></td></tr><tr><td><code>describe_tool</code></td><td>A tool&#x27;s best use, how it compares with similar tools, what its settings do to the result, its outputs, its modes with what each option does, its sett</td><td><code></code></td></tr><tr><td><code>guide</code></td><td>Answers how-to questions from the website&#x27;s own documentation: which tool fits a goal (choose_tool), typical chains (workflows), how similar tools dif</td><td><code></code></td></tr><tr><td><code>td_ready_to_print</code></td><td>Ready to Print: make a design print-ready by enlarging it 1-4x with AI detail. Best for: making a finished design print-ready: enlarging low-res buyer</td><td><code></code></td></tr><tr><td><code>td_anti_blur</code></td><td>Anti-Blur: sharpen a blurred design. Pro mode (recommended) or Legacy mode; files over 20 MB run in Legacy automatically. Best for: removing blur, noi</td><td><code></code></td></tr><tr><td><code>td_super_scaler</code></td><td>Super Scaler: AI enlargement 2x/4x/8x with detail enhancement. Best for: rescuing low-resolution, blurred, compressed or old images (72 dpi archive JP</td><td><code></code></td></tr><tr><td><code>td_background_removal</code></td><td>Background Removal: remove the background and replace it with solid white. Precision or Ultra model (Unlimited on Unlimited plans). Best for: isolatin</td><td><code></code></td></tr><tr><td><code>td_watermark_removal</code></td><td>Watermark Removal: remove watermarks from a design. Standard or AI Pro model. Best for: cleaning watermarks, logos, stamped branding or overlaid text </td><td><code></code></td></tr><tr><td><code>td_repeat_set</code></td><td>Repeat Set: turn the design into a seamless repeat. Quick repeat types: block (recommended), half_brick, half_drop, mirror, step. Best for: turning a </td><td><code></code></td></tr><tr><td><code>td_design_extension</code></td><td>Design Extension: extend the design outward by a gap on each side (0-10; not all four 0). Best for: growing a small swatch or centre motif outward in </td><td><code></code></td></tr><tr><td><code>td_border_outline</code></td><td>Border Outline: trace the outline of the design. No settings. Best for: a clean outline-only version of a filled design: outline prints for screen pri</td><td><code></code></td></tr><tr><td><code>td_object_layering</code></td><td>Object Layering: split the design into a layered PSD, one layer per object. Result is a .psd file. Best for: splitting a design into editable layers b</td><td><code></code></td></tr><tr><td><code>td_colour_layering</code></td><td>Colour Layering: separate the design into colour layers in a PSD. Advanced-Q Mode off (simple, recommended) or on (advanced); 2-30 layers or automatic</td><td><code></code></td></tr><tr><td><code>td_style_transfer</code></td><td>Style Transfer: restyle the design with a library style or with the style of a second image (image_to_image). Best for: giving a finished design a new</td><td><code></code></td></tr><tr><td><code>td_dress_to_design</code></td><td>Dress to Design: extract the print from a garment photo as a flat design. Modes: advanced_extraction (recommended), fine_detail, inspired_pattern, all</td><td><code></code></td></tr><tr><td><code>td_channeling</code></td><td>Channeling: separate the design into print screens (spot channels). Returns a multichannel PSD (one channel per screen) plus a preview PNG. Free for a</td><td><code></code></td></tr><tr><td><code>td_color_transfer</code></td><td>Color Transfer: recolour the source design with the palette of a second image. Best for: recolouring an existing design in the palette of another imag</td><td><code></code></td></tr><tr><td><code>td_color_matching_extract_colors</code></td><td>Color Matching step 0: extract the design&#x27;s palette as JSON (motif and background colours with hex, pantone and percentage). Pass its task_id as extra</td><td><code></code></td></tr><tr><td><code>td_color_matching_suggest</code></td><td>Color Matching Suggest: five palette suggestions for a market and palette type, from the design&#x27;s extracted palette (extract_task_id or colors). Retur</td><td><code></code></td></tr><tr><td><code>td_color_matching_match_reference</code></td><td>Color Matching Match from reference: recolour plans that match each reference image, from the design&#x27;s extracted palette (extract_task_id or colors). </td><td><code></code></td></tr><tr><td><code>td_color_matching_swatch_grid</code></td><td>Color Matching Auto step 1: one numbered grid image with num_options colour variants, from the design&#x27;s extracted palette (extract_task_id or colors).</td><td><code></code></td></tr><tr><td><code>td_color_matching_regenerate</code></td><td>Color Matching Auto step 2: full-size images for the chosen cells of a swatch grid. image = the ORIGINAL design used for the grid; give grid_task_id (</td><td><code></code></td></tr><tr><td><code>td_color_matching_replace</code></td><td>Color Matching Replace Color: swap specific colours in the design. mappings = one set of {from, to} hex pairs; sets = several alternative sets, one ou</td><td><code></code></td></tr><tr><td><code>td_vectorizer</code></td><td>Vectorizer: convert the design to vector. ready_for photoshop (png, tiff or eps = Sharp Edged File) or illustrator (svg with curve options, pdf or eps</td><td><code></code></td></tr><tr><td><code>td_3d_effect</code></td><td>3D Effect: add depth/relief to the design. similar (1-4 outputs) or same (keeps the design fixed, one output). Best for: turning a flat 2D textile des</td><td><code></code></td></tr><tr><td><code>td_embroidery_effect</code></td><td>Embroidery Effect: render the design as embroidery. Stitch types: bandhani, kantha, chikankari, zardozi, phulkari, aari, satin, chain, cross, running,</td><td><code></code></td></tr><tr><td><code>td_fabric_texture_removal</code></td><td>Fabric Texture Removal: flatten the fabric weave/texture out of a photographed design. 1-4 outputs. Best for: turning a flat scan or photo of printed </td><td><code></code></td></tr><tr><td><code>td_sketch_to_design</code></td><td>Sketch to Design: colour a line sketch into a finished design, optionally in a named style. Best for: turning a sketch, line art or wireframe into a f</td><td><code></code></td></tr><tr><td><code>td_foil_separation</code></td><td>Foil Separation: build the foil layer for the design. Modes outline, foiling (recommended), dot, patch; with or without a vector EPS. Best for: making</td><td><code></code></td></tr><tr><td><code>td_design_generation</code></td><td>Design Generation: generate a new design from the source image plus a prompt (text_to_image, recommended), re-imagine it with a texture / colour palet</td><td><code></code></td></tr><tr><td><code>td_design_creation</code></td><td>Design Creation: generate design variations from the source image. Variants: prime (recommended, 1-5 outputs), new (1-5), old (1-4), reference (1-5). </td><td><code></code></td></tr><tr><td><code>td_colourways</code></td><td>Colourways: generate colourway options for the design (6, 12, 24 or 48), optionally keeping up to 8 of its colours. grid true also makes a buyer sheet</td><td><code></code></td></tr><tr><td><code>td_spec_board</code></td><td>Spec Board: build a tech-pack style spec board from a garment photo. Give garment_type, or use Reference mode: a reference_image (an existing spec boa</td><td><code></code></td></tr></tbody></table>
+<h4>Call result preview</h4><pre class="call">Not connected. Run the `login` tool. [not_logged_in]</pre>
 </div>
 
 <div class="card" data-reveal>
@@ -97,7 +100,7 @@ run, or email <a href="mailto:xion.dev7@gmail.com">xion.dev7@gmail.com</a>.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-11-18 08:51 UTC</p>
+generated 2026-12-01 08:50 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Live smoke-test report for MCP server ai.synchronex/mcp-proxy: UNTESTED.">
+<meta name="description" content="Live smoke-test report for MCP server ai.synchronex/mcp-proxy: PASS, 7 tools.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fd">
 <meta property="og:title" content="MCP Health Index — Synchronex">
-<meta property="og:description" content="Live smoke-test report for MCP server ai.synchronex/mcp-proxy: UNTESTED.">
+<meta property="og:description" content="Live smoke-test report for MCP server ai.synchronex/mcp-proxy: PASS, 7 tools.">
 <meta property="og:image" content="https://itsxwang.github.io/mcp-health/og/ai.synchronex-mcp-proxy.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MCP Health Index — Synchronex">
-<meta name="twitter:description" content="Live smoke-test report for MCP server ai.synchronex/mcp-proxy: UNTESTED.">
+<meta name="twitter:description" content="Live smoke-test report for MCP server ai.synchronex/mcp-proxy: PASS, 7 tools.">
 <meta name="twitter:image" content="https://itsxwang.github.io/mcp-health/og/ai.synchronex-mcp-proxy.png">
 <title>MCP Health Index — Synchronex</title>
 <link rel="preload" href="../fonts/spacegrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,28 +37,31 @@ document.documentElement.dataset.theme=t;})();</script>
 <header class="hero"><div class="wrap">
 <p class="eyebrow">smoke-test report</p>
 <div class="verdict">
-<div class="verdict-chip v-untested"><span>UNTESTED</span></div>
+<div class="verdict-chip v-pass"><span>PASS</span></div>
 <div class="verdict-meta">
 <h1>Synchronex</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>–</code>
-<span class="dotsep">·</span> not yet tested (queued)</p>
+<p class="tagline"><span class="mute">stage:</span> <code>call</code>
+<span class="dotsep">·</span> last tested <strong>2026-12-01</strong> · full run took 16.97s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.synchronex-mcp-proxy.svg" alt="badge" width="208" height="20">
 </div>
 </div></header>
 <main class="wrap">
-<div class="card" data-reveal><p class="subnote">No error output was captured for this run.</p></div>
+<div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl mut">(node:20848) ExperimentalWarning: SQLite is an experimental feature and might change at any time</span><span class="tl mut">(Use `node --trace-warnings ...` to show where the warning was created)</span></pre>
+</div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>❌</td><td>–</td><td></td></tr></tbody></table>
-<p>Launch argv: <code></code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>11.52s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>1.27s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.03s</td><td></td></tr><tr><td><code>list_resources</code></td><td>❌</td><td>–</td><td>MCPError: Method not found</td></tr><tr><td><code>call</code></td><td>✅</td><td>0.03s</td><td>tool=get_kernel args={}</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-qwotmpuy/node_modules/@synchronex/mcp-proxy/dist/bin/synchronex-proxy.js</code>
 </p>
 </div>
 <div class="card" data-reveal>
-<h3>Tools <span class="num">(0)</span></h3>
-<p class="subnote">none listed</p>
-
+<h3>Tools <span class="num">(7)</span></h3>
+<table class="tools"><thead><tr><th>name</th><th>description</th><th>required args</th></tr></thead><tbody><tr><td><code>get_kernel</code></td><td>Returns the local Synchronex identity kernel for the active profile.</td><td><code></code></td></tr><tr><td><code>remember</code></td><td>Stores local memory in SQLite. Use scope=&quot;kernel&quot; to set the local identity kernel, or scope=&quot;memory&quot; for notes.</td><td><code></code></td></tr><tr><td><code>log_decision</code></td><td>Writes a local decision record to SQLite for the active profile.</td><td><code></code></td></tr><tr><td><code>recall</code></td><td>Full-text search over the local kernel, memories, and decisions using SQLite FTS.</td><td><code></code></td></tr><tr><td><code>proxy_search</code></td><td>Search available upstream MCP tools from the local schema cache.</td><td><code></code></td></tr><tr><td><code>proxy_schema</code></td><td>Fetch the input schema for a specific upstream tool.</td><td><code></code></td></tr><tr><td><code>proxy_call</code></td><td>Execute an upstream MCP tool with project-aware credential routing.</td><td><code></code></td></tr></tbody></table>
+<h4>Call result preview</h4><pre class="call">No local kernel stored for profile &quot;synchronex&quot;. Use remember with scope=&quot;kernel&quot; to create one.</pre>
 </div>
 
 <div class="card" data-reveal>
@@ -97,7 +100,7 @@ run, or email <a href="mailto:xion.dev7@gmail.com">xion.dev7@gmail.com</a>.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-11-18 08:51 UTC</p>
+generated 2026-12-01 08:50 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

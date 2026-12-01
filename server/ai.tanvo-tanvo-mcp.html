@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Live smoke-test report for MCP server ai.tanvo/tanvo-mcp: UNTESTED.">
+<meta name="description" content="Live smoke-test report for MCP server ai.tanvo/tanvo-mcp: PASS, 10 tools.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fd">
 <meta property="og:title" content="MCP Health Index — Tanvo">
-<meta property="og:description" content="Live smoke-test report for MCP server ai.tanvo/tanvo-mcp: UNTESTED.">
+<meta property="og:description" content="Live smoke-test report for MCP server ai.tanvo/tanvo-mcp: PASS, 10 tools.">
 <meta property="og:image" content="https://itsxwang.github.io/mcp-health/og/ai.tanvo-tanvo-mcp.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MCP Health Index — Tanvo">
-<meta name="twitter:description" content="Live smoke-test report for MCP server ai.tanvo/tanvo-mcp: UNTESTED.">
+<meta name="twitter:description" content="Live smoke-test report for MCP server ai.tanvo/tanvo-mcp: PASS, 10 tools.">
 <meta name="twitter:image" content="https://itsxwang.github.io/mcp-health/og/ai.tanvo-tanvo-mcp.png">
 <title>MCP Health Index — Tanvo</title>
 <link rel="preload" href="../fonts/spacegrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,28 +37,31 @@ document.documentElement.dataset.theme=t;})();</script>
 <header class="hero"><div class="wrap">
 <p class="eyebrow">smoke-test report</p>
 <div class="verdict">
-<div class="verdict-chip v-untested"><span>UNTESTED</span></div>
+<div class="verdict-chip v-pass"><span>PASS</span></div>
 <div class="verdict-meta">
 <h1>Tanvo</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>–</code>
-<span class="dotsep">·</span> not yet tested (queued)</p>
+<p class="tagline"><span class="mute">stage:</span> <code>call</code>
+<span class="dotsep">·</span> last tested <strong>2026-12-01</strong> · full run took 5.54s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.tanvo-tanvo-mcp.svg" alt="badge" width="208" height="20">
 </div>
 </div></header>
 <main class="wrap">
-<div class="card" data-reveal><p class="subnote">No error output was captured for this run.</p></div>
+<div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl err">tanvo-mcp 0.2.1 on stdio (https://tanvo.ai, free tier)</span></pre>
+</div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>❌</td><td>–</td><td></td></tr></tbody></table>
-<p>Launch argv: <code></code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>4.51s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>0.69s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.02s</td><td></td></tr><tr><td><code>list_resources</code></td><td>❌</td><td>–</td><td>MCPError: Method not found</td></tr><tr><td><code>call</code></td><td>✅</td><td>0.19s</td><td>tool=find_apps args={}</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-2ysxnpvp/node_modules/tanvo-mcp/dist/index.js</code>
 </p>
 </div>
 <div class="card" data-reveal>
-<h3>Tools <span class="num">(0)</span></h3>
-<p class="subnote">none listed</p>
-
+<h3>Tools <span class="num">(10)</span></h3>
+<table class="tools"><thead><tr><th>name</th><th>description</th><th>required args</th></tr></thead><tbody><tr><td><code>find_apps</code></td><td>Search Tanvo&#x27;s ready-made AI apps (photo effects, trends, portraits, product shots, video effects, songs) by what the user wants, e.g. &#x27;royal pet port</td><td><code></code></td></tr><tr><td><code>get_app</code></td><td>One Tanvo app: the photos it needs, its preset looks (each with an example output and the prompt behind it), the model it runs on and the link that op</td><td><code></code></td></tr><tr><td><code>list_models</code></td><td>Every image, video and music model with the options each accepts (aspect, resolution, duration, format, audio), how many reference images it takes, wh</td><td><code></code></td></tr><tr><td><code>account</code></td><td>Who the server runs as (an API key account or the anonymous free tier) and how many credits are left.</td><td><code></code></td></tr><tr><td><code>generate_from_app</code></td><td>Run one of Tanvo&#x27;s apps with one of its looks on the user&#x27;s photos, e.g. the &#x27;renaissance&#x27; look of a pet portrait app. Photos go in the order of the a</td><td><code></code></td></tr><tr><td><code>generate_image</code></td><td>Text to image, or an edit / combination when `images` are given. Returns the image (inline when small) and its URL. The free tier runs studio-image-v1</td><td><code></code></td></tr><tr><td><code>generate_video</code></td><td>Text to video, or animate a still when `image` is given (optionally ending on `end_image`). Video takes one to several minutes, so by default this ret</td><td><code></code></td></tr><tr><td><code>generate_music</code></td><td>Makes two takes of a song on Suno V6, each an MP3 with cover art, a title and the lyrics as sung. Modes: Describe (prompt is one sentence about the so</td><td><code></code></td></tr><tr><td><code>get_generation</code></td><td>Status and outputs of a run started earlier (poll this for videos).</td><td><code></code></td></tr><tr><td><code>open_in_tanvo</code></td><td>A link that opens Tanvo ready to go: an app on a chosen look, or the image / video / music studio with a model and prompt filled in. Use it when the u</td><td><code></code></td></tr></tbody></table>
+<h4>Call result preview</h4><pre class="call">fetch failed</pre>
 </div>
 
 <div class="card" data-reveal>
@@ -97,7 +100,7 @@ run, or email <a href="mailto:xion.dev7@gmail.com">xion.dev7@gmail.com</a>.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-11-18 08:51 UTC</p>
+generated 2026-12-01 08:50 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

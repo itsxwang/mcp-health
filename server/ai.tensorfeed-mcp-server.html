@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Live smoke-test report for MCP server ai.tensorfeed/mcp-server: UNTESTED.">
+<meta name="description" content="Live smoke-test report for MCP server ai.tensorfeed/mcp-server: PASS, 24 tools.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fd">
 <meta property="og:title" content="MCP Health Index — TensorFeed">
-<meta property="og:description" content="Live smoke-test report for MCP server ai.tensorfeed/mcp-server: UNTESTED.">
+<meta property="og:description" content="Live smoke-test report for MCP server ai.tensorfeed/mcp-server: PASS, 24 tools.">
 <meta property="og:image" content="https://itsxwang.github.io/mcp-health/og/ai.tensorfeed-mcp-server.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MCP Health Index — TensorFeed">
-<meta name="twitter:description" content="Live smoke-test report for MCP server ai.tensorfeed/mcp-server: UNTESTED.">
+<meta name="twitter:description" content="Live smoke-test report for MCP server ai.tensorfeed/mcp-server: PASS, 24 tools.">
 <meta name="twitter:image" content="https://itsxwang.github.io/mcp-health/og/ai.tensorfeed-mcp-server.png">
 <title>MCP Health Index — TensorFeed</title>
 <link rel="preload" href="../fonts/spacegrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,28 +37,31 @@ document.documentElement.dataset.theme=t;})();</script>
 <header class="hero"><div class="wrap">
 <p class="eyebrow">smoke-test report</p>
 <div class="verdict">
-<div class="verdict-chip v-untested"><span>UNTESTED</span></div>
+<div class="verdict-chip v-pass"><span>PASS</span></div>
 <div class="verdict-meta">
 <h1>TensorFeed</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>–</code>
-<span class="dotsep">·</span> not yet tested (queued)</p>
+<p class="tagline"><span class="mute">stage:</span> <code>call</code>
+<span class="dotsep">·</span> last tested <strong>2026-12-01</strong> · full run took 5.14s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.tensorfeed-mcp-server.svg" alt="badge" width="208" height="20">
 </div>
 </div></header>
 <main class="wrap">
-<div class="card" data-reveal><p class="subnote">No error output was captured for this run.</p></div>
+<div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl err">TensorFeed MCP server running on stdio</span></pre>
+</div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>❌</td><td>–</td><td></td></tr></tbody></table>
-<p>Launch argv: <code></code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>4.29s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>0.68s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.04s</td><td></td></tr><tr><td><code>list_resources</code></td><td>✅</td><td>0.01s</td><td></td></tr><tr><td><code>call</code></td><td>✅</td><td>0.02s</td><td>tool=find_tensorfeed_data args={}</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-omjcul1d/node_modules/@tensorfeed/mcp-server/dist/index.js</code>
 </p>
 </div>
 <div class="card" data-reveal>
-<h3>Tools <span class="num">(0)</span></h3>
-<p class="subnote">none listed</p>
-
+<h3>Tools <span class="num">(24)</span></h3>
+<table class="tools"><thead><tr><th>name</th><th>description</th><th>required args</th></tr></thead><tbody><tr><td><code>get_ai_news</code></td><td>Get the latest AI news from TensorFeed.ai as a ranked list with title, source, URL, snippet, and publish time, filterable by category (e.g. &quot;anthropic</td><td><code></code></td></tr><tr><td><code>find_tensorfeed_data</code></td><td>Discover which TensorFeed endpoint answers a data need. Describe what you want in plain language (e.g. &quot;trending AI papers&quot;, &quot;is OpenAI down&quot;, &quot;model </td><td><code></code></td></tr><tr><td><code>get_ai_status</code></td><td>Get the real-time operational status of major AI services (Claude, OpenAI, Gemini, Mistral, Cohere, Replicate, Hugging Face), including per-component </td><td><code></code></td></tr><tr><td><code>is_service_down</code></td><td>Check whether one named AI service (e.g. &quot;claude&quot;, &quot;openai&quot;, &quot;gemini&quot;, &quot;mistral&quot;, &quot;cohere&quot;, &quot;hugging face&quot;, &quot;replicate&quot;) is currently operational, deg</td><td><code></code></td></tr><tr><td><code>get_model_pricing</code></td><td>Get AI model pricing across major providers (Anthropic, OpenAI, Google, Meta, Mistral, Cohere) in one normalized table: input and output price per 1M </td><td><code></code></td></tr><tr><td><code>account_status</code></td><td>Check the configured TensorFeed token: current credit balance plus recent per-endpoint usage (last 100 calls aggregated). Free, but requires TENSORFEE</td><td><code></code></td></tr><tr><td><code>route_verdict</code></td><td>TensorFeed&#x27;s signed model-routing decision: the single best model for a task or named model, fused from live pricing, contamination-discounted benchma</td><td><code></code></td></tr><tr><td><code>provider_reliability_verdict</code></td><td>TensorFeed&#x27;s signed dependability ruling over its OWN measured latency and availability probes of the frontier AI providers: the single most-dependabl</td><td><code></code></td></tr><tr><td><code>x402_settlement_verdict</code></td><td>TensorFeed&#x27;s signed ruling on the state of the x402 USDC settlement market on Base, computed over its OWN on-chain settlement index: market momentum v</td><td><code></code></td></tr><tr><td><code>x402_publisher_verdict</code></td><td>TensorFeed&#x27;s signed trust verdict on one x402 publisher, over its OWN on-chain settlement index: whether a named publisher domain is actively settling</td><td><code></code></td></tr><tr><td><code>stack_safety_verdict</code></td><td>TensorFeed&#x27;s deploy gate for an AI software stack: pass each package as comma-separated name@version and get the overall BLOCK / HOLD / PASS / UNKNOWN</td><td><code></code></td></tr><tr><td><code>benchmark_trust_verdict</code></td><td>TensorFeed&#x27;s signed ruling on whether an AI benchmark is still a trustworthy capability signal or saturated, contaminated, or near ceiling so a high s</td><td><code></code></td></tr><tr><td><code>failover_verdict</code></td><td>Provider A is degraded; TensorFeed&#x27;s signed ruling on the single best operational provider to fail over to for a task right now. Confirms A against th</td><td><code></code></td></tr><tr><td><code>ssvc_verdict</code></td><td>TensorFeed&#x27;s signed SSVC patch-urgency decision for one CVE, applying the CISA SSVC Coordinator decision tree to the recorded Vulnrichment decision po</td><td><code></code></td></tr><tr><td><code>pricing_series</code></td><td>Daily price points for one AI model over a window. days 1 to 7 is free; days 8 to 90 costs 1 credit ($0.02) and needs a TENSORFEED_TOKEN, adding the m</td><td><code></code></td></tr><tr><td><code>benchmark_series</code></td><td>Daily benchmark scores for one model+benchmark over a window. Benchmark keys: swe_bench, mmlu_pro, gpqa_diamond, math, human_eval. days 1 to 7 is free</td><td><code></code></td></tr><tr><td><code>status_uptime</code></td><td>Daily uptime rollup for one provider over a window with operational/degraded/down day counts and uptime % (degraded counts as half-credit). days 1 to </td><td><code></code></td></tr><tr><td><code>status_leaderboard</code></td><td>Cross-provider uptime leaderboard ranked by uptime % DESC, computed from minute-resolution counters (~720 samples per provider per day). days 1 to 7 i</td><td><code></code></td></tr><tr><td><code>whats_new</code></td><td>Catch up on everything that changed in AI in one call: pricing moves, new and removed models, status incidents, and top news from the last 1 to 7 days</td><td><code></code></td></tr><tr><td><code>compare_models</code></td><td>Pick between models in one call: pricing, benchmarks, status, and recent news for 2 to 5 models side by side, with cheapest-blended and per-benchmark </td><td><code></code></td></tr><tr><td><code>provider_deepdive</code></td><td>Everything about one AI provider in a single call: live status, every model with pricing, tier, and benchmarks joined in, recent news, and agent traff</td><td><code></code></td></tr><tr><td><code>list_watches</code></td><td>List the active webhook watches owned by the configured TensorFeed token. Free, requires TENSORFEED_TOKEN.</td><td><code></code></td></tr><tr><td><code>create_watch</code></td><td>Register a webhook watch. type selects what to watch: &quot;price&quot; (a model price change), &quot;status&quot; (a service status transition), &quot;digest&quot; (a scheduled da</td><td><code></code></td></tr><tr><td><code>delete_watch</code></td><td>Delete one of your active webhook watches by id. Free, requires TENSORFEED_TOKEN.</td><td><code></code></td></tr></tbody></table>
+<h4>Call result preview</h4><pre class="call">MCP error -32602: Input validation error: Invalid arguments for tool find_tensorfeed_data: Invalid input: expected string, received undefined at query</pre>
 </div>
 
 <div class="card" data-reveal>
@@ -97,7 +100,7 @@ run, or email <a href="mailto:xion.dev7@gmail.com">xion.dev7@gmail.com</a>.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-11-18 08:51 UTC</p>
+generated 2026-12-01 08:50 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

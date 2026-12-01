@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Live smoke-test report for MCP server ai.zensation/zenbrain: UNTESTED.">
+<meta name="description" content="Live smoke-test report for MCP server ai.zensation/zenbrain: PASS, 5 tools.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fd">
 <meta property="og:title" content="MCP Health Index — ZenBrain Memory">
-<meta property="og:description" content="Live smoke-test report for MCP server ai.zensation/zenbrain: UNTESTED.">
+<meta property="og:description" content="Live smoke-test report for MCP server ai.zensation/zenbrain: PASS, 5 tools.">
 <meta property="og:image" content="https://itsxwang.github.io/mcp-health/og/ai.zensation-zenbrain.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MCP Health Index — ZenBrain Memory">
-<meta name="twitter:description" content="Live smoke-test report for MCP server ai.zensation/zenbrain: UNTESTED.">
+<meta name="twitter:description" content="Live smoke-test report for MCP server ai.zensation/zenbrain: PASS, 5 tools.">
 <meta name="twitter:image" content="https://itsxwang.github.io/mcp-health/og/ai.zensation-zenbrain.png">
 <title>MCP Health Index — ZenBrain Memory</title>
 <link rel="preload" href="../fonts/spacegrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,28 +37,52 @@ document.documentElement.dataset.theme=t;})();</script>
 <header class="hero"><div class="wrap">
 <p class="eyebrow">smoke-test report</p>
 <div class="verdict">
-<div class="verdict-chip v-untested"><span>UNTESTED</span></div>
+<div class="verdict-chip v-pass"><span>PASS</span></div>
 <div class="verdict-meta">
 <h1>ZenBrain Memory</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>–</code>
-<span class="dotsep">·</span> not yet tested (queued)</p>
+<p class="tagline"><span class="mute">stage:</span> <code>call</code>
+<span class="dotsep">·</span> last tested <strong>2026-12-01</strong> · full run took 17.48s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.zensation-zenbrain.svg" alt="badge" width="208" height="20">
 </div>
 </div></header>
 <main class="wrap">
-<div class="card" data-reveal><p class="subnote">No error output was captured for this run.</p></div>
+<div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl err">zenbrain-mcp ready — store: /tmp/opencode/mcphi-runs/mcphi-run-ao5n0zw2/zenbrain.db</span></pre>
+</div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>❌</td><td>–</td><td></td></tr></tbody></table>
-<p>Launch argv: <code></code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>16.46s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>0.69s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.03s</td><td></td></tr><tr><td><code>list_resources</code></td><td>❌</td><td>–</td><td>MCPError: Method not found</td></tr><tr><td><code>call</code></td><td>✅</td><td>0.09s</td><td>tool=zenbrain_health args={}</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-ao5n0zw2/node_modules/@zensation/mcp/dist/index.js</code>
 </p>
 </div>
 <div class="card" data-reveal>
-<h3>Tools <span class="num">(0)</span></h3>
-<p class="subnote">none listed</p>
-
+<h3>Tools <span class="num">(5)</span></h3>
+<table class="tools"><thead><tr><th>name</th><th>description</th><th>required args</th></tr></thead><tbody><tr><td><code>zenbrain_store</code></td><td>Write something into long-term memory so it survives this conversation. Routing is automatic by default, first match wins: `steps`, or wording such as</td><td><code></code></td></tr><tr><td><code>zenbrain_recall</code></td><td>Search long-term memory for anything relevant to a query. By default it searches the episodic, semantic, procedural and core layers; working memory (t</td><td><code></code></td></tr><tr><td><code>zenbrain_forget</code></td><td>Permanently delete a memory, addressed by the id and layer that zenbrain_recall returned for it, together with what consolidation linked to it; this c</td><td><code></code></td></tr><tr><td><code>zenbrain_consolidate</code></td><td>Run one consolidation pass: among the 100 most recent episodes, each one with an emotional weight above 0.5 becomes a semantic fact — once, however of</td><td><code></code></td></tr><tr><td><code>zenbrain_health</code></td><td>Report how full the memory layers are: working-memory slots in use, interactions held, episodes, facts and how many are due for review, procedures, co</td><td><code></code></td></tr></tbody></table>
+<h4>Call result preview</h4><pre class="call">{
+  &quot;working&quot;: {
+    &quot;used&quot;: 0,
+    &quot;max&quot;: 7
+  },
+  &quot;shortTerm&quot;: {
+    &quot;interactions&quot;: 0
+  },
+  &quot;episodic&quot;: {
+    &quot;count&quot;: 0
+  },
+  &quot;semantic&quot;: {
+    &quot;count&quot;: 0,
+    &quot;dueForReview&quot;: 0
+  },
+  &quot;procedural&quot;: {
+    &quot;count&quot;: 0
+  },
+  &quot;core&quot;: {
+    &quot;blocks&quot;: 0
+  }
+}</pre>
 </div>
 
 <div class="card" data-reveal>
@@ -97,7 +121,7 @@ run, or email <a href="mailto:xion.dev7@gmail.com">xion.dev7@gmail.com</a>.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-11-18 08:51 UTC</p>
+generated 2026-12-01 08:50 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

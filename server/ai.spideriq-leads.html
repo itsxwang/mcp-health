@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Live smoke-test report for MCP server ai.spideriq/leads: UNTESTED.">
+<meta name="description" content="Live smoke-test report for MCP server ai.spideriq/leads: FAIL.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fd">
 <meta property="og:title" content="MCP Health Index — ai.spideriq/leads">
-<meta property="og:description" content="Live smoke-test report for MCP server ai.spideriq/leads: UNTESTED.">
+<meta property="og:description" content="Live smoke-test report for MCP server ai.spideriq/leads: FAIL.">
 <meta property="og:image" content="https://itsxwang.github.io/mcp-health/og/ai.spideriq-leads.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MCP Health Index — ai.spideriq/leads">
-<meta name="twitter:description" content="Live smoke-test report for MCP server ai.spideriq/leads: UNTESTED.">
+<meta name="twitter:description" content="Live smoke-test report for MCP server ai.spideriq/leads: FAIL.">
 <meta name="twitter:image" content="https://itsxwang.github.io/mcp-health/og/ai.spideriq-leads.png">
 <title>MCP Health Index — ai.spideriq/leads</title>
 <link rel="preload" href="../fonts/spacegrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,22 +37,31 @@ document.documentElement.dataset.theme=t;})();</script>
 <header class="hero"><div class="wrap">
 <p class="eyebrow">smoke-test report</p>
 <div class="verdict">
-<div class="verdict-chip v-untested"><span>UNTESTED</span></div>
+<div class="verdict-chip v-fail"><span>FAIL</span></div>
 <div class="verdict-meta">
 <h1>ai.spideriq/leads</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>–</code>
-<span class="dotsep">·</span> not yet tested (queued)</p>
+<p class="tagline"><span class="mute">stage:</span> <code>list_tools</code>
+<span class="dotsep">·</span> last tested <strong>2026-12-01</strong> · full run took 10.33s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.spideriq-leads.svg" alt="badge" width="208" height="20">
 </div>
 </div></header>
 <main class="wrap">
-<div class="card" data-reveal><p class="subnote">No error output was captured for this run.</p></div>
+<div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>captured error — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl err">list_tools: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</span></pre>
+</div><div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>harness errors — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl err">list_tools: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</span></pre>
+</div><div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl mut">SpiderIQ Leads MCP server running on stdio</span><span class="tl mut">/tmp/opencode/mcphi-runs/mcphi-run-opv4twxe/node_modules/undici/lib/dispatcher/client-h1.js:83</span><span class="tl mut">  return await WebAssembly.instantiate(mod, {</span><span class="tl mut">                           ^</span><span class="tl err">RangeError: WebAssembly.instantiate(): Out of memory: Cannot allocate Wasm memory for new instance</span><span class="tl mut">    at lazyllhttp (/tmp/opencode/mcphi-runs/mcphi-run-opv4twxe/node_modules/undici/lib/dispatcher/client-h1.js:83:28)</span><span class="tl mut">Node.js v22.22.1</span></pre>
+</div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>❌</td><td>–</td><td></td></tr></tbody></table>
-<p>Launch argv: <code></code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>7.69s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>2.03s</td><td></td></tr><tr><td><code>list_tools</code></td><td>❌</td><td>–</td><td>list_tools: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-opv4twxe/node_modules/@spideriq/mcp-leads/dist/server.js</code>
 </p>
 </div>
 <div class="card" data-reveal>
@@ -97,7 +106,7 @@ run, or email <a href="mailto:xion.dev7@gmail.com">xion.dev7@gmail.com</a>.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-11-18 08:51 UTC</p>
+generated 2026-12-01 08:50 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

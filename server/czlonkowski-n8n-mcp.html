@@ -40,8 +40,8 @@ document.documentElement.dataset.theme=t;})();</script>
 <div class="verdict-chip v-fail"><span>FAIL</span></div>
 <div class="verdict-meta">
 <h1>n8n-mcp</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>list_tools</code>
-<span class="dotsep">·</span> last tested <strong>2026-11-15</strong> · full run took 7.59s</p>
+<p class="tagline"><span class="mute">stage:</span> <code>install</code>
+<span class="dotsep">·</span> last tested <strong>2026-12-01</strong> · full run took 57.61s</p>
 </div>
 <img class="verdict-badge" src="../badges/czlonkowski-n8n-mcp.svg" alt="badge" width="208" height="20">
 </div>
@@ -49,19 +49,22 @@ document.documentElement.dataset.theme=t;})();</script>
 <main class="wrap">
 <div class="term" data-reveal>
 <div class="term-bar"><i></i><i></i><i></i><span>captured error — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl err">list_tools: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</span></pre>
+<pre class="term-body"><span class="tl err">npm install failed: pm ERR! network </span><span class="tl mut">npm ERR! network If you are behind a proxy, please make sure that the</span><span class="tl mut">npm ERR! network &#x27;proxy&#x27; config is set properly.  See: &#x27;npm help config&#x27;</span><span class="tl mut">npm ERR! A complete log of this run can be found in:</span><span class="tl mut">npm ERR!     /tmp/opencode/mcphi-npm-cache/_logs/2026-12-01T08_34_42_385Z-debug-0.log</span></pre>
 </div><div class="term" data-reveal>
 <div class="term-bar"><i></i><i></i><i></i><span>harness errors — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl err">list_tools: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</span></pre>
-</div><div class="term" data-reveal>
-<div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl mut">telemetry disable                               ║</span><span class="tl mut">║                                                             ║</span><span class="tl mut">║ Data deletion requests:                                     ║</span><span class="tl mut">║ Email romuald@n8n-mcp.com with your installation ID         ║</span><span class="tl mut">║                                                             ║</span><span class="tl mut">║ Full policy:                                                ║</span><span class="tl mut">║ https://github.com/czlonkowski/n8n-mcp/blob/main/PRIVACY.md ║</span><span class="tl mut">║                                                             ║</span><span class="tl mut">╚═════════════════════════════════════════════════════════════╝</span><span class="tl err">Unhandled rejection: RangeError: WebAssembly.instantiate(): Out of memory: Cannot allocate Wasm memory for new instance</span><span class="tl mut">    at lazyllhttp (/tmp/opencode/mcphi-runs/mcphi-run-ew_4p1wz/node_modules/undici/lib/dispatcher/client-h1.js:83:28)</span></pre>
+<pre class="term-body"><span class="tl err">npm install failed: pm ERR! network </span><span class="tl mut">npm ERR! network If you are behind a proxy, please make sure that the</span><span class="tl mut">npm ERR! network &#x27;proxy&#x27; config is set properly.  See: &#x27;npm help config&#x27;</span><span class="tl mut">npm ERR! A complete log of this run can be found in:</span><span class="tl mut">npm ERR!     /tmp/opencode/mcphi-npm-cache/_logs/2026-12-01T08_34_42_385Z-debug-0.log</span></pre>
 </div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>✅</td><td>6.10s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>1.19s</td><td></td></tr><tr><td><code>list_tools</code></td><td>❌</td><td>–</td><td>list_tools: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</td></tr></tbody></table>
-<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-ew_4p1wz/node_modules/n8n-mcp/dist/mcp/stdio-wrapper.js</code>
+<tbody><tr><td><code>install</code></td><td>❌</td><td>57.56s</td><td>npm — npm install failed: pm ERR! network 
+npm ERR! network If you are behind a proxy, please make sure that the
+npm ERR! network &#x27;proxy&#x27; config is set properly.  See: &#x27;npm help config&#x27;
+
+npm ERR! A complete log of this run can be found in:
+npm ERR!     /tmp/opencode/mcphi-npm-cache/_logs/2026-12-01T08_34_42_385Z-debug-0.log
+</td></tr></tbody></table>
+<p>Launch argv: <code></code>
 </p>
 </div>
 <div class="card" data-reveal>
@@ -106,7 +109,7 @@ run, or email <a href="mailto:xion.dev7@gmail.com">xion.dev7@gmail.com</a>.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-11-18 08:51 UTC</p>
+generated 2026-12-01 08:50 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

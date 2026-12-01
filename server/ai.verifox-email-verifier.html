@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Live smoke-test report for MCP server ai.verifox/email-verifier: UNTESTED.">
+<meta name="description" content="Live smoke-test report for MCP server ai.verifox/email-verifier: PASS, 6 tools.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fd">
 <meta property="og:title" content="MCP Health Index — ai.verifox/email-verifier">
-<meta property="og:description" content="Live smoke-test report for MCP server ai.verifox/email-verifier: UNTESTED.">
+<meta property="og:description" content="Live smoke-test report for MCP server ai.verifox/email-verifier: PASS, 6 tools.">
 <meta property="og:image" content="https://itsxwang.github.io/mcp-health/og/ai.verifox-email-verifier.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MCP Health Index — ai.verifox/email-verifier">
-<meta name="twitter:description" content="Live smoke-test report for MCP server ai.verifox/email-verifier: UNTESTED.">
+<meta name="twitter:description" content="Live smoke-test report for MCP server ai.verifox/email-verifier: PASS, 6 tools.">
 <meta name="twitter:image" content="https://itsxwang.github.io/mcp-health/og/ai.verifox-email-verifier.png">
 <title>MCP Health Index — ai.verifox/email-verifier</title>
 <link rel="preload" href="../fonts/spacegrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,28 +37,32 @@ document.documentElement.dataset.theme=t;})();</script>
 <header class="hero"><div class="wrap">
 <p class="eyebrow">smoke-test report</p>
 <div class="verdict">
-<div class="verdict-chip v-untested"><span>UNTESTED</span></div>
+<div class="verdict-chip v-pass"><span>PASS</span></div>
 <div class="verdict-meta">
 <h1>ai.verifox/email-verifier</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>–</code>
-<span class="dotsep">·</span> not yet tested (queued)</p>
+<p class="tagline"><span class="mute">stage:</span> <code>call</code>
+<span class="dotsep">·</span> last tested <strong>2026-12-01</strong> · full run took 17.71s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.verifox-email-verifier.svg" alt="badge" width="208" height="20">
 </div>
 </div></header>
 <main class="wrap">
-<div class="card" data-reveal><p class="subnote">No error output was captured for this run.</p></div>
+<div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl mut">Verifox MCP server running on stdio</span><span class="tl mut">API: https://api.verifox.ai</span><span class="tl err">API key: MISSING (set VERIFOX_API_KEY)</span></pre>
+</div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>❌</td><td>–</td><td></td></tr></tbody></table>
-<p>Launch argv: <code></code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>15.20s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>2.15s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.06s</td><td></td></tr><tr><td><code>list_resources</code></td><td>❌</td><td>–</td><td>MCPError: Method not found</td></tr><tr><td><code>call</code></td><td>✅</td><td>0.04s</td><td>tool=get_job args={}</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-bp4lbdqt/node_modules/verifox-mcp/dist/index.js</code>
 </p>
 </div>
 <div class="card" data-reveal>
-<h3>Tools <span class="num">(0)</span></h3>
-<p class="subnote">none listed</p>
-
+<h3>Tools <span class="num">(6)</span></h3>
+<table class="tools"><thead><tr><th>name</th><th>description</th><th>required args</th></tr></thead><tbody><tr><td><code>verify_email</code></td><td>Verify whether ONE email address is deliverable. Checks syntax, MX, SMTP, catch-all, disposable, free-provider and role detection, and returns a 0-100</td><td><code></code></td></tr><tr><td><code>verify_emails</code></td><td>Bulk-verify a LIST of email addresses. Submits the whole list, waits for completion, and returns one result per email (same fields as verify_email). B</td><td><code></code></td></tr><tr><td><code>find_email</code></td><td>Find ONE person&#x27;s business email from their name and company domain. Generates ~50 permutations and SMTP-verifies each, waits for the result, and retu</td><td><code></code></td></tr><tr><td><code>find_emails</code></td><td>Bulk-find business emails for a LIST of contacts (name + company domain each). Submits the list, waits for completion, and returns the found email per</td><td><code></code></td></tr><tr><td><code>get_credits</code></td><td>Get the current Fox Credit balance for the Verifox account tied to the API key. Free — no credits charged. Use it to check remaining balance before a </td><td><code></code></td></tr><tr><td><code>get_job</code></td><td>Check an async job started by verify_emails, find_email, or find_emails. Returns results if finished, otherwise the current status. Use the type shown</td><td><code></code></td></tr></tbody></table>
+<h4>Call result preview</h4><pre class="call">MCP error -32602: Input validation error: Invalid arguments for tool get_job: Required at job_id
+Required at type</pre>
 </div>
 
 <div class="card" data-reveal>
@@ -97,7 +101,7 @@ run, or email <a href="mailto:xion.dev7@gmail.com">xion.dev7@gmail.com</a>.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-11-18 08:51 UTC</p>
+generated 2026-12-01 08:50 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

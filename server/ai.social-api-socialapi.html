@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Live smoke-test report for MCP server ai.social-api/socialapi: UNTESTED.">
+<meta name="description" content="Live smoke-test report for MCP server ai.social-api/socialapi: PASS, 75 tools.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fd">
 <meta property="og:title" content="MCP Health Index — ai.social-api/socialapi">
-<meta property="og:description" content="Live smoke-test report for MCP server ai.social-api/socialapi: UNTESTED.">
+<meta property="og:description" content="Live smoke-test report for MCP server ai.social-api/socialapi: PASS, 75 tools.">
 <meta property="og:image" content="https://itsxwang.github.io/mcp-health/og/ai.social-api-socialapi.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MCP Health Index — ai.social-api/socialapi">
-<meta name="twitter:description" content="Live smoke-test report for MCP server ai.social-api/socialapi: UNTESTED.">
+<meta name="twitter:description" content="Live smoke-test report for MCP server ai.social-api/socialapi: PASS, 75 tools.">
 <meta name="twitter:image" content="https://itsxwang.github.io/mcp-health/og/ai.social-api-socialapi.png">
 <title>MCP Health Index — ai.social-api/socialapi</title>
 <link rel="preload" href="../fonts/spacegrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,28 +37,31 @@ document.documentElement.dataset.theme=t;})();</script>
 <header class="hero"><div class="wrap">
 <p class="eyebrow">smoke-test report</p>
 <div class="verdict">
-<div class="verdict-chip v-untested"><span>UNTESTED</span></div>
+<div class="verdict-chip v-pass"><span>PASS</span></div>
 <div class="verdict-meta">
 <h1>ai.social-api/socialapi</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>–</code>
-<span class="dotsep">·</span> not yet tested (queued)</p>
+<p class="tagline"><span class="mute">stage:</span> <code>call</code>
+<span class="dotsep">·</span> last tested <strong>2026-12-01</strong> · full run took 8.05s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.social-api-socialapi.svg" alt="badge" width="208" height="20">
 </div>
 </div></header>
 <main class="wrap">
-<div class="card" data-reveal><p class="subnote">No error output was captured for this run.</p></div>
+<div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl err">SocialAPI MCP Server running on stdio</span></pre>
+</div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>❌</td><td>–</td><td></td></tr></tbody></table>
-<p>Launch argv: <code></code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>5.82s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>1.45s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.07s</td><td></td></tr><tr><td><code>list_resources</code></td><td>❌</td><td>–</td><td>MCPError: Method not found</td></tr><tr><td><code>call</code></td><td>✅</td><td>0.48s</td><td>tool=social_api_list_accounts args={}</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-jnkj0rxh/node_modules/mcp-socialapi/dist/index.js</code>
 </p>
 </div>
 <div class="card" data-reveal>
-<h3>Tools <span class="num">(0)</span></h3>
-<p class="subnote">none listed</p>
-
+<h3>Tools <span class="num">(75)</span></h3>
+<table class="tools"><thead><tr><th>name</th><th>description</th><th>required args</th></tr></thead><tbody><tr><td><code>social_api_list_accounts</code></td><td>List all connected social media accounts for the authenticated user. Returns account details including platform name, username, connection status, and</td><td><code></code></td></tr><tr><td><code>social_api_connect_account</code></td><td>Initiate connecting a new social media account. For OAuth2 platforms (instagram, facebook) returns an auth_url the user must visit to authorize access</td><td><code></code></td></tr><tr><td><code>social_api_exchange_oauth</code></td><td>Complete an OAuth2 account connection by exchanging the authorization code received after the user authorized access. Requires platform, the authoriza</td><td><code></code></td></tr><tr><td><code>social_api_disconnect_account</code></td><td>Disconnect a connected social media account. Removes the stored OAuth tokens and disassociates the account from the user. Any scheduled posts targetin</td><td><code></code></td></tr><tr><td><code>social_api_get_creator_info</code></td><td>Fetch creator-facing profile details for a connected account: display name, username, profile picture, bio, follower/following counts, and platform-sp</td><td><code></code></td></tr><tr><td><code>social_api_create_invite</code></td><td>Create a platform invite link for a brand. The invite allows someone to connect a social media account to the brand via a one-time URL. expires_in_day</td><td><code></code></td></tr><tr><td><code>social_api_list_invites</code></td><td>List all platform invites for a brand, ordered by creation date (newest first). Returns both active and expired/used invites. Use is_active to filter </td><td><code></code></td></tr><tr><td><code>social_api_revoke_invite</code></td><td>Revoke an active platform invite, making the invite URL immediately invalid. This is irreversible. Use social_api_list_invites to find the invite_id.</td><td><code></code></td></tr><tr><td><code>social_api_list_brands</code></td><td>List all brands for the authenticated user. Each brand groups social accounts for one business, client, or project. Returns brand id, name, connected </td><td><code></code></td></tr><tr><td><code>social_api_create_brand</code></td><td>Create a new brand to group social accounts for a business, client, or project. Each brand can connect one account per platform. The number of brands </td><td><code></code></td></tr><tr><td><code>social_api_update_brand</code></td><td>Rename a brand. Only the name can be changed; connected accounts are not affected. Idempotent -- setting the same name has no effect. Use social_api_l</td><td><code></code></td></tr><tr><td><code>social_api_delete_brand</code></td><td>Delete a brand and disconnect all its connected social accounts. This is irreversible.</td><td><code></code></td></tr><tr><td><code>social_api_list_inbox_posts</code></td><td>List inbox posts (posts that have received comments) for the authenticated user. Optionally filter by account, platform, minimum comment count, or upd</td><td><code></code></td></tr><tr><td><code>social_api_list_post_comments</code></td><td>List comments for a specific inbox post, sorted oldest-first. The inbox_post_id comes from social_api_list_inbox_posts. Requires the account_id that o</td><td><code></code></td></tr><tr><td><code>social_api_get_comment_replies</code></td><td>List replies to a specific comment. The interaction_id must be a comment ID starting with sapi_cmt_ (from social_api_get_comments). Returns reply inte</td><td><code></code></td></tr><tr><td><code>social_api_reply_to_comment</code></td><td>Reply publicly to a post or a specific comment. Provide account_id and post_id; optionally also comment_id to target a specific comment thread. The re</td><td><code></code></td></tr><tr><td><code>social_api_hide_comment</code></td><td>Hide a comment from public view on the platform. The comment remains in the database but is marked hidden. Reversible — use social_api_unhide_comment </td><td><code></code></td></tr><tr><td><code>social_api_unhide_comment</code></td><td>Restore a previously hidden comment to public view. Supported on Instagram, Facebook, and Threads.</td><td><code></code></td></tr><tr><td><code>social_api_like_comment</code></td><td>Like a comment on behalf of the connected account. Supported on Facebook and Twitter. Returns 501 for platforms without like support.</td><td><code></code></td></tr><tr><td><code>social_api_unlike_comment</code></td><td>Remove a like from a comment previously liked by the connected account. Supported on Facebook and Twitter. Returns 501 for platforms without like supp</td><td><code></code></td></tr><tr><td><code>social_api_delete_comment</code></td><td>Permanently delete a comment from the platform and remove it from the inbox database. This action is irreversible. Supported on Instagram, Facebook, a</td><td><code></code></td></tr><tr><td><code>social_api_private_reply_to_comment</code></td><td>Send a private reply (DM) in response to a comment, visible only to the commenter. Max 1000 characters. Consumes 1 interaction credit. Supported on In</td><td><code></code></td></tr><tr><td><code>social_api_moderate_comment</code></td><td>Moderate a comment by hiding, unhiding, or deleting it. The interaction_id must be a comment ID starting with sapi_cmt_. Actions: &#x27;hide&#x27; removes from </td><td><code></code></td></tr><tr><td><code>social_api_list_conversations</code></td><td>List inbox DM conversations for the authenticated user, sorted by most recently active. Optionally filter by connected account, platform, or status (a</td><td><code></code></td></tr><tr><td><code>social_api_list_messages</code></td><td>List messages in a DM conversation, sorted newest first. The conversation_id comes from social_api_list_conversations. Returns message objects with id</td><td><code></code></td></tr><tr><td><code>social_api_send_dm</code></td><td>Send a direct message in an existing inbox conversation. The conversation_id comes from social_api_list_conversations. Specify the account_id to send </td><td><code></code></td></tr><tr><td><code>social_api_get_conversation</code></td><td>Get details for a single DM conversation including participant info, unread count, status (active/archived), and last message preview. The conversatio</td><td><code></code></td></tr><tr><td><code>social_api_update_conversation</code></td><td>Update a conversation&#x27;s status. Set status to &#x27;archived&#x27; to move it out of the active inbox, or &#x27;active&#x27; to restore it. Idempotent -- setting the curr</td><td><code></code></td></tr><tr><td><code>social_api_mark_conversation_read</code></td><td>Mark all messages in a conversation as read, resetting the unread count to zero. Idempotent -- calling on an already-read conversation has no effect. </td><td><code></code></td></tr><tr><td><code>social_api_events_summary</code></td><td>Get aggregated event counts for a time window. Returns total events, failure count broken down by error category, counts by event category (post, inbo</td><td><code></code></td></tr><tr><td><code>social_api_create_export</code></td><td>Create an analytics export for a connected account. Enqueues an async job that collects post data, engagement metrics, and optionally video transcript</td><td><code></code></td></tr><tr><td><code>social_api_get_export</code></td><td>Get the status and result of an analytics export. Returns status (pending, processing, completed, failed), progress (total_videos, processed_videos), </td><td><code></code></td></tr><tr><td><code>social_api_list_exports</code></td><td>List the 50 most recent analytics exports for the authenticated user, newest first. Optionally filter by status (pending, processing, completed, faile</td><td><code></code></td></tr><tr><td><code>social_api_get_export_videos</code></td><td>Get the cached video data from a completed analytics export. Returns the full video array with per-video analytics (views, likes, comments, shares, du</td><td><code></code></td></tr><tr><td><code>social_api_send_feedback</code></td><td>Send feedback to the SocialAPI team. Use when a user wants to report a bug, request a feature, or share general feedback. Type must be one of: &#x27;bug&#x27;, </td><td><code></code></td></tr><tr><td><code>social_api_list_keys</code></td><td>List all API keys for the authenticated user. Returns key metadata including id, name, preview (first characters of the key), is_active status, last_u</td><td><code></code></td></tr><tr><td><code>social_api_create_key</code></td><td>Generate a new API key (prefixed sapi_key_) for programmatic API access. The raw key is returned exactly once in the response and cannot be retrieved </td><td><code></code></td></tr><tr><td><code>social_api_revoke_key</code></td><td>Permanently deactivate an API key. This is irreversible -- the key immediately stops working for all API requests. Use social_api_list_keys to find th</td><td><code></code></td></tr><tr><td><code>social_api_list_account_pages</code></td><td>List pages (e.g. Facebook Pages) for a connected account. Returns page IDs, names, default/active status. Use the returned page IDs as the page_id par</td><td><code></code></td></tr><tr><td><code>social_api_update_account_page</code></td><td>Update a page&#x27;s default or active status for a connected account. Set is_default=true to make this the default page for publishing and inbox operation</td><td><code></code></td></tr></tbody></table>
+<h4>Call result preview</h4><pre class="call">fetch failed</pre>
 </div>
 
 <div class="card" data-reveal>
@@ -97,7 +100,7 @@ run, or email <a href="mailto:xion.dev7@gmail.com">xion.dev7@gmail.com</a>.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-11-18 08:51 UTC</p>
+generated 2026-12-01 08:50 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

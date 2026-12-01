@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Live smoke-test report for MCP server ai.wavespeed/mcp: UNTESTED.">
+<meta name="description" content="Live smoke-test report for MCP server ai.wavespeed/mcp: PASS, 16 tools.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fd">
 <meta property="og:title" content="MCP Health Index — WaveSpeed">
-<meta property="og:description" content="Live smoke-test report for MCP server ai.wavespeed/mcp: UNTESTED.">
+<meta property="og:description" content="Live smoke-test report for MCP server ai.wavespeed/mcp: PASS, 16 tools.">
 <meta property="og:image" content="https://itsxwang.github.io/mcp-health/og/ai.wavespeed-mcp.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MCP Health Index — WaveSpeed">
-<meta name="twitter:description" content="Live smoke-test report for MCP server ai.wavespeed/mcp: UNTESTED.">
+<meta name="twitter:description" content="Live smoke-test report for MCP server ai.wavespeed/mcp: PASS, 16 tools.">
 <meta name="twitter:image" content="https://itsxwang.github.io/mcp-health/og/ai.wavespeed-mcp.png">
 <title>MCP Health Index — WaveSpeed</title>
 <link rel="preload" href="../fonts/spacegrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,28 +37,31 @@ document.documentElement.dataset.theme=t;})();</script>
 <header class="hero"><div class="wrap">
 <p class="eyebrow">smoke-test report</p>
 <div class="verdict">
-<div class="verdict-chip v-untested"><span>UNTESTED</span></div>
+<div class="verdict-chip v-pass"><span>PASS</span></div>
 <div class="verdict-meta">
 <h1>WaveSpeed</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>–</code>
-<span class="dotsep">·</span> not yet tested (queued)</p>
+<p class="tagline"><span class="mute">stage:</span> <code>call</code>
+<span class="dotsep">·</span> last tested <strong>2026-12-01</strong> · full run took 16.10s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.wavespeed-mcp.svg" alt="badge" width="208" height="20">
 </div>
 </div></header>
 <main class="wrap">
-<div class="card" data-reveal><p class="subnote">No error output was captured for this run.</p></div>
+<div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl err">wavespeed-mcp: connected (stdio)</span></pre>
+</div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>❌</td><td>–</td><td></td></tr></tbody></table>
-<p>Launch argv: <code></code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>13.40s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>2.38s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.09s</td><td></td></tr><tr><td><code>list_resources</code></td><td>✅</td><td>0.01s</td><td></td></tr><tr><td><code>call</code></td><td>✅</td><td>0.03s</td><td>tool=list_models args={}</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-qu7whok8/node_modules/@wavespeed/mcp/dist/index.js</code>
 </p>
 </div>
 <div class="card" data-reveal>
-<h3>Tools <span class="num">(0)</span></h3>
-<p class="subnote">none listed</p>
-
+<h3>Tools <span class="num">(16)</span></h3>
+<table class="tools"><thead><tr><th>name</th><th>description</th><th>required args</th></tr></thead><tbody><tr><td><code>list_models</code></td><td>Search the live WaveSpeed model catalog (image, video, audio, 3D). Returns model IDs usable with run_model. Do not invent model IDs — always pick one </td><td><code></code></td></tr><tr><td><code>get_model_schema</code></td><td>Get a model&#x27;s real input schema (required fields, properties, defaults). Call this before run_model so inputs match what the model actually accepts.</td><td><code></code></td></tr><tr><td><code>run_model</code></td><td>Run any WaveSpeed model. input keys come from get_model_schema; unknown keys are rejected before submission. Local files: pass &quot;@./path&quot; in a media fi</td><td><code></code></td></tr><tr><td><code>generate_image</code></td><td>Create an image from a text description with the same models as the WaveSpeed /chat page (seedream-5-5, seedream-5-pro, nano-banana-2.1, nano-banana-2</td><td><code></code></td></tr><tr><td><code>edit_image</code></td><td>Change existing images with the same models as the WaveSpeed /chat page: edits, restyles, backgrounds, adding or removing things, combining several im</td><td><code></code></td></tr><tr><td><code>generate_video</code></td><td>Create a video with the same models as the WaveSpeed /chat page (default seedance-2.5). Give first_frame to animate an image; give reference_images / </td><td><code></code></td></tr><tr><td><code>edit_video</code></td><td>Edit an existing video with the same models as the WaveSpeed /chat page. Name the video and any references in the prompt (e.g. &quot;replace the cat in @vi</td><td><code></code></td></tr><tr><td><code>extend_video</code></td><td>Continue an existing video with new footage after its end, with the same models as the WaveSpeed /chat page. Turbo models cannot extend. In the prompt</td><td><code></code></td></tr><tr><td><code>get_price</code></td><td>Estimate the cost of a run before executing it (no charge). Provide the same input you would pass to run_model — pricing often depends on inputs like </td><td><code></code></td></tr><tr><td><code>get_balance</code></td><td>Show the WaveSpeed account credit balance, with the link to top up.</td><td><code></code></td></tr><tr><td><code>list_predictions</code></td><td>List past predictions (run history), newest window first. Defaults to the last 24 hours; pass since/until (ISO or YYYY-MM-DD) for other ranges. Use ge</td><td><code></code></td></tr><tr><td><code>list_billings</code></td><td>List itemized charges and refunds (billing records). Requires an API key with Billing access.</td><td><code></code></td></tr><tr><td><code>get_usage</code></td><td>Usage statistics: spend, request counts, daily series and per-model breakdown. Defaults to the last 7 days. Requires an API key with Billing access.</td><td><code></code></td></tr><tr><td><code>delete_predictions</code></td><td>Delete finished predictions from this account&#x27;s run history, up to 100 at a time. This is a soft delete: each record stays, with status &quot;deleted&quot; and </td><td><code></code></td></tr><tr><td><code>upload_file</code></td><td>Upload a local file to WaveSpeed and get its hosted URL (identical bytes reuse the same upload for 24h). Usually unnecessary — run_model handles &quot;@./p</td><td><code></code></td></tr><tr><td><code>get_prediction</code></td><td>Fetch the status and outputs of a past or in-flight prediction by id — use to pick up a run that returned done=false. Pass wait_seconds to keep waitin</td><td><code></code></td></tr></tbody></table>
+<h4>Call result preview</h4><pre class="call">No WaveSpeed API key configured. Set WAVESPEED_API_KEY, or run `wavespeed login`.</pre>
 </div>
 
 <div class="card" data-reveal>
@@ -97,7 +100,7 @@ run, or email <a href="mailto:xion.dev7@gmail.com">xion.dev7@gmail.com</a>.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-11-18 08:51 UTC</p>
+generated 2026-12-01 08:50 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

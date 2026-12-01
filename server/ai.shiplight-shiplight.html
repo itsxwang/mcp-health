@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Live smoke-test report for MCP server ai.shiplight/shiplight: UNTESTED.">
+<meta name="description" content="Live smoke-test report for MCP server ai.shiplight/shiplight: PARTIAL, 12 tools.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fd">
 <meta property="og:title" content="MCP Health Index — Shiplight">
-<meta property="og:description" content="Live smoke-test report for MCP server ai.shiplight/shiplight: UNTESTED.">
+<meta property="og:description" content="Live smoke-test report for MCP server ai.shiplight/shiplight: PARTIAL, 12 tools.">
 <meta property="og:image" content="https://itsxwang.github.io/mcp-health/og/ai.shiplight-shiplight.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MCP Health Index — Shiplight">
-<meta name="twitter:description" content="Live smoke-test report for MCP server ai.shiplight/shiplight: UNTESTED.">
+<meta name="twitter:description" content="Live smoke-test report for MCP server ai.shiplight/shiplight: PARTIAL, 12 tools.">
 <meta name="twitter:image" content="https://itsxwang.github.io/mcp-health/og/ai.shiplight-shiplight.png">
 <title>MCP Health Index — Shiplight</title>
 <link rel="preload" href="../fonts/spacegrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,27 +37,54 @@ document.documentElement.dataset.theme=t;})();</script>
 <header class="hero"><div class="wrap">
 <p class="eyebrow">smoke-test report</p>
 <div class="verdict">
-<div class="verdict-chip v-untested"><span>UNTESTED</span></div>
+<div class="verdict-chip v-partial"><span>PARTIAL</span></div>
 <div class="verdict-meta">
 <h1>Shiplight</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>–</code>
-<span class="dotsep">·</span> not yet tested (queued)</p>
+<p class="tagline"><span class="mute">stage:</span> <code>call</code>
+<span class="dotsep">·</span> last tested <strong>2026-12-01</strong> · full run took 56.22s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.shiplight-shiplight.svg" alt="badge" width="208" height="20">
 </div>
 </div></header>
 <main class="wrap">
-<div class="card" data-reveal><p class="subnote">No error output was captured for this run.</p></div>
+<div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl err">[INFO] Shiplight MCP Server running on stdio</span></pre>
+</div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>❌</td><td>–</td><td></td></tr></tbody></table>
-<p>Launch argv: <code></code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>51.57s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>4.36s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.02s</td><td></td></tr><tr><td><code>list_resources</code></td><td>✅</td><td>0.01s</td><td></td></tr><tr><td><code>call</code></td><td>❌</td><td>0.02s</td><td>tool=get_page_info args={} — MCPError: MCP error -32603: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "session_id"
+    ],
+    "message": "Required"
+  }
+]</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-z3rfhbwh/node_modules/@shiplightai/mcp/dist/index.js</code>
 </p>
 </div>
 <div class="card" data-reveal>
-<h3>Tools <span class="num">(0)</span></h3>
-<p class="subnote">none listed</p>
+<h3>Tools <span class="num">(12)</span></h3>
+<table class="tools"><thead><tr><th>name</th><th>description</th><th>required args</th></tr></thead><tbody><tr><td><code>new_session</code></td><td>Create a new browser session with optional device emulation. Returns a session_id for subsequent operations. Use storage_state_path to restore a previ</td><td><code></code></td></tr><tr><td><code>save_storage_state</code></td><td>Save the browser session&#x27;s storage state (cookies, localStorage, IndexedDB) to a file. Use this after logging in to cache the session for fast restore</td><td><code></code></td></tr><tr><td><code>close_session</code></td><td>Close a browser session. Omit session_id entirely to close ALL open sessions.</td><td><code></code></td></tr><tr><td><code>navigate</code></td><td>Navigate to a URL in an existing browser session.
+
+Examples:
+- Navigate to a specific page: url=&quot;https://example.com/login&quot;
+- Stay at current page and</td><td><code></code></td></tr><tr><td><code>get_page_info</code></td><td>Get basic page information (URL and title) without taking a screenshot.
+
+Use this as a lightweight way to check what page you&#x27;re on.
+For visual inspec</td><td><code></code></td></tr><tr><td><code>inspect_page</code></td><td>Inspect the current page: extracts the DOM tree and saves a Set-of-Mark screenshot.
+
+Returns the DOM file path (with element indices [0], [1], etc. fo</td><td><code></code></td></tr><tr><td><code>act</code></td><td>Execute browser actions using element indices from inspect_page.
+
+CRITICAL: Before your first act call, you MUST read resource &#x27;shiplight://schemas/ac</td><td><code></code></td></tr><tr><td><code>get_locators</code></td><td>Extract Playwright locators for one or more elements by index. Call inspect_page first.
+
+Returns locator, xpath, frame path, tag name, and text for ea</td><td><code></code></td></tr><tr><td><code>get_browser_console_logs</code></td><td>Get console logs from the browser (errors, warnings, etc.)</td><td><code></code></td></tr><tr><td><code>get_browser_network_logs</code></td><td>Get network request logs from the browser</td><td><code></code></td></tr><tr><td><code>generate_html_report</code></td><td>Generate a self-contained HTML session report. Can be called while the session is live OR after close_session. Embeds per-step screenshots, an optiona</td><td><code></code></td></tr><tr><td><code>attach_to_browser</code></td><td>Connect to a browser for testing. Two modes:
+1. Direct CDP: pass cdp_url (e.g. from a debugger&#x27;s /api/browser-cdp endpoint) to connect directly via Ch</td><td><code></code></td></tr></tbody></table>
 
 </div>
 
@@ -97,7 +124,7 @@ run, or email <a href="mailto:xion.dev7@gmail.com">xion.dev7@gmail.com</a>.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-11-18 08:51 UTC</p>
+generated 2026-12-01 08:50 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

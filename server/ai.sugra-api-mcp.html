@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Live smoke-test report for MCP server ai.sugra/api-mcp: UNTESTED.">
+<meta name="description" content="Live smoke-test report for MCP server ai.sugra/api-mcp: PASS, 8 tools.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fd">
 <meta property="og:title" content="MCP Health Index — Sugra MCP">
-<meta property="og:description" content="Live smoke-test report for MCP server ai.sugra/api-mcp: UNTESTED.">
+<meta property="og:description" content="Live smoke-test report for MCP server ai.sugra/api-mcp: PASS, 8 tools.">
 <meta property="og:image" content="https://itsxwang.github.io/mcp-health/og/ai.sugra-api-mcp.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MCP Health Index — Sugra MCP">
-<meta name="twitter:description" content="Live smoke-test report for MCP server ai.sugra/api-mcp: UNTESTED.">
+<meta name="twitter:description" content="Live smoke-test report for MCP server ai.sugra/api-mcp: PASS, 8 tools.">
 <meta name="twitter:image" content="https://itsxwang.github.io/mcp-health/og/ai.sugra-api-mcp.png">
 <title>MCP Health Index — Sugra MCP</title>
 <link rel="preload" href="../fonts/spacegrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,28 +37,61 @@ document.documentElement.dataset.theme=t;})();</script>
 <header class="hero"><div class="wrap">
 <p class="eyebrow">smoke-test report</p>
 <div class="verdict">
-<div class="verdict-chip v-untested"><span>UNTESTED</span></div>
+<div class="verdict-chip v-pass"><span>PASS</span></div>
 <div class="verdict-meta">
 <h1>Sugra MCP</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>–</code>
-<span class="dotsep">·</span> not yet tested (queued)</p>
+<p class="tagline"><span class="mute">stage:</span> <code>call</code>
+<span class="dotsep">·</span> last tested <strong>2026-12-01</strong> · full run took 31.47s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.sugra-api-mcp.svg" alt="badge" width="208" height="20">
 </div>
 </div></header>
 <main class="wrap">
-<div class="card" data-reveal><p class="subnote">No error output was captured for this run.</p></div>
+<div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl mut">Processing request of type ListToolsRequest</span><span class="tl mut">Processing request of type ListResourcesRequest</span><span class="tl mut">Processing request of type CallToolRequest</span></pre>
+</div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>❌</td><td>–</td><td></td></tr></tbody></table>
-<p>Launch argv: <code></code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>27.00s</td><td>pypi:python -m</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>3.95s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.01s</td><td></td></tr><tr><td><code>list_resources</code></td><td>✅</td><td>0.01s</td><td></td></tr><tr><td><code>call</code></td><td>✅</td><td>0.01s</td><td>tool=sugra_entity_lookup args={}</td></tr></tbody></table>
+<p>Launch argv: <code>/tmp/opencode/mcphi-runs/mcphi-run-fg7f1jk3/venv/bin/python -m sugra_api_mcp</code>
 </p>
 </div>
 <div class="card" data-reveal>
-<h3>Tools <span class="num">(0)</span></h3>
-<p class="subnote">none listed</p>
+<h3>Tools <span class="num">(8)</span></h3>
+<table class="tools"><thead><tr><th>name</th><th>description</th><th>required args</th></tr></thead><tbody><tr><td><code>sugra_entity_screen</code></td><td>Screen a person or organization name against the Sugra sanctions corpus.
 
+Returns a SCREENING SIGNAL, not a compliance determination. Sugra is a
+techn</td><td><code></code></td></tr><tr><td><code>sugra_entity_lookup</code></td><td>Resolve an entity by identifier and return its composed KYB envelope.
+
+`anchor` is `lei` (Legal Entity Identifier, resolved via the GLEIF registry)
+or</td><td><code></code></td></tr><tr><td><code>search_endpoints</code></td><td>Search the bundled Sugra endpoint catalog by natural-language query.
+
+Use this to pick an operation_id. It does not fetch data. Typical loop:
+1. searc</td><td><code></code></td></tr><tr><td><code>describe_endpoint</code></td><td>Describe one Sugra API endpoint by operation_id.
+
+Includes agent_hints (duration_class fast/slow/heavy, max_concurrency,
+bulk billing) so you can budg</td><td><code></code></td></tr><tr><td><code>call_endpoint</code></td><td>Call a Sugra API endpoint by operation_id from the bundled catalog.
+
+Plan calls with describe_endpoint&#x27;s agent_hints: duration_class &quot;fast&quot;
+usually re</td><td><code></code></td></tr><tr><td><code>list_toolsets</code></td><td>List catalog groups with endpoint counts and short descriptions.
+
+Use the group names as the toolset filter on search_endpoints. This
+does not call th</td><td><code></code></td></tr><tr><td><code>fetch_data</code></td><td>One-step fetch: find the best Sugra endpoint for the query and call it.
+
+Combines search_endpoints + call_endpoint into a single round trip. Use
+this </td><td><code></code></td></tr><tr><td><code>list_sources</code></td><td>List source families in the bundled catalog with endpoint counts.
+
+Use the family names as the source filter on search_endpoints. This
+does not call t</td><td><code></code></td></tr></tbody></table>
+<h4>Call result preview</h4><pre class="call">Error executing tool sugra_entity_lookup: 2 validation errors for sugra_entity_lookupArguments
+anchor
+  Field required [type=missing, input_value={}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+value
+  Field required [type=missing, input_value={}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing</pre>
 </div>
 
 <div class="card" data-reveal>
@@ -97,7 +130,7 @@ run, or email <a href="mailto:xion.dev7@gmail.com">xion.dev7@gmail.com</a>.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-11-18 08:51 UTC</p>
+generated 2026-12-01 08:50 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>
