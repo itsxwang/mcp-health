@@ -124,7 +124,8 @@ thead th{position:sticky;top:0;z-index:1;background:var(--card2);color:var(--mut
 thead th:hover{color:var(--ink)}
 thead th.asc::after{content:" ↑"}
 thead th.desc::after{content:" ↓"}
-th.num,td.num{font-family:var(--font-mono);font-size:13px;letter-spacing:-.01em}
+th.num,td.num{font-family:var(--font-mono);font-size:13px;letter-spacing:-.01em;white-space:nowrap}
+td.lic{white-space:nowrap}
 tbody tr{transition:background .15s ease}
 tbody tr:hover td{background:var(--card2)}
 tr.stalerow td{opacity:.6}
