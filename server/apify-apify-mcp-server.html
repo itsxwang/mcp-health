@@ -40,8 +40,8 @@ document.documentElement.dataset.theme=t;})();</script>
 <div class="verdict-chip v-fail"><span>FAIL</span></div>
 <div class="verdict-meta">
 <h1>@apify/actors-mcp-server</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>wall_timeout</code>
-<span class="dotsep">·</span> last tested <strong>2026-12-01</strong></p>
+<p class="tagline"><span class="mute">stage:</span> <code>handshake</code>
+<span class="dotsep">·</span> last tested <strong>2026-12-01</strong> · full run took 33.85s</p>
 </div>
 <img class="verdict-badge" src="../badges/apify-apify-mcp-server.svg" alt="badge" width="208" height="20">
 </div>
@@ -49,13 +49,19 @@ document.documentElement.dataset.theme=t;})();</script>
 <main class="wrap">
 <div class="term" data-reveal>
 <div class="term-bar"><i></i><i></i><i></i><span>captured error — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl err">parent wall-timeout: SIGKILL to process group</span></pre>
+<pre class="term-body"><span class="tl err">handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</span></pre>
+</div><div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>harness errors — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl err">handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</span></pre>
+</div><div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl err">[31mERROR[39m APIFY_TOKEN is required but not set in the environment variables or in ~/.apify/auth.json</span><span class="tl mut">APIFY_TOKEN is required but not set in the environment variables or in ~/.apify/auth.json</span></pre>
 </div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>❌</td><td>–</td><td></td></tr></tbody></table>
-<p>Launch argv: <code></code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>26.54s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>❌</td><td>–</td><td>handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-8lj37avt/node_modules/@apify/actors-mcp-server/dist/stdio.js</code>
 </p>
 </div>
 <div class="card" data-reveal>
@@ -100,7 +106,7 @@ run, or email <a href="mailto:xion.dev7@gmail.com">xion.dev7@gmail.com</a>.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-01 08:58 UTC</p>
+generated 2026-12-01 09:03 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

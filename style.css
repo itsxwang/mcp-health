@@ -119,7 +119,7 @@ main.wrap{padding-top:34px;padding-bottom:56px}
 .table-scroll{overflow-x:auto}
 @media (max-width:720px){ .table-scroll table{min-width:680px} }
 table{width:100%;border-collapse:collapse;font-size:14px}
-th,td{padding:10px 14px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}
+th,td{padding:10px 10px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}
 thead th{position:sticky;top:0;z-index:1;background:var(--card2);color:var(--muted);font:600 13px var(--font-body);cursor:pointer;user-select:none;white-space:nowrap}
 thead th:hover{color:var(--ink)}
 thead th.asc::after{content:" ↑"}
