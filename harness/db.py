@@ -112,9 +112,16 @@ def record_result(con: sqlite3.Connection, result: dict) -> None:
 
 
 def candidates(con: sqlite3.Connection, only_untested: bool = True, limit: int | None = None) -> list[sqlite3.Row]:
+    if only_untested:
+        order = "ORDER BY (origin <> 'submit'), (stars IS NULL), stars DESC, name ASC"
+    else:
+        # Force re-tests: never-tested first, then least-recently-tested, so a
+        # daily batch rotates through the whole index instead of re-testing the
+        # same popular servers forever.
+        order = "ORDER BY tested_at IS NOT NULL, tested_at ASC, (origin <> 'submit'), name ASC"
     sql = ("SELECT * FROM servers WHERE source IN ('npm','pypi','command') "
            + ("AND tested_at IS NULL " if only_untested else "")
-           + "ORDER BY (origin <> 'submit'), (stars IS NULL), stars DESC, name ASC")
+           + order)
     if limit:
         sql += f" LIMIT {int(limit)}"
     return con.execute(sql).fetchall()
