@@ -10,6 +10,10 @@ detail pages and embeddable badges.
 > compatibility tests. Smithery's hosted service shut down Oct 31, 2026. This project
 > fills that gap from the bottom: run the code, publish what happens.
 
+**Latest snapshot (2026-12-02):** 359 servers tested — 99 pass, 24 partial, 236 fail.
+The failure-stage breakdown and caveats are in the write-up:
+[I smoke-tested 359 MCP servers with zero credentials](https://dev.to/xiondev/i-smoke-tested-359-mcp-servers-with-zero-credentials-only-28-passed-5220).
+
 ## What's in the index
 
 | status | meaning |
