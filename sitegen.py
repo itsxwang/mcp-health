@@ -345,7 +345,7 @@ def index_page(rows, con, out: Path, base: str) -> None:
 <td class="num" data-v="{r['handshake_s'] if r['handshake_s'] is not None else -1}">{fmt_s(r['handshake_s'])}</td>
 <td class="num" data-v="{r['call_s'] if r['call_s'] is not None else -1}">{fmt_ms(r['call_s'])}</td>
 <td class="num" data-v="{esc(r['tested_at'] or '0000')}">{tested_stamp(r)}</td>
-<td data-v="{esc(r['license'] or '')}">{esc(r['license'] or '–')}</td>
+<td class="lic" data-v="{esc(r['license'] or '')}">{esc(r['license'] or '–')}</td>
 <td class="num" data-v="{esc(r['pushed_at'] or '')}">{fmt_dt(r['pushed_at'])}</td>
 <td class="num" data-v="{r['stars'] or 0}">{fmt_int(r['stars'])}</td>
 </tr>''')
@@ -496,6 +496,25 @@ ingests open submission issues automatically, adds them to the queue, and tests 
 next batch — results appear on this site within ~24h. No signup, no cost.
 <div class="cta-row"><a class="btn btn-primary" href="{SUBMIT_URL}">Open the submission form</a>
 <a class="btn btn-ghost" href="summary.html">Exact run environment</a></div>
+</div>
+
+<h2>Need a private, config-aware run?</h2>
+<div class="card">
+<strong>Private report — $19, paid in BTC/ETH/SOL, delivered by email.</strong>
+<p>The public index measures zero-config bootability with inert credentials. A private
+report runs your package with your own non-secret configuration and diagnoses the exact
+failure point:</p>
+<ul>
+<li>install → handshake → <code>tools/list</code> → one read-only call, with timings and
+the exact captured error;</li>
+<li>the tool list and the relevant stderr tail;</li>
+<li>three concrete fixes, ranked;</li>
+<li>one re-run after you ship a fix.</li>
+</ul>
+<p><strong>Do not send secrets or private keys</strong> — env names and placeholders only.
+Delivery within 2 business days. Email
+<a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a> with the package name, pinned version,
+and config; I reply with the payment address and a confirmation.</p>
 </div>
 
 <h2>FAQ</h2>
@@ -1076,12 +1095,13 @@ main.wrap{padding-top:34px;padding-bottom:56px}
 .table-scroll{overflow-x:auto}
 @media (max-width:720px){ .table-scroll table{min-width:680px} }
 table{width:100%;border-collapse:collapse;font-size:14px}
-th,td{padding:10px 14px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}
+th,td{padding:10px 10px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}
 thead th{position:sticky;top:0;z-index:1;background:var(--card2);color:var(--muted);font:600 13px var(--font-body);cursor:pointer;user-select:none;white-space:nowrap}
 thead th:hover{color:var(--ink)}
 thead th.asc::after{content:" ↑"}
 thead th.desc::after{content:" ↓"}
-th.num,td.num{font-family:var(--font-mono);font-size:13px;letter-spacing:-.01em}
+th.num,td.num{font-family:var(--font-mono);font-size:13px;letter-spacing:-.01em;white-space:nowrap}
+td.lic{white-space:nowrap}
 tbody tr{transition:background .15s ease}
 tbody tr:hover td{background:var(--card2)}
 tr.stalerow td{opacity:.6}
