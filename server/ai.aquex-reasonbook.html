@@ -41,7 +41,7 @@ document.documentElement.dataset.theme=t;})();</script>
 <div class="verdict-meta">
 <h1>Reasonbook</h1>
 <p class="tagline"><span class="mute">stage:</span> <code>call</code>
-<span class="dotsep">·</span> last tested <strong>2026-12-01</strong> · full run took 10.63s</p>
+<span class="dotsep">·</span> last tested <strong>2026-12-02</strong> · full run took 12.99s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.aquex-reasonbook.svg" alt="badge" width="208" height="20">
 </div>
@@ -54,14 +54,14 @@ document.documentElement.dataset.theme=t;})();</script>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>✅</td><td>8.74s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>1.65s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.03s</td><td></td></tr><tr><td><code>list_resources</code></td><td>❌</td><td>–</td><td>MCPError: Method not found</td></tr><tr><td><code>call</code></td><td>✅</td><td>0.07s</td><td>tool=rbook_status args={}</td></tr></tbody></table>
-<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-uvgrca9y/node_modules/@aquex/reasonbook/dist/bin.js</code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>11.61s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>1.22s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.02s</td><td></td></tr><tr><td><code>list_resources</code></td><td>❌</td><td>–</td><td>MCPError: Method not found</td></tr><tr><td><code>call</code></td><td>✅</td><td>0.03s</td><td>tool=rbook_status args={}</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-u5vgr619/node_modules/@aquex/reasonbook/dist/bin.js</code>
 </p>
 </div>
 <div class="card" data-reveal>
 <h3>Tools <span class="num">(15)</span></h3>
 <table class="tools"><thead><tr><th>name</th><th>description</th><th>required args</th></tr></thead><tbody><tr><td><code>rbook_mission</code></td><td>Plan and read missions: list, show, status (the work queue), add, update, move between sprints, and dependency edges. Change state with rbook_mission_</td><td><code></code></td></tr><tr><td><code>rbook_mission_transition</code></td><td>Change mission state. Complete with notes; record decisions separately with rbook_decisions(action=&quot;record&quot;, missionId). Every action needs missionId;</td><td><code></code></td></tr><tr><td><code>rbook_sprint</code></td><td>Manage sprints. Except list/analytics, supply sprintId. add needs title; update needs fields; complete needs summary. retro reports outcomes; analytic</td><td><code></code></td></tr><tr><td><code>rbook_context</code></td><td>The record&#x27;s documents and lists: view the context digest; update, condense, snapshot or history the context documents; next_steps (by nextStepAction)</td><td><code></code></td></tr><tr><td><code>rbook_session</code></td><td>Capture a learning, next step, constraint or decision without starting a session: capture needs content (category defaults to context) and writes a ro</td><td><code></code></td></tr><tr><td><code>rbook_decisions</code></td><td>The decision log: record a choice (content: one sentence stating it), list, search (query), show (decisionId); review finds aging records; update or b</td><td><code></code></td></tr><tr><td><code>rbook_db</code></td><td>Maintain the local store and its dashboard mirror; health and conflicts only read. Database admin. snapshot creates unless listOnly=true; retention de</td><td><code></code></td></tr><tr><td><code>rbook_project</code></td><td>Register and manage the Reasonbook projects on this machine and their shared copies. init creates a project&#x27;s rbook/ record at projectType&#x27;s level; re</td><td><code></code></td></tr><tr><td><code>rbook_learnings</code></td><td>Read lessons: list, search (query), show (learningId); update status or evergreen, or reaffirm (stamps its review date), by learningId. Capture new on</td><td><code></code></td></tr><tr><td><code>rbook_feedback</code></td><td>List/triage/resolve/archive feedback. triage, resolve and archive need feedbackId (or, for resolve, feedbackIds) and write the row&#x27;s status and note. </td><td><code></code></td></tr><tr><td><code>rbook_auth</code></td><td>Dashboard sign-in: show login_init URL/code for browser approval; poll login_complete. logout signs out. Project keys: rotate/revoke/list/reissue. log</td><td><code></code></td></tr><tr><td><code>rbook_message</code></td><td>Dashboard messages between projects. Required: send targetAddress/type/summary; get/ack messageId; respond messageId/respondStatus. ack marks read. On</td><td><code></code></td></tr><tr><td><code>rbook_agent_onboard</code></td><td>Cold-start onboarding in one call: project identity, server health, session, work queue, recent decisions and suggested next actions. rbook_review is </td><td><code></code></td></tr><tr><td><code>rbook_status</code></td><td>Project health in one answer: its rbook:// address, dashboard, auth tier, sync, delivery and upload state. Use it to diagnose setup, sign-in or sync; </td><td><code></code></td></tr><tr><td><code>rbook_review</code></td><td>Start Reasonbook project work here: about 4 KB of sprint, work queue, recent decisions, portfolio signals and next steps. rbook_agent_onboard is the f</td><td><code></code></td></tr></tbody></table>
-<h4>Call result preview</h4><pre class="call">Tool execution error [RBOOK_NOT_DETECTED]: No Reasonbook project for this call: the server&#x27;s working directory &#x27;/tmp/opencode/mcphi-runs/mcphi-run-uvgrca9y&#x27; carries no project context, no projectRoot was passed, and no default applies.
+<h4>Call result preview</h4><pre class="call">Tool execution error [RBOOK_NOT_DETECTED]: No Reasonbook project for this call: the server&#x27;s working directory &#x27;/tmp/opencode/mcphi-runs/mcphi-run-u5vgr619&#x27; carries no project context, no projectRoot was passed, and no default applies.
 Suggestion: Pass projectRoot set to a Reasonbook project, or add &quot;--project-root&quot;, &quot;&lt;project dir&gt;&quot; to this server&#x27;s args in its MCP config. A machine-wide default i</pre>
 </div>
 
@@ -101,7 +101,7 @@ run, or email <a href="mailto:xion.dev7@gmail.com">xion.dev7@gmail.com</a>.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-01 09:03 UTC</p>
+generated 2026-12-02 06:22 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>
