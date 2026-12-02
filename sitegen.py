@@ -318,7 +318,7 @@ def data_json(rows, con, out: Path, base: str) -> None:
 def index_page(rows, con, out: Path, base: str) -> None:
     s = stats(rows)
     tested_n, pass_n, pass_pr, fail_pr = pass_rate(rows)
-    headline = (f"{fail_pr:.0f}% of MCP servers we tested don't pass a basic smoke test"
+    headline = (f"{fail_pr:.0f}% of MCP servers we tested don't pass a zero-config smoke test"
                 if tested_n else "isolated smoke tests, run daily")
     fail_stage_counts: dict[str, int] = {}
     for r in rows:
@@ -356,7 +356,7 @@ def index_page(rows, con, out: Path, base: str) -> None:
 <p class="eyebrow">automated, isolated smoke tests — not a curated list</p>
 <h1>MCP Health Index</h1>
 <p class="headline"><span data-count="{fail_pr:.0f}" data-suffix="%">{fail_pr:.0f}%</span> of MCP servers we tested
-don't pass a basic smoke test</p>
+don't pass a zero-config smoke test</p>
 <p class="tagline">We actually <em>ran</em> them. Every tested entry was installed in a
 throwaway sandbox and driven as a real stdio MCP client: install → handshake → list tools
 → one read-only call. Results are recomputed from live runs and re-checked daily —
@@ -860,7 +860,7 @@ def main() -> int:
             if ogimg.available():
                 tested_n, pass_n, pass_pr, fail_pr = pass_rate(rows)
                 s = stats(rows)
-                headline = (f"{fail_pr:.0f}% of MCP servers we tested don't pass a basic smoke test"
+                headline = (f"{fail_pr:.0f}% of MCP servers we tested don't pass a zero-config smoke test"
                             if tested_n else "isolated smoke tests, run daily")
                 if ogimg.index_image(out / "og" / "index.png", headline, s, args.base_url):
                     n_og += 1
