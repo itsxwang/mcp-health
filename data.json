@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T08:32:42Z",
+ "generated_at": "2026-12-02T08:45:28Z",
  "base_url": "https://itsxwang.github.io/mcp-health",
  "environment": {
   "net_isolation": "bubblewrap --unshare-net",
