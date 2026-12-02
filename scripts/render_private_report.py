@@ -305,7 +305,7 @@ def diagnosis(result: dict, missing_env: list[str]) -> str:
     return "The run did not complete the full pipeline."
 
 
-def render(result: dict, spec: dict, client: str) -> str:
+def render(result: dict, spec: dict, client: str, sample: bool = False) -> str:
     slug = result.get("slug") or spec.get("slug") or "server"
     name = spec.get("title") or result.get("name") or slug
     package = spec.get("identifier") or result.get("name") or slug
@@ -398,6 +398,7 @@ def render(result: dict, spec: dict, client: str) -> str:
   .note {{ background: #f0fdfa; border: 1px solid #99f6e4; border-radius: 10px; padding: 14px 16px; font-size: 14px; }}
   footer {{ padding: 22px 40px 30px; border-top: 1px solid #e2e8f0; color: #64748b; font-size: 12.5px; }}
   .print {{ float: right; margin-top: 4px; border: 1px solid #cbd5e1; background: #fff; color: #0f172a; border-radius: 8px; padding: 7px 12px; font: inherit; font-size: 13px; cursor: pointer; }}
+  .sample {{ background: #fffbeb; border-bottom: 1px solid #fde68a; color: #92400e; padding: 10px 40px; font-size: 13px; font-weight: 600; }}
   a {{ color: #0f766e; }}
   @media (max-width: 640px) {{
     .page {{ margin: 0; border-radius: 0; }}
@@ -422,6 +423,7 @@ def render(result: dict, spec: dict, client: str) -> str:
   <div class="meta">{esc(package)} {('· v' + esc(version)) if version != '—' else ''} · {esc(now)} · {esc(report_id)}</div>
   <div class="badge {verdict_class}">{esc(verdict_line)}</div>
 </header>
+{('<div class="sample">SAMPLE REPORT — a real run of a public package, published with the package&rsquo;s public error output. Your report uses your own pinned version and configuration.</div>') if sample else ''}
 <main>
   <h2>Summary</h2>
   <div class="summary {verdict_class}">
@@ -481,10 +483,11 @@ def main() -> int:
     parser.add_argument("--spec", help="spec JSON used for the run (for package/version metadata)")
     parser.add_argument("--out", required=True, help="output HTML path")
     parser.add_argument("--client", default="", help="optional client name/email for the footer")
+    parser.add_argument("--sample", action="store_true", help="add a visible SAMPLE banner (for the public example)")
     args = parser.parse_args()
     result = load(args.result)
     spec = load(args.spec)
-    html_doc = render(result, spec, args.client)
+    html_doc = render(result, spec, args.client, sample=args.sample)
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(html_doc, encoding="utf-8")

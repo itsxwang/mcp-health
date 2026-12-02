@@ -514,9 +514,10 @@ the exact captured error;</li>
 <li>one re-run after you ship a fix.</li>
 </ul>
 <p><strong>Do not send secrets or private keys</strong> — env names and placeholders only.
-Delivery within 2 business days. One re-run after you ship a fix is included.</p>
+You get a self-contained HTML report by email within 2 business days. One re-run after you ship a fix is included.</p>
 <div class="cta-row"><a class="btn btn-primary" href="https://itsxwang.github.io/cash-register/tools/mcp-private-report/checkout.html">Buy the private report — $19</a>
 <a class="btn btn-ghost" href="mailto:{CONTACT_EMAIL}?subject=MCP%20private%20report%20question">Ask a question first</a></div>
+<p class="hint"><a href="sample-private-report.html">See a real sample report →</a> (public package, actual error output).</p>
 </div>
 
 <h2>FAQ</h2>
