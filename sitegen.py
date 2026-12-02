@@ -370,6 +370,8 @@ see <a href="methodology.html">exactly how</a>.</p>
 <a class="btn btn-primary" href="{SUBMIT_URL}">Get your server tested — free</a>
 <a class="btn btn-ghost" href="methodology.html">Read the methodology</a>
 </div>
+<p class="subnote">Server author with a config-dependent server?
+<a href="https://itsxwang.github.io/cash-register/tools/mcp-private-report/checkout.html">Get a private, config-aware run — $19</a>.</p>
 </div></header>
 <main class="wrap">
 <div class="card table-card">
@@ -512,9 +514,9 @@ the exact captured error;</li>
 <li>one re-run after you ship a fix.</li>
 </ul>
 <p><strong>Do not send secrets or private keys</strong> — env names and placeholders only.
-Delivery within 2 business days. Email
-<a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a> with the package name, pinned version,
-and config; I reply with the payment address and a confirmation.</p>
+Delivery within 2 business days. One re-run after you ship a fix is included.</p>
+<div class="cta-row"><a class="btn btn-primary" href="https://itsxwang.github.io/cash-register/tools/mcp-private-report/checkout.html">Buy the private report — $19</a>
+<a class="btn btn-ghost" href="mailto:{CONTACT_EMAIL}?subject=MCP%20private%20report%20question">Ask a question first</a></div>
 </div>
 
 <h2>FAQ</h2>
@@ -813,7 +815,11 @@ def detail_page(r, out: Path, base: str) -> None:
 <p>Wrong package metadata, a flaky run, or your server needs credentials to boot?
 <a href="{SUBMIT_URL}">Open a submission issue</a> and it will be re-tested by the daily
 run, or email <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a>.</p>
-<div class="cta-row"><a class="btn btn-ghost" href="../index.html">← back to the index</a></div>
+<p class="subnote">Need this exact pipeline run with your own non-secret configuration?
+A private, config-aware report includes stage timings, the captured stderr, the tool list,
+three ranked fixes, and one re-run — $19.</p>
+<div class="cta-row"><a class="btn btn-primary" href="https://itsxwang.github.io/cash-register/tools/mcp-private-report/checkout.html">Private run — $19</a>
+<a class="btn btn-ghost" href="../index.html">← back to the index</a></div>
 </div>
 </main>'''
     html_doc = page_shell(f"MCP Health Index — {r['title'] or slug}",
