@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://itsxwang.github.io/mcp-health/index.html</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/methodology.html</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/summary.html</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/badges.html</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/data.json</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/index.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/methodology.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/summary.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/badges.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/data.json</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://itsxwang.github.io/mcp-health/server/koala73-worldmonitor.html</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://itsxwang.github.io/mcp-health/server/ruvnet-ruflo.html</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://itsxwang.github.io/mcp-health/server/upstash-context7.html</loc><lastmod>2026-12-01</lastmod></url>
@@ -61,12 +61,12 @@
   <url><loc>https://itsxwang.github.io/mcp-health/server/ai.agentutility-mcp-web-probe.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://itsxwang.github.io/mcp-health/server/ai.agentutility-mcp-wordmint.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://itsxwang.github.io/mcp-health/server/ai.aimentiontracker-mcp.html</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.ankimcp-anki-mcp-server.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.ankimcp-anki-mcp-server.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://itsxwang.github.io/mcp-health/server/ai.annsa-annsa.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://itsxwang.github.io/mcp-health/server/ai.anomalyarmor-armor-mcp.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://itsxwang.github.io/mcp-health/server/ai.anyforge-anyforge.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://itsxwang.github.io/mcp-health/server/ai.aquex-reasonbook.html</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.aquex-stage1.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.aquex-stage1.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://itsxwang.github.io/mcp-health/server/ai.arcangel-arcangel.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://itsxwang.github.io/mcp-health/server/ai.arsentev-contextburn.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://itsxwang.github.io/mcp-health/server/ai.atmy-air-quality.html</loc><lastmod>2026-12-02</lastmod></url>
@@ -86,50 +86,50 @@
   <url><loc>https://itsxwang.github.io/mcp-health/server/ai.bowmark-bowmark.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://itsxwang.github.io/mcp-health/server/ai.buywhere-buywhere-mcp.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://itsxwang.github.io/mcp-health/server/ai.callmcp-server.html</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.candlefeed-candlefeed-mcp.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.certscore-mcp.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.candlefeed-candlefeed-mcp.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.certscore-mcp.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://itsxwang.github.io/mcp-health/server/ai.chainhilt-wallet.html</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.chronary-mcp.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.circulara-plugin.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.clarx-mcp.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.clawfetch-mcp.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.clelp-clelp.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.clize-clize.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.clize-domains.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.clize-inbox.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.clize-sites.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.clize-storefront.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.codenib-codenib.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.cookwala-cookwala.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.counterparts-memory.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.cueapi-mcp.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.datavidence-datavidence-financials.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.decimal-registry.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.deepdna-local.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.deinai-creator-skill.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.deinai-creator-skill-v2.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.demomagic-interactive-video-guide.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dimensions-analytics-mcp.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dinglebear-apprise-rmcp.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dinglebear-arcane-rmcp.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.chronary-mcp.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.circulara-plugin.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.clarx-mcp.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.clawfetch-mcp.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.clelp-clelp.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.clize-clize.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.clize-domains.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.clize-inbox.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.clize-sites.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.clize-storefront.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.codenib-codenib.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.cookwala-cookwala.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.counterparts-memory.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.cueapi-mcp.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.datavidence-datavidence-financials.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.decimal-registry.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.deepdna-local.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.deinai-creator-skill.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.deinai-creator-skill-v2.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.demomagic-interactive-video-guide.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dimensions-analytics-mcp.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dinglebear-apprise-rmcp.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dinglebear-arcane-rmcp.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dinglebear-cortex.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dinglebear-cortex-rmcp.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dinglebear-gotify-rmcp.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dinglebear-cortex-rmcp.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dinglebear-gotify-rmcp.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dinglebear-labby.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dinglebear-rapprise.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dinglebear-rarcane.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dinglebear-rgotify.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dinglebear-rtailscale.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dinglebear-runifi.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dinglebear-rytdl.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dinglebear-soma.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dinglebear-rapprise.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dinglebear-rarcane.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dinglebear-rgotify.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dinglebear-rtailscale.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dinglebear-runifi.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dinglebear-rytdl.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dinglebear-soma.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dinglebear-synapse.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dinglebear-synapse-rmcp.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dinglebear-tailscale-rmcp.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dinglebear-unifi-rmcp.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dinglebear-synapse-rmcp.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dinglebear-tailscale-rmcp.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dinglebear-unifi-rmcp.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dinglebear-unraid.html</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dinglebear-unraid-mcp.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dinglebear-unraid-rmcp.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dinglebear-unraid-rmcp.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dinglebear-yarr.html</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dinglebear-yarr-mcp.html</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://itsxwang.github.io/mcp-health/server/ai.dinglebear-ytdl-rmcp.html</loc><lastmod>2026-12-01</lastmod></url>
