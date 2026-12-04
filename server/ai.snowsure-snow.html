@@ -41,7 +41,7 @@ document.documentElement.dataset.theme=t;})();</script>
 <div class="verdict-meta">
 <h1>SnowSure — Snow &amp; Ski</h1>
 <p class="tagline"><span class="mute">stage:</span> <code>list_tools</code>
-<span class="dotsep">·</span> last tested <strong>2026-12-01</strong> · full run took 9.19s</p>
+<span class="dotsep">·</span> last tested <strong>2026-12-04</strong> · full run took 4.96s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.snowsure-snow.svg" alt="badge" width="208" height="20">
 </div>
@@ -55,13 +55,13 @@ document.documentElement.dataset.theme=t;})();</script>
 <pre class="term-body"><span class="tl err">list_tools: ExceptionGroup: ExceptionGroup: MCPError: fetch failed</span></pre>
 </div><div class="term" data-reveal>
 <div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl err">SnowSure MCP stdio bridge v3.7.0 → https://www.snowsure.ai/mcp</span></pre>
+<pre class="term-body"><span class="tl mut">SnowSure MCP stdio bridge v3.7.0 → https://www.snowsure.ai/mcp</span><span class="tl mut">node:internal/deps/undici/undici:6054</span><span class="tl mut">      return await WebAssembly.instantiate(mod, {</span><span class="tl mut">                               ^</span><span class="tl err">RangeError: WebAssembly.instantiate(): Out of memory: Cannot allocate Wasm memory for new instance</span><span class="tl mut">    at lazyllhttp (node:internal/deps/undici/undici:6054:32)</span><span class="tl mut">Node.js v22.23.5</span></pre>
 </div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>✅</td><td>7.00s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>1.50s</td><td></td></tr><tr><td><code>list_tools</code></td><td>❌</td><td>–</td><td>list_tools: ExceptionGroup: ExceptionGroup: MCPError: fetch failed</td></tr></tbody></table>
-<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-gf80469q/node_modules/snowsure-mcp-server/dist/index.js</code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>3.95s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>0.42s</td><td></td></tr><tr><td><code>list_tools</code></td><td>❌</td><td>–</td><td>list_tools: ExceptionGroup: ExceptionGroup: MCPError: fetch failed</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-bw6f1t8v/node_modules/snowsure-mcp-server/dist/index.js</code>
 </p>
 </div>
 <div class="card" data-reveal>
@@ -110,7 +110,7 @@ three ranked fixes, and one re-run — $19.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-04 07:22 UTC</p>
+generated 2026-12-04 14:39 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

@@ -40,8 +40,8 @@ document.documentElement.dataset.theme=t;})();</script>
 <div class="verdict-chip v-fail"><span>FAIL</span></div>
 <div class="verdict-meta">
 <h1>Re-Agents MCP</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>install</code>
-<span class="dotsep">·</span> last tested <strong>2026-12-01</strong> · full run took 5.68s</p>
+<p class="tagline"><span class="mute">stage:</span> <code>handshake</code>
+<span class="dotsep">·</span> last tested <strong>2026-11-16</strong> · full run took 8.72s <span class="stale">stale — will be refreshed by the next daily run</span></p>
 </div>
 <img class="verdict-badge" src="../badges/ai.re-agents-mcp.svg" alt="badge" width="208" height="20">
 </div>
@@ -49,23 +49,19 @@ document.documentElement.dataset.theme=t;})();</script>
 <main class="wrap">
 <div class="term" data-reveal>
 <div class="term-bar"><i></i><i></i><i></i><span>captured error — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl err">npm install failed: agents/mcp@0.1.0&#x27; is not in this registry.</span><span class="tl mut">npm ERR! 404 </span><span class="tl mut">npm ERR! 404 Note that you can also install from a</span><span class="tl mut">npm ERR! 404 tarball, folder, http url, or git url.</span><span class="tl mut">npm ERR! A complete log of this run can be found in:</span><span class="tl mut">npm ERR!     /tmp/opencode/mcphi-npm-cache/_logs/2026-12-01T08_44_59_117Z-debug-0.log</span></pre>
+<pre class="term-body"><span class="tl err">handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</span></pre>
 </div><div class="term" data-reveal>
 <div class="term-bar"><i></i><i></i><i></i><span>harness errors — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl err">npm install failed: agents/mcp@0.1.0&#x27; is not in this registry.</span><span class="tl mut">npm ERR! 404 </span><span class="tl mut">npm ERR! 404 Note that you can also install from a</span><span class="tl mut">npm ERR! 404 tarball, folder, http url, or git url.</span><span class="tl mut">npm ERR! A complete log of this run can be found in:</span><span class="tl mut">npm ERR!     /tmp/opencode/mcphi-npm-cache/_logs/2026-12-01T08_44_59_117Z-debug-0.log</span></pre>
+<pre class="term-body"><span class="tl err">handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</span></pre>
+</div><div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl mut">re-agents-mcp: RE_AGENTS_TOKEN isn&#x27;t set. Create an API token at https://staging.re-agents.ai/app and add it to this server&#x27;s</span><span class="tl mut">re-agents-mcp: &quot;env&quot; in your MCP client&#x27;s configuration. See: npx -y @re-agents/mcp --help</span></pre>
 </div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>❌</td><td>5.54s</td><td>npm — npm install failed: agents/mcp@0.1.0&#x27; is not in this registry.
-npm ERR! 404 
-npm ERR! 404 Note that you can also install from a
-npm ERR! 404 tarball, folder, http url, or git url.
-
-npm ERR! A complete log of this run can be found in:
-npm ERR!     /tmp/opencode/mcphi-npm-cache/_logs/2026-12-01T08_44_59_117Z-debug-0.log
-</td></tr></tbody></table>
-<p>Launch argv: <code></code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>8.53s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>❌</td><td>–</td><td>handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-wr2j2yli/node_modules/@re-agents/mcp/bin/re-agents-mcp.mjs</code>
 </p>
 </div>
 <div class="card" data-reveal>
@@ -114,7 +110,7 @@ three ranked fixes, and one re-run — $19.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-04 07:22 UTC</p>
+generated 2026-12-04 14:39 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

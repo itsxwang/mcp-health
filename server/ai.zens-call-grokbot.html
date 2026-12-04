@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Live smoke-test report for MCP server ai.zens/call-grokbot: PASS, 4 tools.">
+<meta name="description" content="Live smoke-test report for MCP server ai.zens/call-grokbot: UNTESTED.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fd">
 <meta property="og:title" content="MCP Health Index — Call Grok Bot">
-<meta property="og:description" content="Live smoke-test report for MCP server ai.zens/call-grokbot: PASS, 4 tools.">
+<meta property="og:description" content="Live smoke-test report for MCP server ai.zens/call-grokbot: UNTESTED.">
 <meta property="og:image" content="https://itsxwang.github.io/mcp-health/og/ai.zens-call-grokbot.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MCP Health Index — Call Grok Bot">
-<meta name="twitter:description" content="Live smoke-test report for MCP server ai.zens/call-grokbot: PASS, 4 tools.">
+<meta name="twitter:description" content="Live smoke-test report for MCP server ai.zens/call-grokbot: UNTESTED.">
 <meta name="twitter:image" content="https://itsxwang.github.io/mcp-health/og/ai.zens-call-grokbot.png">
 <title>MCP Health Index — Call Grok Bot</title>
 <link rel="preload" href="../fonts/spacegrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,28 +37,28 @@ document.documentElement.dataset.theme=t;})();</script>
 <header class="hero"><div class="wrap">
 <p class="eyebrow">smoke-test report</p>
 <div class="verdict">
-<div class="verdict-chip v-pass"><span>PASS</span></div>
+<div class="verdict-chip v-untested"><span>UNTESTED</span></div>
 <div class="verdict-meta">
 <h1>Call Grok Bot</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>call</code>
-<span class="dotsep">·</span> last tested <strong>2026-12-01</strong> · full run took 15.29s</p>
+<p class="tagline"><span class="mute">stage:</span> <code>–</code>
+<span class="dotsep">·</span> not yet tested (queued)</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.zens-call-grokbot.svg" alt="badge" width="208" height="20">
 </div>
 </div></header>
 <main class="wrap">
-<div class="card" data-reveal><p class="subnote">No error output was captured for this run — the server completed the smoke test cleanly.</p></div>
+<div class="card" data-reveal><p class="subnote">No error output was captured for this run.</p></div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>✅</td><td>13.14s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>1.80s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.07s</td><td></td></tr><tr><td><code>list_resources</code></td><td>❌</td><td>–</td><td>MCPError: Method not found</td></tr><tr><td><code>call</code></td><td>✅</td><td>0.03s</td><td>tool=check args={}</td></tr></tbody></table>
-<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-3oqxnex3/node_modules/call-grokbot/dist/cli.js</code>
+<tbody><tr><td><code>install</code></td><td>❌</td><td>–</td><td></td></tr></tbody></table>
+<p>Launch argv: <code></code>
 </p>
 </div>
 <div class="card" data-reveal>
-<h3>Tools <span class="num">(4)</span></h3>
-<table class="tools"><thead><tr><th>name</th><th>description</th><th>required args</th></tr></thead><tbody><tr><td><code>ask</code></td><td>Send one self-contained task to an existing Grok Bot. Never creates or renames bots. running means use check, not another ask. Messages enter the acco</td><td><code></code></td></tr><tr><td><code>check</code></td><td>Read new replies and wait for the previous task. Advances this machine&#x27;s cursor. Never resends messages; use after running or an unconfirmed send.</td><td><code></code></td></tr><tr><td><code>interrupt</code></td><td>Stop the contacted bot&#x27;s current turn, including work started in its app. Conversation and memory remain. Cannot undo completed actions.</td><td><code></code></td></tr><tr><td><code>list</code></td><td>List existing available bots (filtered by the optional allowlist), configured names and contacts on this machine. Sends no message.</td><td><code></code></td></tr></tbody></table>
-<h4>Call result preview</h4><pre class="call">AUTH_REQUIRED: Run `npx --yes call-grokbot@0.1.2 login` to sign in with the official Cursor CLI.</pre>
+<h3>Tools <span class="num">(0)</span></h3>
+<p class="subnote">none listed</p>
+
 </div>
 
 <div class="card" data-reveal>
@@ -101,7 +101,7 @@ three ranked fixes, and one re-run — $19.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-04 07:22 UTC</p>
+generated 2026-12-04 14:39 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

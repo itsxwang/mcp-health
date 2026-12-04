@@ -41,7 +41,7 @@ document.documentElement.dataset.theme=t;})();</script>
 <div class="verdict-meta">
 <h1>Sato Hub: Build Onchain &amp; Crypto Agents</h1>
 <p class="tagline"><span class="mute">stage:</span> <code>handshake</code>
-<span class="dotsep">·</span> last tested <strong>2026-12-01</strong> · full run took 11.73s</p>
+<span class="dotsep">·</span> last tested <strong>2026-11-16</strong> · full run took 3.65s <span class="stale">stale — will be refreshed by the next daily run</span></p>
 </div>
 <img class="verdict-badge" src="../badges/ai.satohub-onchain-agents.svg" alt="badge" width="208" height="20">
 </div>
@@ -55,13 +55,13 @@ document.documentElement.dataset.theme=t;})();</script>
 <pre class="term-body"><span class="tl err">handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</span></pre>
 </div><div class="term" data-reveal>
 <div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl mut">ask_queues:146:8)</span><span class="tl mut">    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)</span><span class="tl mut">    at /tmp/opencode/mcphi-runs/mcphi-run-5uwaugau/node_modules/undici/index.js:157:7</span><span class="tl mut">    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)</span><span class="tl mut">    at async fetchWithMcpHeaders (file:///tmp/opencode/mcphi-runs/mcphi-run-5uwaugau/node_modules/mcp-remote/dist/chunk-IEB5HJJX.js:28953:20)</span><span class="tl mut">    at async StreamableHTTPClientTransport.send (file:///tmp/opencode/mcphi-runs/mcphi-run-5uwaugau/node_modules/mcp-remote/dist/chunk-IEB5HJJX.js:28338:24) {</span><span class="tl err">  [cause]: Error: getaddrinfo EAI_AGAIN satohub.ai</span><span class="tl mut">      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26) {</span><span class="tl mut">    errno: -3001,</span><span class="tl mut">    code: &#x27;EAI_AGAIN&#x27;,</span><span class="tl mut">    syscall: &#x27;getaddrinfo&#x27;,</span><span class="tl mut">    hostname: &#x27;satohub.ai&#x27;</span><span class="tl mut">  }</span><span class="tl mut">}</span></pre>
+<pre class="term-body"><span class="tl mut">ask_queues:146:8)</span><span class="tl mut">    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)</span><span class="tl mut">    at /tmp/opencode/mcphi-runs/mcphi-run-f17xveo7/node_modules/undici/index.js:157:7</span><span class="tl mut">    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)</span><span class="tl mut">    at async fetchWithMcpHeaders (file:///tmp/opencode/mcphi-runs/mcphi-run-f17xveo7/node_modules/mcp-remote/dist/chunk-IEB5HJJX.js:28953:20)</span><span class="tl mut">    at async StreamableHTTPClientTransport.send (file:///tmp/opencode/mcphi-runs/mcphi-run-f17xveo7/node_modules/mcp-remote/dist/chunk-IEB5HJJX.js:28338:24) {</span><span class="tl err">  [cause]: Error: getaddrinfo EAI_AGAIN satohub.ai</span><span class="tl mut">      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26) {</span><span class="tl mut">    errno: -3001,</span><span class="tl mut">    code: &#x27;EAI_AGAIN&#x27;,</span><span class="tl mut">    syscall: &#x27;getaddrinfo&#x27;,</span><span class="tl mut">    hostname: &#x27;satohub.ai&#x27;</span><span class="tl mut">  }</span><span class="tl mut">}</span></pre>
 </div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>✅</td><td>7.81s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>❌</td><td>–</td><td>handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</td></tr></tbody></table>
-<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-5uwaugau/node_modules/@satohub/mcp/bin/satohub-mcp.mjs</code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>2.88s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>❌</td><td>–</td><td>handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-f17xveo7/node_modules/@satohub/mcp/bin/satohub-mcp.mjs</code>
 </p>
 </div>
 <div class="card" data-reveal>
@@ -110,7 +110,7 @@ three ranked fixes, and one re-run — $19.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-04 07:22 UTC</p>
+generated 2026-12-04 14:39 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Live smoke-test report for MCP server ai.vruum/mcp: PASS, 37 tools.">
+<meta name="description" content="Live smoke-test report for MCP server ai.vruum/mcp: UNTESTED.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fd">
 <meta property="og:title" content="MCP Health Index — ai.vruum/mcp">
-<meta property="og:description" content="Live smoke-test report for MCP server ai.vruum/mcp: PASS, 37 tools.">
+<meta property="og:description" content="Live smoke-test report for MCP server ai.vruum/mcp: UNTESTED.">
 <meta property="og:image" content="https://itsxwang.github.io/mcp-health/og/ai.vruum-mcp.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MCP Health Index — ai.vruum/mcp">
-<meta name="twitter:description" content="Live smoke-test report for MCP server ai.vruum/mcp: PASS, 37 tools.">
+<meta name="twitter:description" content="Live smoke-test report for MCP server ai.vruum/mcp: UNTESTED.">
 <meta name="twitter:image" content="https://itsxwang.github.io/mcp-health/og/ai.vruum-mcp.png">
 <title>MCP Health Index — ai.vruum/mcp</title>
 <link rel="preload" href="../fonts/spacegrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,197 +37,28 @@ document.documentElement.dataset.theme=t;})();</script>
 <header class="hero"><div class="wrap">
 <p class="eyebrow">smoke-test report</p>
 <div class="verdict">
-<div class="verdict-chip v-pass"><span>PASS</span></div>
+<div class="verdict-chip v-untested"><span>UNTESTED</span></div>
 <div class="verdict-meta">
 <h1>ai.vruum/mcp</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>call</code>
-<span class="dotsep">·</span> last tested <strong>2026-12-01</strong> · full run took 11.97s</p>
+<p class="tagline"><span class="mute">stage:</span> <code>–</code>
+<span class="dotsep">·</span> not yet tested (queued)</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.vruum-mcp.svg" alt="badge" width="208" height="20">
 </div>
 </div></header>
 <main class="wrap">
-<div class="card" data-reveal><p class="subnote">No error output was captured for this run — the server completed the smoke test cleanly.</p></div>
+<div class="card" data-reveal><p class="subnote">No error output was captured for this run.</p></div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>✅</td><td>9.49s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>2.07s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.13s</td><td></td></tr><tr><td><code>list_resources</code></td><td>❌</td><td>–</td><td>MCPError: Method not found</td></tr><tr><td><code>call</code></td><td>✅</td><td>0.09s</td><td>tool=fetch args={}</td></tr></tbody></table>
-<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-t0bxw1rr/node_modules/@vruum/mcp/dist/index.js</code>
+<tbody><tr><td><code>install</code></td><td>❌</td><td>–</td><td></td></tr></tbody></table>
+<p>Launch argv: <code></code>
 </p>
 </div>
 <div class="card" data-reveal>
-<h3>Tools <span class="num">(37)</span></h3>
-<table class="tools"><thead><tr><th>name</th><th>description</th><th>required args</th></tr></thead><tbody><tr><td><code>fetch</code></td><td>Fetch
+<h3>Tools <span class="num">(0)</span></h3>
+<p class="subnote">none listed</p>
 
-Fetch one entity (or a small batch) by type + id — the consolidated read tool.
-
-Types and id semantics:
-- operation_contract: exact compound-MC</td><td><code></code></td></tr><tr><td><code>find_warm_path</code></td><td>Find Warm Path
-
-Read relationship truth for one target; performs no write, LLM call, or send. scope=&#x27;team&#x27; also surfaces current company members&#x27; ties</td><td><code></code></td></tr><tr><td><code>get_content_review</code></td><td>Get Content Review
-
-Review content post drafts with performance context and calendar awareness.
-
-Returns draft and scheduled LinkedIn posts enriched w</td><td><code></code></td></tr><tr><td><code>get_daily_briefing</code></td><td>Get Daily Briefing
-
-Daily briefing — everything you need to start your day in one call.
-
-SUGGESTED ACTIONS (for agent consumers)
-- `suggested_actions`</td><td><code></code></td></tr><tr><td><code>get_deal_360</code></td><td>Get Deal 360
-
-Complete deal context in one call — replaces 3 separate tool calls.
-
-Aggregates deal info, stakeholders with person details, MEDDIC qual</td><td><code></code></td></tr><tr><td><code>get_engagement_review</code></td><td>Get Engagement Review
-
-Default tool for engagement queue triage — pending engagements with full context.
-
-Start here when reviewing warming comments, </td><td><code></code></td></tr><tr><td><code>get_network_identity_review</code></td><td>Get Network Identity Review
-
-Deterministic identity-quality queue for the caller&#x27;s relationship graph.
-
-Reports split people, unresolved company affil</td><td><code></code></td></tr><tr><td><code>get_next_actions</code></td><td>Get Next Actions
-
-Prioritized next-action list for the user.
-
-Returns actions sorted by priority: reply responses (P1), message
-approvals (P2), overdu</td><td><code></code></td></tr><tr><td><code>get_objective_outcomes</code></td><td>Get Objective Outcomes
-
-Compare objectives on real outcomes — contacted, replied, verified meetings.
-
-A legacy outreach campaign is an objective now —</td><td><code></code></td></tr><tr><td><code>get_operator_companies</code></td><td>Get Operator Companies
-
-List the companies the caller can act in, with summary counts.
-
-Returns every tenant where the caller has membership when they</td><td><code></code></td></tr><tr><td><code>get_outreach_review</code></td><td>Get Outreach Review
-
-Default tool for outreach queue triage — pending messages with full context for review.
-
-Start here when reviewing or managing th</td><td><code></code></td></tr><tr><td><code>get_performance_metrics</code></td><td>Get Performance Metrics
-
-Get outreach performance metrics: time-series trends and/or conversion funnel.
-
-Set view=&#x27;timeseries&#x27; for daily counts of a s</td><td><code></code></td></tr><tr><td><code>get_person_360</code></td><td>Get Person 360
-
-Complete person context in one call.
-
-Aggregates person info, match analysis, research, activity timeline,
-outreach plan state, and de</td><td><code></code></td></tr><tr><td><code>get_revenue</code></td><td>Get Revenue
-
-Read provider revenue and explicitly attested project finance.
-
-Views:
-- connection: provider connection and freshness state.
-- metrics: </td><td><code></code></td></tr><tr><td><code>import_prospects</code></td><td>Import Prospects
-
-Source and import prospects — the consolidated import tool.
-
-LinkedIn and Sales Navigator people searches (linkedin_people_search,
-s</td><td><code></code></td></tr><tr><td><code>inspect_assistant</code></td><td>Inspect Assistant
-
-Read your chats with Vruum and the workspace&#x27;s Agent work. Read-only.
-
-- activation: no id or payload. Read current permitted compa</td><td><code></code></td></tr><tr><td><code>inspect_objective</code></td><td>Inspect Objective
-
-Read one objective&#x27;s planning state: setup, audience, forecast, sourcing, and demand plans. Read-only.
-
-These actions write no reco</td><td><code></code></td></tr><tr><td><code>inspect_pipeline</code></td><td>Inspect Pipeline
-
-Risk-first pipeline view. Returns the 5 most at-risk deals with risk scores and factors.
-
-Risk heuristics: silence (14d=+35, 7d=+20)</td><td><code></code></td></tr><tr><td><code>manage_account</code></td><td>Manage Account
-
-Maintain account state and impact history — the consolidated account writer.
-
-Actions:
-- update: edit this workspace&#x27;s profile of an a</td><td><code></code></td></tr><tr><td><code>manage_assistant</code></td><td>Manage Assistant
-
-Chat with Vruum: the same chat as the floating panel in the app.
-
-- retain_job_result: no id; payload={conversation_id, expected_rev</td><td><code></code></td></tr><tr><td><code>manage_content</code></td><td>Manage Content
-
-Draft, schedule and publish LinkedIn content — the consolidated content writer.
-
-Objective content (kind=&#x27;objective_content&#x27;, id = obj</td><td><code></code></td></tr><tr><td><code>manage_deal</code></td><td>Manage Deal
-
-Create and manage deals through the pipeline — the consolidated deal writer.
-
-- decision_plan: id is the current journey UUID; payload is</td><td><code></code></td></tr><tr><td><code>manage_engagements</code></td><td>Manage Engagements
-
-Triage the LinkedIn engagement queue — the consolidated engagement writer.
-
-Actions (id = engagement UUID; arrays route natively —</td><td><code></code></td></tr><tr><td><code>manage_history_import</code></td><td>Manage History Import
-
-Import past conversations, optionally discovering relevant CRM relationships.
-
-The web equivalent is People → Import → Past con</td><td><code></code></td></tr><tr><td><code>manage_kb</code></td><td>Manage Kb
-
-Maintain the knowledge base — the consolidated KB writer.
-
-Actions (id = document UUID):
-- upsert: create or update a document (no id — the</td><td><code></code></td></tr><tr><td><code>manage_messages</code></td><td>Manage Messages
-
-Triage and edit outreach messages — the consolidated message writer.
-
-Actions (id = message UUID unless noted):
-- prepare_initial: sa</td><td><code></code></td></tr><tr><td><code>manage_network_identity_resolution</code></td><td>Manage Network Identity Resolution
-
-Preview or apply one durable identity-resolution decision.
-
-``commit=false`` is mandatory preview mode and perform</td><td><code></code></td></tr><tr><td><code>manage_outreach</code></td><td>Manage Outreach
-
-Start and steer outreach plans and objectives — the consolidated outreach writer.
-
-Objective reads (setup, audience, forecast, sourci</td><td><code></code></td></tr><tr><td><code>manage_person</code></td><td>Manage Person
-
-Create and manage people in your pipeline — the consolidated person writer.
-
-Actions (id = person UUID unless noted):
-- create: add a p</td><td><code></code></td></tr><tr><td><code>manage_relationship_action</code></td><td>Manage Relationship Action
-
-Draft, approve, and record the outcome of ONE warm-introduction attempt.
-
-A &quot;relationship action&quot; is a single attempt to r</td><td><code></code></td></tr><tr><td><code>manage_revenue</code></td><td>Manage Revenue
-
-Manage revenue connections and explicitly reviewed project finance facts.
-
-Actions:
-- finance_entity: record a reporting entity ({requ</td><td><code></code></td></tr><tr><td><code>manage_settings</code></td><td>Manage Settings
-
-Update company configuration — the consolidated settings writer.
-
-Actions (no ids — settings are singletons per company):
-- offer_pub</td><td><code></code></td></tr><tr><td><code>query_crm</code></td><td>Query Crm
-
-Read your authorized CRM records with bounded, read-only PostgreSQL SQL.
-
-Omit query to discover crm_v1 accounts, people, relationships, ac</td><td><code></code></td></tr><tr><td><code>research</code></td><td>Research
-
-Run prospect/company research and save the results — the consolidated research tool.
-
-- start_account_brief: explicitly delegate one account</td><td><code></code></td></tr><tr><td><code>research_lookup</code></td><td>Research Lookup
-
-Look up public pages, people and companies from external sources.
-
-Public web actions retain private technical receipts, without crea</td><td><code></code></td></tr><tr><td><code>search</code></td><td>Search
-
-Polymorphic read-only search across your Vruum workspace.
-
-One tool for every list/queue/search read. Pass `type` to pick the entity:
-people (</td><td><code></code></td></tr><tr><td><code>skill</code></td><td>Skill
-
-Publish a Vruum skill — the skill writer.
-
-Actions:
-- publish: publish or update a skill (no id; `payload` = {body,
-  scope?, metadata?, suppor</td><td><code></code></td></tr></tbody></table>
-<h4>Call result preview</h4><pre class="call">No Vruum token configured, so this call was not sent.
-
-The bridge needs a Vruum personal access token to execute tools:
-  1. Sign in at https://vruum.ai and create a token under Settings → API tokens (vk_live_…),
-  2. then either `export VRUUM_MCP_TOKEN=&lt;token&gt;` for this client,
-     or run `npx @vruum/cli` → `vruum login --token &lt;token&gt;` once.
-
-If your MCP client supports remote servers, prefer c</pre>
 </div>
 
 <div class="card" data-reveal>
@@ -270,7 +101,7 @@ three ranked fixes, and one re-run — $19.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-04 07:22 UTC</p>
+generated 2026-12-04 14:39 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

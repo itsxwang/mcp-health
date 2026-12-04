@@ -41,7 +41,7 @@ document.documentElement.dataset.theme=t;})();</script>
 <div class="verdict-meta">
 <h1>mobilebuildmcp</h1>
 <p class="tagline"><span class="mute">stage:</span> <code>handshake</code>
-<span class="dotsep">·</span> last tested <strong>2026-12-01</strong> · full run took 18.82s</p>
+<span class="dotsep">·</span> last tested <strong>2026-11-15</strong> · full run took 11.02s <span class="stale">stale — will be refreshed by the next daily run</span></p>
 </div>
 <img class="verdict-badge" src="../badges/getsentry-mobilebuildmcp.svg" alt="badge" width="208" height="20">
 </div>
@@ -49,10 +49,10 @@ document.documentElement.dataset.theme=t;})();</script>
 <main class="wrap">
 <div class="term" data-reveal>
 <div class="term-bar"><i></i><i></i><i></i><span>captured error — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl err">handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed; CLI-style package: prints usage/help and exits when invoked bare (no MCP server subcommand declared in registry metadata)</span></pre>
+<pre class="term-body"><span class="tl err">handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</span></pre>
 </div><div class="term" data-reveal>
 <div class="term-bar"><i></i><i></i><i></i><span>harness errors — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl err">handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed | CLI-style package: prints usage/help and exits when invoked bare (no MCP server subcommand declared in registry metadata)</span></pre>
+<pre class="term-body"><span class="tl err">handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</span></pre>
 </div><div class="term" data-reveal>
 <div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
 <pre class="term-body"><span class="tl mut">n</span><span class="tl mut">  daemon &lt;action&gt;       Manage the mobilebuildmcp daemon</span><span class="tl mut">Options:</span><span class="tl err">      --log-level               Set log verbosity level  [string] [choices: &quot;none&quot;, &quot;error&quot;, &quot;warn&quot;, &quot;info&quot;, &quot;debug&quot;] [default: &quot;none&quot;]</span><span class="tl mut">      --style                   Output style (normal is detailed; minimal is compact MCP-like output)  [string] [choices: &quot;normal&quot;, &quot;minimal&quot;] [default: &quot;normal&quot;]</span><span class="tl mut">      --file-path-render-style  Render file artifacts as a compact tree or labeled list in text output  [string] [choices: &quot;tree&quot;, &quot;list&quot;]</span><span class="tl mut">  -h, --help                    Show help  [boolean]</span><span class="tl mut">  -v, --version                 Show version number  [boolean]</span><span class="tl mut">Run &#x27;mobilebuildmcp mcp&#x27; to start the MCP server.</span><span class="tl mut">Run &#x27;mobilebuildmcp tools&#x27; to see all available tools.</span><span class="tl mut">Run &#x27;mobilebuildmcp &lt;workflow&gt; &lt;tool&gt; --help&#x27; for tool-specific help.</span></pre>
@@ -60,8 +60,8 @@ document.documentElement.dataset.theme=t;})();</script>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>✅</td><td>14.84s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>❌</td><td>–</td><td>handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</td></tr></tbody></table>
-<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-jdp_btx3/node_modules/mobilebuildmcp/build/cli.js</code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>8.38s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>❌</td><td>–</td><td>handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-c4dh9m9_/node_modules/mobilebuildmcp/build/cli.js</code>
 </p>
 </div>
 <div class="card" data-reveal>
@@ -110,7 +110,7 @@ three ranked fixes, and one re-run — $19.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-04 07:22 UTC</p>
+generated 2026-12-04 14:39 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

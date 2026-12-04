@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Live smoke-test report for MCP server ai.ordercore/ordercore-mcp: FAIL.">
+<meta name="description" content="Live smoke-test report for MCP server ai.ordercore/ordercore-mcp: PASS, 8 tools.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fd">
 <meta property="og:title" content="MCP Health Index — ai.ordercore/ordercore-mcp">
-<meta property="og:description" content="Live smoke-test report for MCP server ai.ordercore/ordercore-mcp: FAIL.">
+<meta property="og:description" content="Live smoke-test report for MCP server ai.ordercore/ordercore-mcp: PASS, 8 tools.">
 <meta property="og:image" content="https://itsxwang.github.io/mcp-health/og/ai.ordercore-ordercore-mcp.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MCP Health Index — ai.ordercore/ordercore-mcp">
-<meta name="twitter:description" content="Live smoke-test report for MCP server ai.ordercore/ordercore-mcp: FAIL.">
+<meta name="twitter:description" content="Live smoke-test report for MCP server ai.ordercore/ordercore-mcp: PASS, 8 tools.">
 <meta name="twitter:image" content="https://itsxwang.github.io/mcp-health/og/ai.ordercore-ordercore-mcp.png">
 <title>MCP Health Index — ai.ordercore/ordercore-mcp</title>
 <link rel="preload" href="../fonts/spacegrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,37 +37,44 @@ document.documentElement.dataset.theme=t;})();</script>
 <header class="hero"><div class="wrap">
 <p class="eyebrow">smoke-test report</p>
 <div class="verdict">
-<div class="verdict-chip v-fail"><span>FAIL</span></div>
+<div class="verdict-chip v-pass"><span>PASS</span></div>
 <div class="verdict-meta">
 <h1>ai.ordercore/ordercore-mcp</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>handshake</code>
-<span class="dotsep">·</span> last tested <strong>2026-12-01</strong> · full run took 4.07s</p>
+<p class="tagline"><span class="mute">stage:</span> <code>call</code>
+<span class="dotsep">·</span> last tested <strong>2026-11-15</strong> · full run took 21.00s <span class="stale">stale — will be refreshed by the next daily run</span></p>
 </div>
 <img class="verdict-badge" src="../badges/ai.ordercore-ordercore-mcp.svg" alt="badge" width="208" height="20">
 </div>
 </div></header>
 <main class="wrap">
 <div class="term" data-reveal>
-<div class="term-bar"><i></i><i></i><i></i><span>captured error — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl err">handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</span></pre>
-</div><div class="term" data-reveal>
-<div class="term-bar"><i></i><i></i><i></i><span>harness errors — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl err">handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</span></pre>
-</div><div class="term" data-reveal>
 <div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl mut">ordercore-mcp: could not obtain the binary: getaddrinfo EAI_AGAIN ordercore.ai</span><span class="tl mut">Download it manually from https://ordercore.ai/downloads or set ORDERCORE_MCP_DOWNLOAD_BASE.</span></pre>
+<pre class="term-body"><span class="tl err">ordercore-mcp: no ORDERCORE_API_KEY set — started in SANDBOX mode on an isolated tenant. Checkout tools are live and no payment is taken. For your own catalog: https://ordercore.ai/bootstrap</span></pre>
 </div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>✅</td><td>3.29s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>❌</td><td>–</td><td>handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</td></tr></tbody></table>
-<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-4bbll278/node_modules/@ordercore/mcp/bin/ordercore-mcp.mjs</code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>4.29s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>15.57s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.00s</td><td></td></tr><tr><td><code>list_resources</code></td><td>❌</td><td>–</td><td>MCPError: method not found</td></tr><tr><td><code>call</code></td><td>✅</td><td>1.10s</td><td>tool=search_products args={}</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-76pbhayj/node_modules/@ordercore/mcp/bin/ordercore-mcp.mjs</code>
 </p>
 </div>
 <div class="card" data-reveal>
-<h3>Tools <span class="num">(0)</span></h3>
-<p class="subnote">none listed</p>
-
+<h3>Tools <span class="num">(8)</span></h3>
+<table class="tools"><thead><tr><th>name</th><th>description</th><th>required args</th></tr></thead><tbody><tr><td><code>search_products</code></td><td>Read-only: list/search the tenant catalog (products and SKUs). Optional query and limit. Does not create, modify, or delete anything.</td><td><code></code></td></tr><tr><td><code>get_product</code></td><td>Read-only: fetch a single catalog product by ID. Does not create, modify, or delete anything.</td><td><code></code></td></tr><tr><td><code>get_prices</code></td><td>Read-only: list prices for the tenant. Optional sku and limit filters. Does not create, modify, or delete anything.</td><td><code></code></td></tr><tr><td><code>get_inventory</code></td><td>Read-only: list stock/availability for the tenant. Optional sku and limit filters. Does not create, modify, or delete anything.</td><td><code></code></td></tr><tr><td><code>get_order_history</code></td><td>Read-only: list recent orders for the authenticated tenant. Optional limit. Does not create, modify, or delete anything.</td><td><code></code></td></tr><tr><td><code>get_order_trace</code></td><td>Read-only: inspect one tenant order from creation through status changes and webhook delivery attempts. Accepts an order UUID or order number and does</td><td><code></code></td></tr><tr><td><code>create_checkout_session</code></td><td>Create a public checkout session for one or more line items. Call this after the buyer (or the agent&#x27;s user) has chosen products — look items up first</td><td><code></code></td></tr><tr><td><code>complete_checkout_session</code></td><td>Complete checkout and create the order. Idempotent per session: calling this again with the same session_id returns the SAME order and never double-ch</td><td><code></code></td></tr></tbody></table>
+<h4>Call result preview</h4><pre class="call">{
+  &quot;method&quot;: &quot;GET&quot;,
+  &quot;ordercore_response&quot;: {
+    &quot;data&quot;: [
+      {
+        &quot;created_at&quot;: &quot;2026-11-14T22:44:21.58067Z&quot;,
+        &quot;description&quot;: &quot;Demo running shoe for API onboarding&quot;,
+        &quot;external_id&quot;: &quot;demo-runner-shoe&quot;,
+        &quot;id&quot;: &quot;54bbde28-1015-4a37-8b08-5c2c0b3d7f8d&quot;,
+        &quot;name&quot;: &quot;Runner Shoe&quot;,
+        &quot;status&quot;: &quot;active&quot;,
+        &quot;updated_at&quot;: &quot;2026-11-14T22:44:21.58067Z&quot;
+      },
+</pre>
 </div>
 
 <div class="card" data-reveal>
@@ -110,7 +117,7 @@ three ranked fixes, and one re-run — $19.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-04 07:22 UTC</p>
+generated 2026-12-04 14:39 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

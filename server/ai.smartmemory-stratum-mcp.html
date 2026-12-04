@@ -40,8 +40,8 @@ document.documentElement.dataset.theme=t;})();</script>
 <div class="verdict-chip v-fail"><span>FAIL</span></div>
 <div class="verdict-meta">
 <h1>Stratum MCP</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>wall_timeout</code>
-<span class="dotsep">·</span> last tested <strong>2026-12-01</strong></p>
+<p class="tagline"><span class="mute">stage:</span> <code>handshake</code>
+<span class="dotsep">·</span> last tested <strong>2026-12-04</strong> · full run took 18.34s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.smartmemory-stratum-mcp.svg" alt="badge" width="208" height="20">
 </div>
@@ -49,13 +49,19 @@ document.documentElement.dataset.theme=t;})();</script>
 <main class="wrap">
 <div class="term" data-reveal>
 <div class="term-bar"><i></i><i></i><i></i><span>captured error — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl err">parent wall-timeout: SIGKILL to process group</span></pre>
+<pre class="term-body"><span class="tl err">handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed; CLI-style package: prints usage/help and exits when invoked bare (no MCP server subcommand declared in registry metadata)</span></pre>
+</div><div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>harness errors — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl err">handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed | CLI-style package: prints usage/help and exits when invoked bare (no MCP server subcommand declared in registry metadata)</span></pre>
+</div><div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl err">Usage: stratum &lt;validate|migrate|query|gate|guard|flow|learn|distill|mcp|doctor|upgrade|watch&gt; ...</span></pre>
 </div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>❌</td><td>–</td><td></td></tr></tbody></table>
-<p>Launch argv: <code></code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>17.26s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>❌</td><td>–</td><td>handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-s_6ilwz_/node_modules/@smartmemory/stratum/dist/cli/stratum.js</code>
 </p>
 </div>
 <div class="card" data-reveal>
@@ -104,7 +110,7 @@ three ranked fixes, and one re-run — $19.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-04 07:22 UTC</p>
+generated 2026-12-04 14:39 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

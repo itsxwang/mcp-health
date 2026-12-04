@@ -41,7 +41,7 @@ document.documentElement.dataset.theme=t;})();</script>
 <div class="verdict-meta">
 <h1>Yarr MCP</h1>
 <p class="tagline"><span class="mute">stage:</span> <code>install</code>
-<span class="dotsep">·</span> last tested <strong>2026-12-04</strong> · full run took 10.00s</p>
+<span class="dotsep">·</span> last tested <strong>2026-11-15</strong> · full run took 2.83s <span class="stale">stale — will be refreshed by the next daily run</span></p>
 </div>
 <img class="verdict-badge" src="../badges/ai.dinglebear-yarr.svg" alt="badge" width="208" height="20">
 </div>
@@ -49,19 +49,20 @@ document.documentElement.dataset.theme=t;})();</script>
 <main class="wrap">
 <div class="term" data-reveal>
 <div class="term-bar"><i></i><i></i><i></i><span>captured error — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl err">npm install failed: command sh -c node scripts/install.js</span><span class="tl mut">npm ERR! yarr: download timed out connecting to https://github.com/dinglebear-ai/yarr/releases/download/v2.2.2/SHA256SUMS</span><span class="tl mut">npm ERR! A complete log of this run can be found in:</span><span class="tl mut">npm ERR!     /tmp/opencode/mcphi-npm-cache/_logs/2026-12-04T07_20_42_430Z-debug-0.log</span></pre>
+<pre class="term-body"><span class="tl err">npm install failed: d</span><span class="tl mut">npm ERR! command sh -c node scripts/install.js</span><span class="tl err">npm ERR! yarr: download failed (403) from https://api.github.com/repos/dinglebear-ai/yarr/releases/tags/v2.2.2</span><span class="tl mut">npm ERR! A complete log of this run can be found in:</span><span class="tl mut">npm ERR!     /tmp/opencode/mcphi-npm-cache/_logs/2026-11-14T22_39_04_295Z-debug-0.log</span></pre>
 </div><div class="term" data-reveal>
 <div class="term-bar"><i></i><i></i><i></i><span>harness errors — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl err">npm install failed: command sh -c node scripts/install.js</span><span class="tl mut">npm ERR! yarr: download timed out connecting to https://github.com/dinglebear-ai/yarr/releases/download/v2.2.2/SHA256SUMS</span><span class="tl mut">npm ERR! A complete log of this run can be found in:</span><span class="tl mut">npm ERR!     /tmp/opencode/mcphi-npm-cache/_logs/2026-12-04T07_20_42_430Z-debug-0.log</span></pre>
+<pre class="term-body"><span class="tl err">npm install failed: d</span><span class="tl mut">npm ERR! command sh -c node scripts/install.js</span><span class="tl err">npm ERR! yarr: download failed (403) from https://api.github.com/repos/dinglebear-ai/yarr/releases/tags/v2.2.2</span><span class="tl mut">npm ERR! A complete log of this run can be found in:</span><span class="tl mut">npm ERR!     /tmp/opencode/mcphi-npm-cache/_logs/2026-11-14T22_39_04_295Z-debug-0.log</span></pre>
 </div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>❌</td><td>9.98s</td><td>npm — npm install failed: command sh -c node scripts/install.js
-npm ERR! yarr: download timed out connecting to https://github.com/dinglebear-ai/yarr/releases/download/v2.2.2/SHA256SUMS
+<tbody><tr><td><code>install</code></td><td>❌</td><td>2.83s</td><td>npm — npm install failed: d
+npm ERR! command sh -c node scripts/install.js
+npm ERR! yarr: download failed (403) from https://api.github.com/repos/dinglebear-ai/yarr/releases/tags/v2.2.2
 
 npm ERR! A complete log of this run can be found in:
-npm ERR!     /tmp/opencode/mcphi-npm-cache/_logs/2026-12-04T07_20_42_430Z-debug-0.log
+npm ERR!     /tmp/opencode/mcphi-npm-cache/_logs/2026-11-14T22_39_04_295Z-debug-0.log
 </td></tr></tbody></table>
 <p>Launch argv: <code></code>
 </p>
@@ -112,7 +113,7 @@ three ranked fixes, and one re-run — $19.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-04 07:22 UTC</p>
+generated 2026-12-04 14:39 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

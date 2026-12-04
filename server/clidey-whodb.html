@@ -40,8 +40,8 @@ document.documentElement.dataset.theme=t;})();</script>
 <div class="verdict-chip v-fail"><span>FAIL</span></div>
 <div class="verdict-meta">
 <h1>whodb</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>install</code>
-<span class="dotsep">·</span> last tested <strong>2026-12-01</strong> · full run took 23.43s</p>
+<p class="tagline"><span class="mute">stage:</span> <code>handshake</code>
+<span class="dotsep">·</span> last tested <strong>2026-11-15</strong> · full run took 7.35s <span class="stale">stale — will be refreshed by the next daily run</span></p>
 </div>
 <img class="verdict-badge" src="../badges/clidey-whodb.svg" alt="badge" width="208" height="20">
 </div>
@@ -49,23 +49,19 @@ document.documentElement.dataset.theme=t;})();</script>
 <main class="wrap">
 <div class="term" data-reveal>
 <div class="term-bar"><i></i><i></i><i></i><span>captured error — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl err">npm install failed: npm ERR! code Unknown system error -122</span><span class="tl mut">npm ERR! syscall write</span><span class="tl mut">npm ERR! errno -122</span><span class="tl err">npm ERR! Unknown system error -122: Unknown system error -122, write</span><span class="tl mut">npm ERR! A complete log of this run can be found in:</span><span class="tl mut">npm ERR!     /tmp/opencode/mcphi-npm-cache/_logs/2026-12-01T09_02_18_526Z-debug-0.log</span></pre>
+<pre class="term-body"><span class="tl err">handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</span></pre>
 </div><div class="term" data-reveal>
 <div class="term-bar"><i></i><i></i><i></i><span>harness errors — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl err">npm install failed: npm ERR! code Unknown system error -122</span><span class="tl mut">npm ERR! syscall write</span><span class="tl mut">npm ERR! errno -122</span><span class="tl err">npm ERR! Unknown system error -122: Unknown system error -122, write</span><span class="tl mut">npm ERR! A complete log of this run can be found in:</span><span class="tl mut">npm ERR!     /tmp/opencode/mcphi-npm-cache/_logs/2026-12-01T09_02_18_526Z-debug-0.log</span></pre>
+<pre class="term-body"><span class="tl err">handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</span></pre>
+</div><div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl err">shared library: dlopen error for /tmp/opencode/mcphi-runs/mcphi-run-rter2ve8/node_modules/@clidey/whodb-cli-linux-x64/bin/libbaml_cffi-x86_64-unknown-linux-gnu.so: /tmp/opencode/mcphi-runs/mcphi-run-rter2ve8/node_modules/@clidey/whodb-cli-linux-x64/bin/libbaml_cffi-x86_64-unknown-linux-gnu.so: failed to map segment from shared object</span><span class="tl mut">goroutine 1 [running]:</span><span class="tl mut">github.com/boundaryml/baml/engine/language_client_go/baml_go.init.0.func1()</span><span class="tl mut">	github.com/boundaryml/baml@v0.226.2/engine/language_client_go/baml_go/lib_common.go:110 +0x54</span><span class="tl mut">sync.(*Once).doSlow(0x26?, 0x233fa1ce480?)</span><span class="tl mut">	sync/once.go:78 +0xab</span><span class="tl mut">sync.(*Once).Do(...)</span><span class="tl mut">	sync/once.go:69</span><span class="tl mut">github.com/boundaryml/baml/engine/language_client_go/baml_go.init.0()</span><span class="tl mut">	github.com/boundaryml/baml@v0.226.2/engine/language_client_go/baml_go/lib_common.go:107 +0x31</span></pre>
 </div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>❌</td><td>23.37s</td><td>npm — npm install failed: npm ERR! code Unknown system error -122
-npm ERR! syscall write
-npm ERR! errno -122
-npm ERR! Unknown system error -122: Unknown system error -122, write
-
-npm ERR! A complete log of this run can be found in:
-npm ERR!     /tmp/opencode/mcphi-npm-cache/_logs/2026-12-01T09_02_18_526Z-debug-0.log
-</td></tr></tbody></table>
-<p>Launch argv: <code></code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>6.89s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>❌</td><td>–</td><td>handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-rter2ve8/node_modules/whodb/bin/whodb</code>
 </p>
 </div>
 <div class="card" data-reveal>
@@ -114,7 +110,7 @@ three ranked fixes, and one re-run — $19.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-04 07:22 UTC</p>
+generated 2026-12-04 14:39 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Live smoke-test report for MCP server ai.paraplex/paraplex-mcp: PARTIAL, 30 tools.">
+<meta name="description" content="Live smoke-test report for MCP server ai.paraplex/paraplex-mcp: FAIL.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fd">
 <meta property="og:title" content="MCP Health Index — ai.paraplex/paraplex-mcp">
-<meta property="og:description" content="Live smoke-test report for MCP server ai.paraplex/paraplex-mcp: PARTIAL, 30 tools.">
+<meta property="og:description" content="Live smoke-test report for MCP server ai.paraplex/paraplex-mcp: FAIL.">
 <meta property="og:image" content="https://itsxwang.github.io/mcp-health/og/ai.paraplex-paraplex-mcp.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MCP Health Index — ai.paraplex/paraplex-mcp">
-<meta name="twitter:description" content="Live smoke-test report for MCP server ai.paraplex/paraplex-mcp: PARTIAL, 30 tools.">
+<meta name="twitter:description" content="Live smoke-test report for MCP server ai.paraplex/paraplex-mcp: FAIL.">
 <meta name="twitter:image" content="https://itsxwang.github.io/mcp-health/og/ai.paraplex-paraplex-mcp.png">
 <title>MCP Health Index — ai.paraplex/paraplex-mcp</title>
 <link rel="preload" href="../fonts/spacegrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,30 +37,36 @@ document.documentElement.dataset.theme=t;})();</script>
 <header class="hero"><div class="wrap">
 <p class="eyebrow">smoke-test report</p>
 <div class="verdict">
-<div class="verdict-chip v-partial"><span>PARTIAL</span></div>
+<div class="verdict-chip v-fail"><span>FAIL</span></div>
 <div class="verdict-meta">
 <h1>ai.paraplex/paraplex-mcp</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>call</code>
-<span class="dotsep">·</span> last tested <strong>2026-12-01</strong> · full run took 30.81s</p>
+<p class="tagline"><span class="mute">stage:</span> <code>handshake</code>
+<span class="dotsep">·</span> last tested <strong>2026-11-15</strong> · full run took 2.63s <span class="stale">stale — will be refreshed by the next daily run</span></p>
 </div>
 <img class="verdict-badge" src="../badges/ai.paraplex-paraplex-mcp.svg" alt="badge" width="208" height="20">
 </div>
 </div></header>
 <main class="wrap">
 <div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>captured error — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl err">handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</span></pre>
+</div><div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>harness errors — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl err">handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</span></pre>
+</div><div class="term" data-reveal>
 <div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl err">[paraplex] Waiting for a Paraplex tab: in Paraplex, Menu → Connect an agent, port 47821, code 735905.</span></pre>
+<pre class="term-body"><span class="tl err">[paraplex] Could not listen on port 47821: listen EADDRINUSE: address already in use 127.0.0.1:47821. Pass another: npx paraplex-mcp &lt;port&gt;</span></pre>
 </div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>✅</td><td>2.52s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>1.12s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.01s</td><td></td></tr><tr><td><code>list_resources</code></td><td>❌</td><td>–</td><td>MCPError: Method not found: resources/list</td></tr><tr><td><code>call</code></td><td>❌</td><td>25.03s</td><td>tool=list_templates args={} — MCPError: Request 'tools/call' timed out</td></tr></tbody></table>
-<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-xasbou8e/node_modules/paraplex-mcp/bin.mjs</code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>2.08s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>❌</td><td>–</td><td>handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-j5otdsm_/node_modules/paraplex-mcp/bin.mjs</code>
 </p>
 </div>
 <div class="card" data-reveal>
-<h3>Tools <span class="num">(30)</span></h3>
-<table class="tools"><thead><tr><th>name</th><th>description</th><th>required args</th></tr></thead><tbody><tr><td><code>connection</code></td><td>Whether a Paraplex tab is attached, and if not, what to tell the person: in Paraplex, Menu → Connect an agent, then this port and code. Call it first;</td><td><code></code></td></tr><tr><td><code>list_templates</code></td><td>The built-in templates: id, label and categories (the first is its section on the home page, e.g. app-promo, brand-promo, starter, website-hero-visual</td><td><code></code></td></tr><tr><td><code>new_project</code></td><td>A blank 1920×1080 project in the attached tab (the scene being left is saved as the editor saves it).</td><td><code></code></td></tr><tr><td><code>apply_template</code></td><td>Apply a built-in template by id, as the gallery does.</td><td><code></code></td></tr><tr><td><code>scene</code></td><td>The open scene: canvas, duration, current time, and every layer with its kind, name, clip and parent.</td><td><code></code></td></tr><tr><td><code>set_time</code></td><td>Move the playhead to a time in seconds.</td><td><code></code></td></tr><tr><td><code>frame</code></td><td>A picture of the frame at a time (or the current one), through the export path — the way to look at what you made.</td><td><code></code></td></tr><tr><td><code>frames</code></td><td>The frame at several times (default: four across the piece), one picture each.</td><td><code></code></td></tr><tr><td><code>list_tools</code></td><td>The assistant&#x27;s tools — every verb that edits the scene — with their input schemas. Run one with run_tool.</td><td><code></code></td></tr><tr><td><code>run_tool</code></td><td>Run one of the assistant&#x27;s tools in the attached tab (see list_tools), e.g. build_scene, add_text, set_property, add_camera_move — each call one undo </td><td><code></code></td></tr><tr><td><code>export_png</code></td><td>The scene at the current time through the export path (what a PNG export produces), as an image.</td><td><code></code></td></tr><tr><td><code>export</code></td><td>Export with any of the Export section&#x27;s options, the files written on this computer as the tab renders them (no size limit): an image (png, jpg) at `s</td><td><code></code></td></tr><tr><td><code>render_variants</code></td><td>Render a variant per row, as Variants does: `rows` (objects) or `csv` (a header row, then a row per variant). Each column fills the layer named like i</td><td><code></code></td></tr><tr><td><code>export_video</code></td><td>Export the scene as a video with its own settings, written to a file in the export folder (or at `path`); answers with where it went. The `export` too</td><td><code></code></td></tr><tr><td><code>import_hyperframes</code></td><td>Import a HyperFrames project (HeyGen&#x27;s HTML-to-video format) into the attached tab: `path` is its folder (index.html at the top) or a .zip of it. The </td><td><code></code></td></tr><tr><td><code>import_file</code></td><td>Bring a file from this computer into the open scene, as dropping it on the canvas does: a picture or video becomes a layer (or fills the layer `target</td><td><code></code></td></tr><tr><td><code>undo</code></td><td>Undo the last `steps` edits in the tab (default 1), as ⌘Z does — a run_tool call is one step. Answers with how many it took and whether more remain.</td><td><code></code></td></tr><tr><td><code>redo</code></td><td>Redo `steps` undone edits (default 1), as ⇧⌘Z does.</td><td><code></code></td></tr><tr><td><code>review_sheet</code></td><td>A review sheet of the open scene, the way to judge a piece before calling it done: frames across it (default eight; or `times`) as one picture, and th</td><td><code></code></td></tr><tr><td><code>review_artboards</code></td><td>The piece on every review artboard (9:16, 4:5, 1:1, 16:9) as Responsive lays it out, at `times`: what each artboard did, what its frame cuts, the smal</td><td><code></code></td></tr><tr><td><code>list_projects</code></td><td>The person&#x27;s projects, newest first: those in this browser and, when the tab is signed in, those kept in their account (in the cloud), each with its i</td><td><code></code></td></tr><tr><td><code>open_project</code></td><td>Open one of the person&#x27;s projects by id (list_projects), as the editor opens it: the scene being left is saved first; a project kept only in the accou</td><td><code></code></td></tr><tr><td><code>list_design_systems</code></td><td>Design systems the person can apply: Paraplex&#x27;s and their own (made, imported or installed), each with what it holds (colors, text styles, materials, </td><td><code></code></td></tr><tr><td><code>apply_design_system</code></td><td>Apply a design system by id or name, as Use in project does: its colors, text styles, materials, looks and fonts merged into the scene, which then fol</td><td><code></code></td></tr><tr><td><code>list_skills</code></td><td>The person&#x27;s skills and Paraplex&#x27;s (Agent Skills: instructions and reference files), each with its description and whether it is on. Read one with loa</td><td><code></code></td></tr><tr><td><code>load_skill</code></td><td>A skill&#x27;s instructions (its SKILL.md body) and the files inside it, by name. Read it before doing the work it describes.</td><td><code></code></td></tr><tr><td><code>read_skill_file</code></td><td>One file inside a skill — a reference, a template, a checklist — by the path load_skill listed.</td><td><code></code></td></tr><tr><td><code>write_skill</code></td><td>Write a skill&#x27;s SKILL.md into the person&#x27;s library: the whole file, frontmatter (name, description) then instructions. Rewrites the named skill&#x27;s SKIL</td><td><code></code></td></tr><tr><td><code>save_project</code></td><td>Save the open scene as a project of that browser&#x27;s, by name.</td><td><code></code></td></tr><tr><td><code>scene_facts</code></td><td>The review&#x27;s facts at a time: where every layer lands on the frame (NDC boxes, ±1 is the frame&#x27;s edge), each text&#x27;s size on the frame in px and its fi</td><td><code></code></td></tr></tbody></table>
+<h3>Tools <span class="num">(0)</span></h3>
+<p class="subnote">none listed</p>
 
 </div>
 
@@ -104,7 +110,7 @@ three ranked fixes, and one re-run — $19.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-04 07:22 UTC</p>
+generated 2026-12-04 14:39 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

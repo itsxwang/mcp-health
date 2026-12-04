@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Live smoke-test report for MCP server ai.zendiq/mcp: PARTIAL, 3 tools.">
+<meta name="description" content="Live smoke-test report for MCP server ai.zendiq/mcp: UNTESTED.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fd">
 <meta property="og:title" content="MCP Health Index — ZendIQ">
-<meta property="og:description" content="Live smoke-test report for MCP server ai.zendiq/mcp: PARTIAL, 3 tools.">
+<meta property="og:description" content="Live smoke-test report for MCP server ai.zendiq/mcp: UNTESTED.">
 <meta property="og:image" content="https://itsxwang.github.io/mcp-health/og/ai.zendiq-mcp.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MCP Health Index — ZendIQ">
-<meta name="twitter:description" content="Live smoke-test report for MCP server ai.zendiq/mcp: PARTIAL, 3 tools.">
+<meta name="twitter:description" content="Live smoke-test report for MCP server ai.zendiq/mcp: UNTESTED.">
 <meta name="twitter:image" content="https://itsxwang.github.io/mcp-health/og/ai.zendiq-mcp.png">
 <title>MCP Health Index — ZendIQ</title>
 <link rel="preload" href="../fonts/spacegrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,30 +37,27 @@ document.documentElement.dataset.theme=t;})();</script>
 <header class="hero"><div class="wrap">
 <p class="eyebrow">smoke-test report</p>
 <div class="verdict">
-<div class="verdict-chip v-partial"><span>PARTIAL</span></div>
+<div class="verdict-chip v-untested"><span>UNTESTED</span></div>
 <div class="verdict-meta">
 <h1>ZendIQ</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>list_tools</code>
-<span class="dotsep">·</span> last tested <strong>2026-12-01</strong> · full run took 17.98s</p>
+<p class="tagline"><span class="mute">stage:</span> <code>–</code>
+<span class="dotsep">·</span> not yet tested (queued)</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.zendiq-mcp.svg" alt="badge" width="208" height="20">
 </div>
 </div></header>
 <main class="wrap">
-<div class="term" data-reveal>
-<div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl mut">[zendiq-mcp] payer: none (no key at /tmp/opencode/mcphi-runs/mcphi-run-97r6vd9x/.zendiq/payer-mainnet.key.json; the free tool works, paid tools will refuse)</span><span class="tl mut">[zendiq-mcp] ready — https://api.zendiq.ai/v1/agent/analyse (mainnet) · state /tmp/opencode/mcphi-runs/mcphi-run-97r6vd9x/.zendiq</span></pre>
-</div>
+<div class="card" data-reveal><p class="subnote">No error output was captured for this run.</p></div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>✅</td><td>16.74s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>1.08s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.01s</td><td></td></tr><tr><td><code>list_resources</code></td><td>❌</td><td>–</td><td>MCPError: Method not found: resources/list</td></tr><tr><td><code>call</code></td><td>⏭</td><td>–</td><td>tool= args={} — no read-only-looking tool name found; call skipped by policy</td></tr></tbody></table>
-<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-97r6vd9x/node_modules/@zendiq/mcp/src/mcp-server.js</code>
+<tbody><tr><td><code>install</code></td><td>❌</td><td>–</td><td></td></tr></tbody></table>
+<p>Launch argv: <code></code>
 </p>
 </div>
 <div class="card" data-reveal>
-<h3>Tools <span class="num">(3)</span></h3>
-<table class="tools"><thead><tr><th>name</th><th>description</th><th>required args</th></tr></thead><tbody><tr><td><code>zendiq_triage_swap</code></td><td>Call before signing a Solana swap, to decide whether and how to trade it. Returns Safe (trade normally), Protect (trade through a Jito bundle, with th</td><td><code></code></td></tr><tr><td><code>zendiq_screen_token</code></td><td>Call first, whenever you are considering a Solana token and have no trade yet: is this mint safe to touch? Returns a 0-100 risk score and level, the 1</td><td><code></code></td></tr><tr><td><code>zendiq_optimize_swap</code></td><td>Call once you have decided to trade and need the transaction. Returns an unsigned swap transaction (the Jupiter route, or a direct venue or Jito bundl</td><td><code></code></td></tr></tbody></table>
+<h3>Tools <span class="num">(0)</span></h3>
+<p class="subnote">none listed</p>
 
 </div>
 
@@ -104,7 +101,7 @@ three ranked fixes, and one re-run — $19.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-04 07:22 UTC</p>
+generated 2026-12-04 14:39 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

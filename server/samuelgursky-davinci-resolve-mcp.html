@@ -41,7 +41,7 @@ document.documentElement.dataset.theme=t;})();</script>
 <div class="verdict-meta">
 <h1>davinci-resolve-mcp</h1>
 <p class="tagline"><span class="mute">stage:</span> <code>handshake</code>
-<span class="dotsep">·</span> last tested <strong>2026-12-02</strong> · full run took 23.32s</p>
+<span class="dotsep">·</span> last tested <strong>2026-11-15</strong> · full run took 11.44s <span class="stale">stale — will be refreshed by the next daily run</span></p>
 </div>
 <img class="verdict-badge" src="../badges/samuelgursky-davinci-resolve-mcp.svg" alt="badge" width="208" height="20">
 </div>
@@ -55,13 +55,13 @@ document.documentElement.dataset.theme=t;})();</script>
 <pre class="term-body"><span class="tl err">handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</span></pre>
 </div><div class="term" data-reveal>
 <div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl mut">Note: using Python 3.14.4. This is verified working on recent Resolve builds (Studio 20.3.2). If Resolve fails to connect (scriptapp(&quot;Resolve&quot;) returns None), install Python 3.10-3.12 and pin it with DAVINCI_RESOLVE_MCP_PYTHON=/path/to/python3.12.</span><span class="tl err">Traceback (most recent call last):</span><span class="tl mut">  File &quot;/tmp/opencode/mcphi-runs/mcphi-run-l_kopdn2/.local/share/davinci-resolve-mcp/src/server.py&quot;, line 75, in &lt;module&gt;</span><span class="tl mut">    from src.utils.mcp_stdio import run_fastmcp_stdio</span><span class="tl mut">  File &quot;/tmp/opencode/mcphi-runs/mcphi-run-l_kopdn2/.local/share/davinci-resolve-mcp/src/utils/mcp_stdio.py&quot;, line 8, in &lt;module&gt;</span><span class="tl mut">    import anyio</span><span class="tl err">ModuleNotFoundError: No module named &#x27;anyio&#x27;</span></pre>
+<pre class="term-body"><span class="tl mut">Note: using Python 3.14.4. This is verified working on recent Resolve builds (Studio 20.3.2). If Resolve fails to connect (scriptapp(&quot;Resolve&quot;) returns None), install Python 3.10-3.12 and pin it with DAVINCI_RESOLVE_MCP_PYTHON=/path/to/python3.12.</span><span class="tl err">Traceback (most recent call last):</span><span class="tl mut">  File &quot;/tmp/opencode/mcphi-runs/mcphi-run-8d_rp9s5/.local/share/davinci-resolve-mcp/src/server.py&quot;, line 75, in &lt;module&gt;</span><span class="tl mut">    from src.utils.mcp_stdio import run_fastmcp_stdio</span><span class="tl mut">  File &quot;/tmp/opencode/mcphi-runs/mcphi-run-8d_rp9s5/.local/share/davinci-resolve-mcp/src/utils/mcp_stdio.py&quot;, line 8, in &lt;module&gt;</span><span class="tl mut">    import anyio</span><span class="tl err">ModuleNotFoundError: No module named &#x27;anyio&#x27;</span></pre>
 </div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>✅</td><td>21.84s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>❌</td><td>–</td><td>handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</td></tr></tbody></table>
-<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-l_kopdn2/node_modules/davinci-resolve-mcp/bin/davinci-resolve-mcp.mjs</code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>9.79s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>❌</td><td>–</td><td>handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-8d_rp9s5/node_modules/davinci-resolve-mcp/bin/davinci-resolve-mcp.mjs</code>
 </p>
 </div>
 <div class="card" data-reveal>
@@ -110,7 +110,7 @@ three ranked fixes, and one re-run — $19.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-04 07:22 UTC</p>
+generated 2026-12-04 14:39 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>
