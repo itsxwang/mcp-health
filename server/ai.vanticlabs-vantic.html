@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Live smoke-test report for MCP server ai.vanticlabs/vantic: UNTESTED.">
+<meta name="description" content="Live smoke-test report for MCP server ai.vanticlabs/vantic: PARTIAL, 4 tools.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fd">
 <meta property="og:title" content="MCP Health Index — ai.vanticlabs/vantic">
-<meta property="og:description" content="Live smoke-test report for MCP server ai.vanticlabs/vantic: UNTESTED.">
+<meta property="og:description" content="Live smoke-test report for MCP server ai.vanticlabs/vantic: PARTIAL, 4 tools.">
 <meta property="og:image" content="https://itsxwang.github.io/mcp-health/og/ai.vanticlabs-vantic.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MCP Health Index — ai.vanticlabs/vantic">
-<meta name="twitter:description" content="Live smoke-test report for MCP server ai.vanticlabs/vantic: UNTESTED.">
+<meta name="twitter:description" content="Live smoke-test report for MCP server ai.vanticlabs/vantic: PARTIAL, 4 tools.">
 <meta name="twitter:image" content="https://itsxwang.github.io/mcp-health/og/ai.vanticlabs-vantic.png">
 <title>MCP Health Index — ai.vanticlabs/vantic</title>
 <link rel="preload" href="../fonts/spacegrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,27 +37,30 @@ document.documentElement.dataset.theme=t;})();</script>
 <header class="hero"><div class="wrap">
 <p class="eyebrow">smoke-test report</p>
 <div class="verdict">
-<div class="verdict-chip v-untested"><span>UNTESTED</span></div>
+<div class="verdict-chip v-partial"><span>PARTIAL</span></div>
 <div class="verdict-meta">
 <h1>ai.vanticlabs/vantic</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>–</code>
-<span class="dotsep">·</span> not yet tested (queued)</p>
+<p class="tagline"><span class="mute">stage:</span> <code>list_tools</code>
+<span class="dotsep">·</span> last tested <strong>2026-12-05</strong> · full run took 1.44s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.vanticlabs-vantic.svg" alt="badge" width="208" height="20">
 </div>
 </div></header>
 <main class="wrap">
-<div class="card" data-reveal><p class="subnote">No error output was captured for this run.</p></div>
+<div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl err">vantic MCP server ready (stdio) — tools: mandate_authorize, mandate_verify_chain, mandate_verify_credential, mandate_resolve_did</span></pre>
+</div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>❌</td><td>–</td><td></td></tr></tbody></table>
-<p>Launch argv: <code></code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>1.26s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>0.09s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.00s</td><td></td></tr><tr><td><code>list_resources</code></td><td>❌</td><td>–</td><td>MCPError: method not found: resources/list</td></tr><tr><td><code>call</code></td><td>⏭</td><td>–</td><td>tool= args={} — no read-only-looking tool name found; call skipped by policy</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-ovph1zqo/node_modules/@vantic/sdk/dist/mcp.js</code>
 </p>
 </div>
 <div class="card" data-reveal>
-<h3>Tools <span class="num">(0)</span></h3>
-<p class="subnote">none listed</p>
+<h3>Tools <span class="num">(4)</span></h3>
+<table class="tools"><thead><tr><th>name</th><th>description</th><th>required args</th></tr></thead><tbody><tr><td><code>mandate_authorize</code></td><td>Check whether a candidate agent action is authorized by a delegation envelope, given prior receipts. Returns a Verdict {ok, reasons, cumulativeSpend}.</td><td><code></code></td></tr><tr><td><code>mandate_verify_chain</code></td><td>Verify an envelope and its full receipt chain (the dispute-evidence bundle). Returns a Verdict.</td><td><code></code></td></tr><tr><td><code>mandate_verify_credential</code></td><td>Verify a W3C sponsor Verifiable Credential (the human sponsor chain). Returns { ok, reasons }.</td><td><code></code></td></tr><tr><td><code>mandate_resolve_did</code></td><td>Resolve a did:key identifier to its W3C DID document.</td><td><code></code></td></tr></tbody></table>
 
 </div>
 
@@ -101,7 +104,7 @@ three ranked fixes, and one re-run — $19.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-04 14:39 UTC</p>
+generated 2026-12-05 15:28 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

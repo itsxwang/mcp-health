@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="72% of MCP servers we tested don&#x27;t pass a zero-config smoke test — 308 MCP servers smoke-tested live in isolation: install, handshake, tool list, one harmless call. Re-run daily.">
+<meta name="description" content="72% of MCP servers we tested don&#x27;t pass a zero-config smoke test — 348 MCP servers smoke-tested live in isolation: install, handshake, tool list, one harmless call. Re-run daily.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fd">
 <meta property="og:title" content="MCP Health Index — live smoke-tested MCP servers">
-<meta property="og:description" content="72% of MCP servers we tested don&#x27;t pass a zero-config smoke test — 308 MCP servers smoke-tested live in isolation: install, handshake, tool list, one harmless call. Re-run daily.">
+<meta property="og:description" content="72% of MCP servers we tested don&#x27;t pass a zero-config smoke test — 348 MCP servers smoke-tested live in isolation: install, handshake, tool list, one harmless call. Re-run daily.">
 <meta property="og:image" content="https://itsxwang.github.io/mcp-health/og/index.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MCP Health Index — live smoke-tested MCP servers">
-<meta name="twitter:description" content="72% of MCP servers we tested don&#x27;t pass a zero-config smoke test — 308 MCP servers smoke-tested live in isolation: install, handshake, tool list, one harmless call. Re-run daily.">
+<meta name="twitter:description" content="72% of MCP servers we tested don&#x27;t pass a zero-config smoke test — 348 MCP servers smoke-tested live in isolation: install, handshake, tool list, one harmless call. Re-run daily.">
 <meta name="twitter:image" content="https://itsxwang.github.io/mcp-health/og/index.png">
 <title>MCP Health Index — live smoke-tested MCP servers</title>
 <link rel="preload" href="fonts/spacegrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -47,22 +47,22 @@ throwaway sandbox and driven as a real stdio MCP client: install → handshake �
 see <a href="methodology.html">exactly how</a>.</p>
 
 <div class="hero-stats">
-<div class="stat"><span class="num" data-count="308">308</span><label>servers tested</label></div>
-<div class="stat ok"><span class="num" data-count="87">87</span><label>full pass</label></div>
-<div class="stat bad"><span class="num" data-count="221">221</span><label>didn't pass</label></div>
+<div class="stat"><span class="num" data-count="348">348</span><label>servers tested</label></div>
+<div class="stat ok"><span class="num" data-count="98">98</span><label>full pass</label></div>
+<div class="stat bad"><span class="num" data-count="250">250</span><label>didn't pass</label></div>
 </div>
 </div>
-<div class="donut-wrap" aria-label="Pass rate: 28% of 308 tested servers pass">
+<div class="donut-wrap" aria-label="Pass rate: 28% of 348 tested servers pass">
 <svg class="donut" width="212" height="212" viewBox="0 0 120 120" role="img">
 <circle class="track" cx="60" cy="60" r="50" pathLength="360"></circle>
-<circle class="seg seg-ok" cx="60" cy="60" r="50" pathLength="360" stroke-dasharray="101.09 258.91" style="--i:0;--s0:101.69;--s1:-0.00" aria-hidden="true"></circle><circle class="seg seg-warn" cx="60" cy="60" r="50" pathLength="360" stroke-dasharray="22.78 337.22" style="--i:1;--s0:-78.31;--s1:-101.69" aria-hidden="true"></circle><circle class="seg seg-bad" cx="60" cy="60" r="50" pathLength="360" stroke-dasharray="234.34 125.66" style="--i:2;--s0:109.87;--s1:-125.06" aria-hidden="true"></circle>
+<circle class="seg seg-ok" cx="60" cy="60" r="50" pathLength="360" stroke-dasharray="100.78 259.22" style="--i:0;--s0:101.38;--s1:-0.00" aria-hidden="true"></circle><circle class="seg seg-warn" cx="60" cy="60" r="50" pathLength="360" stroke-dasharray="21.12 338.88" style="--i:1;--s0:-79.66;--s1:-101.38" aria-hidden="true"></circle><circle class="seg seg-bad" cx="60" cy="60" r="50" pathLength="360" stroke-dasharray="236.30 123.70" style="--i:2;--s0:113.79;--s1:-123.10" aria-hidden="true"></circle>
 <text class="donut-num" x="60" y="58" text-anchor="middle" data-count="28" data-suffix="%">28%</text>
 <text class="donut-lab" x="60" y="76" text-anchor="middle">pass rate</text>
 </svg>
 <div class="donut-legend">
-<span><i class="lg lg-ok"></i>pass <b class="num">87</b></span>
-<span><i class="lg lg-warn"></i>partial <b class="num">20</b></span>
-<span><i class="lg lg-bad"></i>fail <b class="num">201</b></span>
+<span><i class="lg lg-ok"></i>pass <b class="num">98</b></span>
+<span><i class="lg lg-warn"></i>partial <b class="num">21</b></span>
+<span><i class="lg lg-bad"></i>fail <b class="num">229</b></span>
 </div>
 </div>
 </div>
@@ -3784,11 +3784,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.tokonomix/council"><a href="server/ai.tokonomix-council.html">Tokonomix Council</a>
 <div class="sub">ai.tokonomix/council</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
-<td class="num" data-v="-1">–</td>
-<td class="num" data-v="-1">–</td>
-<td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td data-v="pass"><span class="chip ok">PASS</span></td>
+<td class="num" data-v="11">11</td>
+<td class="num" data-v="0.308">0.31s</td>
+<td class="num" data-v="0.079">79ms</td>
+<td class="num" data-v="2026-12-05 15:27:19"><span class="fresh">2026-12-05</span><span class="dur"> · 4.35s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -3796,11 +3796,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.toolprint/hypertool-mcp"><a href="server/ai.toolprint-hypertool-mcp.html">ai.toolprint/hypertool-mcp</a>
 <div class="sub">ai.toolprint/hypertool-mcp</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
+<td data-v="fail"><span class="chip bad">FAIL</span></td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td class="num" data-v="2026-12-05 15:27:26"><span class="fresh">2026-12-05</span><span class="dur"> · 11.19s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -3808,11 +3808,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.topy/ceo"><a href="server/ai.topy-ceo.html">TOPY.AI · AI CEO</a>
 <div class="sub">ai.topy/ceo</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
+<td data-v="fail"><span class="chip bad">FAIL</span></td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td class="num" data-v="2026-12-05 15:27:16"><span class="fresh">2026-12-05</span><span class="dur"> · 1.40s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -3820,11 +3820,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.topy/cfo"><a href="server/ai.topy-cfo.html">TOPY.AI · AI CFO</a>
 <div class="sub">ai.topy/cfo</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
+<td data-v="fail"><span class="chip bad">FAIL</span></td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td class="num" data-v="2026-12-05 15:27:16"><span class="fresh">2026-12-05</span><span class="dur"> · 1.29s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -3832,11 +3832,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.topy/coo"><a href="server/ai.topy-coo.html">TOPY.AI · AI COO</a>
 <div class="sub">ai.topy/coo</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
+<td data-v="fail"><span class="chip bad">FAIL</span></td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td class="num" data-v="2026-12-05 15:27:18"><span class="fresh">2026-12-05</span><span class="dur"> · 1.21s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -3844,11 +3844,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.topy/cpo"><a href="server/ai.topy-cpo.html">TOPY.AI · AI CPO</a>
 <div class="sub">ai.topy/cpo</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
+<td data-v="fail"><span class="chip bad">FAIL</span></td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td class="num" data-v="2026-12-05 15:27:18"><span class="fresh">2026-12-05</span><span class="dur"> · 1.25s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -3856,11 +3856,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.topy/cro"><a href="server/ai.topy-cro.html">TOPY.AI · AI CRO</a>
 <div class="sub">ai.topy/cro</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
+<td data-v="fail"><span class="chip bad">FAIL</span></td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td class="num" data-v="2026-12-05 15:27:20"><span class="fresh">2026-12-05</span><span class="dur"> · 1.15s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -3868,11 +3868,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.topy/cso"><a href="server/ai.topy-cso.html">TOPY.AI · AI CSO</a>
 <div class="sub">ai.topy/cso</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
+<td data-v="fail"><span class="chip bad">FAIL</span></td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td class="num" data-v="2026-12-05 15:27:20"><span class="fresh">2026-12-05</span><span class="dur"> · 1.22s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -3880,11 +3880,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.topy/cto"><a href="server/ai.topy-cto.html">TOPY.AI · AI CTO</a>
 <div class="sub">ai.topy/cto</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
+<td data-v="fail"><span class="chip bad">FAIL</span></td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td class="num" data-v="2026-12-05 15:27:21"><span class="fresh">2026-12-05</span><span class="dur"> · 1.29s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -3892,11 +3892,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.traderouter/trade-router-mcp"><a href="server/ai.traderouter-trade-router-mcp.html">ai.traderouter/trade-router-mcp</a>
 <div class="sub">ai.traderouter/trade-router-mcp</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
-<td class="num" data-v="-1">–</td>
-<td class="num" data-v="-1">–</td>
-<td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td data-v="pass"><span class="chip ok">PASS</span></td>
+<td class="num" data-v="21">21</td>
+<td class="num" data-v="0.381">0.38s</td>
+<td class="num" data-v="0.06">60ms</td>
+<td class="num" data-v="2026-12-05 15:27:29"><span class="fresh">2026-12-05</span><span class="dur"> · 7.85s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -3904,11 +3904,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.tradesearcher/mcp-server"><a href="server/ai.tradesearcher-mcp-server.html">ai.tradesearcher/mcp-server</a>
 <div class="sub">ai.tradesearcher/mcp-server</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
+<td data-v="fail"><span class="chip bad">FAIL</span></td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td class="num" data-v="2026-12-05 15:27:25"><span class="fresh">2026-12-05</span><span class="dur"> · 4.32s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -3916,11 +3916,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.trags/poppy"><a href="server/ai.trags-poppy.html">ai.trags/poppy</a>
 <div class="sub">ai.trags/poppy</div></td>
 <td data-v="pypi">pypi</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
+<td data-v="fail"><span class="chip bad">FAIL</span></td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td class="num" data-v="2026-12-05 15:27:24"><span class="fresh">2026-12-05</span><span class="dur"> · 1.97s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -3928,11 +3928,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.trustysquire/trusty-squire"><a href="server/ai.trustysquire-trusty-squire.html">Trusty Squire</a>
 <div class="sub">ai.trustysquire/trusty-squire</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
+<td data-v="fail"><span class="chip bad">FAIL</span></td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td class="num" data-v="2026-12-05 15:27:34"><span class="fresh">2026-12-05</span><span class="dur"> · 8.28s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -3940,11 +3940,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.turnsignal/turnsignal"><a href="server/ai.turnsignal-turnsignal.html">TurnSignal for Playwright</a>
 <div class="sub">ai.turnsignal/turnsignal</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
+<td data-v="fail"><span class="chip bad">FAIL</span></td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td class="num" data-v="2026-12-05 15:27:28"><span class="fresh">2026-12-05</span><span class="dur"> · 1.66s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -3952,11 +3952,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.tuteliq/mcp"><a href="server/ai.tuteliq-mcp.html">ai.tuteliq/mcp</a>
 <div class="sub">ai.tuteliq/mcp</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
+<td data-v="fail"><span class="chip bad">FAIL</span></td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td class="num" data-v="2026-12-05 15:27:32"><span class="fresh">2026-12-05</span><span class="dur"> · 5.01s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -3964,11 +3964,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.txscribe/txscribe"><a href="server/ai.txscribe-txscribe.html">txscribe</a>
 <div class="sub">ai.txscribe/txscribe</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
-<td class="num" data-v="-1">–</td>
-<td class="num" data-v="-1">–</td>
-<td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td data-v="pass"><span class="chip ok">PASS</span></td>
+<td class="num" data-v="8">8</td>
+<td class="num" data-v="0.272">0.27s</td>
+<td class="num" data-v="0.004">4ms</td>
+<td class="num" data-v="2026-12-05 15:27:33"><span class="fresh">2026-12-05</span><span class="dur"> · 3.55s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -3976,11 +3976,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.unpaper/cli"><a href="server/ai.unpaper-cli.html">ai.unpaper/cli</a>
 <div class="sub">ai.unpaper/cli</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
+<td data-v="fail"><span class="chip bad">FAIL</span></td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td class="num" data-v="2026-12-05 15:27:35"><span class="fresh">2026-12-05</span><span class="dur"> · 5.05s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -3988,11 +3988,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.usebuy/buy"><a href="server/ai.usebuy-buy.html">buy</a>
 <div class="sub">ai.usebuy/buy</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
+<td data-v="fail"><span class="chip bad">FAIL</span></td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td class="num" data-v="2026-12-05 15:27:49"><span class="fresh">2026-12-05</span><span class="dur"> · 14.95s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -4000,11 +4000,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.userintuition/research"><a href="server/ai.userintuition-research.html">User Intuition</a>
 <div class="sub">ai.userintuition/research</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
-<td class="num" data-v="-1">–</td>
-<td class="num" data-v="-1">–</td>
-<td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td data-v="pass"><span class="chip ok">PASS</span></td>
+<td class="num" data-v="79">79</td>
+<td class="num" data-v="0.372">0.37s</td>
+<td class="num" data-v="0.005">5ms</td>
+<td class="num" data-v="2026-12-05 15:27:38"><span class="fresh">2026-12-05</span><span class="dur"> · 3.93s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -4012,11 +4012,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.usestring/web-access"><a href="server/ai.usestring-web-access.html">String Web Access</a>
 <div class="sub">ai.usestring/web-access</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
+<td data-v="fail"><span class="chip bad">FAIL</span></td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td class="num" data-v="2026-12-05 15:27:38"><span class="fresh">2026-12-05</span><span class="dur"> · 2.94s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -4024,11 +4024,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.vaaya/mcp"><a href="server/ai.vaaya-mcp.html">Vaaya</a>
 <div class="sub">ai.vaaya/mcp</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
+<td data-v="fail"><span class="chip bad">FAIL</span></td>
 <td class="num" data-v="-1">–</td>
+<td class="num" data-v="0.327">0.33s</td>
 <td class="num" data-v="-1">–</td>
-<td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td class="num" data-v="2026-12-05 15:27:43"><span class="fresh">2026-12-05</span><span class="dur"> · 7.08s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -4036,11 +4036,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.vanticlabs/vantic"><a href="server/ai.vanticlabs-vantic.html">ai.vanticlabs/vantic</a>
 <div class="sub">ai.vanticlabs/vantic</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
+<td data-v="partial"><span class="chip warn">PARTIAL</span></td>
+<td class="num" data-v="4">4</td>
+<td class="num" data-v="0.092">0.09s</td>
 <td class="num" data-v="-1">–</td>
-<td class="num" data-v="-1">–</td>
-<td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td class="num" data-v="2026-12-05 15:27:40"><span class="fresh">2026-12-05</span><span class="dur"> · 1.44s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -4048,11 +4048,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.varg/mcp"><a href="server/ai.varg-mcp.html">varg.ai</a>
 <div class="sub">ai.varg/mcp</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
+<td data-v="fail"><span class="chip bad">FAIL</span></td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td class="num" data-v="2026-12-05 15:27:43"><span class="fresh">2026-12-05</span><span class="dur"> · 3.57s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -4060,11 +4060,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.variel/mcp-server"><a href="server/ai.variel-mcp-server.html">Variel MCP Server</a>
 <div class="sub">ai.variel/mcp-server</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
+<td data-v="fail"><span class="chip bad">FAIL</span></td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td class="num" data-v="2026-12-05 15:27:42"><span class="fresh">2026-12-05</span><span class="dur"> · 1.11s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -4072,11 +4072,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.veida/veida-mcp"><a href="server/ai.veida-veida-mcp.html">ai.veida/veida-mcp</a>
 <div class="sub">ai.veida/veida-mcp</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
-<td class="num" data-v="-1">–</td>
-<td class="num" data-v="-1">–</td>
-<td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td data-v="pass"><span class="chip ok">PASS</span></td>
+<td class="num" data-v="4">4</td>
+<td class="num" data-v="0.261">0.26s</td>
+<td class="num" data-v="0.004">4ms</td>
+<td class="num" data-v="2026-12-05 15:27:46"><span class="fresh">2026-12-05</span><span class="dur"> · 2.72s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -4084,11 +4084,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.verifox/email-verifier"><a href="server/ai.verifox-email-verifier.html">ai.verifox/email-verifier</a>
 <div class="sub">ai.verifox/email-verifier</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
+<td data-v="fail"><span class="chip bad">FAIL</span></td>
 <td class="num" data-v="-1">–</td>
+<td class="num" data-v="0.477">0.48s</td>
 <td class="num" data-v="-1">–</td>
-<td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td class="num" data-v="2026-12-05 15:27:47"><span class="fresh">2026-12-05</span><span class="dur"> · 3.21s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -4096,11 +4096,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.verlon/mcp"><a href="server/ai.verlon-mcp.html">Verlon AI MCP</a>
 <div class="sub">ai.verlon/mcp</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
-<td class="num" data-v="-1">–</td>
-<td class="num" data-v="-1">–</td>
-<td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td data-v="pass"><span class="chip ok">PASS</span></td>
+<td class="num" data-v="4">4</td>
+<td class="num" data-v="0.256">0.26s</td>
+<td class="num" data-v="0.004">4ms</td>
+<td class="num" data-v="2026-12-05 15:27:48"><span class="fresh">2026-12-05</span><span class="dur"> · 4.19s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -4108,11 +4108,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.verticalmarketplace/vertical-marketplace"><a href="server/ai.verticalmarketplace-vertical-marketplace.html">Vertical Marketplace</a>
 <div class="sub">ai.verticalmarketplace/vertical-marketplace</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
+<td data-v="fail"><span class="chip bad">FAIL</span></td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td class="num" data-v="2026-12-05 15:27:50"><span class="fresh">2026-12-05</span><span class="dur"> · 2.75s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -4120,11 +4120,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.veyora/veyora"><a href="server/ai.veyora-veyora.html">Veyora</a>
 <div class="sub">ai.veyora/veyora</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
+<td data-v="fail"><span class="chip bad">FAIL</span></td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td class="num" data-v="2026-12-05 15:27:49"><span class="fresh">2026-12-05</span><span class="dur"> · 1.11s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -4132,11 +4132,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.vidofy/mcp"><a href="server/ai.vidofy-mcp.html">Vidofy</a>
 <div class="sub">ai.vidofy/mcp</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
+<td data-v="fail"><span class="chip bad">FAIL</span></td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td class="num" data-v="2026-12-05 15:27:53"><span class="fresh">2026-12-05</span><span class="dur"> · 3.91s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -4144,11 +4144,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.voris.mcp/server"><a href="server/ai.voris.mcp-server.html">Voris</a>
 <div class="sub">ai.voris.mcp/server</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
+<td data-v="fail"><span class="chip bad">FAIL</span></td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td class="num" data-v="2026-12-05 15:27:53"><span class="fresh">2026-12-05</span><span class="dur"> · 3.29s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -4156,11 +4156,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.voxell/forge"><a href="server/ai.voxell-forge.html">ai.voxell/forge</a>
 <div class="sub">ai.voxell/forge</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
-<td class="num" data-v="-1">–</td>
-<td class="num" data-v="-1">–</td>
-<td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td data-v="pass"><span class="chip ok">PASS</span></td>
+<td class="num" data-v="2">2</td>
+<td class="num" data-v="0.337">0.34s</td>
+<td class="num" data-v="0.055">55ms</td>
+<td class="num" data-v="2026-12-05 15:27:54"><span class="fresh">2026-12-05</span><span class="dur"> · 3.57s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -4168,11 +4168,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.voxplo/voxplo"><a href="server/ai.voxplo-voxplo.html">Voxplo</a>
 <div class="sub">ai.voxplo/voxplo</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
+<td data-v="fail"><span class="chip bad">FAIL</span></td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td class="num" data-v="2026-12-05 15:27:54"><span class="fresh">2026-12-05</span><span class="dur"> · 3.29s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -4180,11 +4180,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.vruum/mcp"><a href="server/ai.vruum-mcp.html">ai.vruum/mcp</a>
 <div class="sub">ai.vruum/mcp</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
-<td class="num" data-v="-1">–</td>
-<td class="num" data-v="-1">–</td>
-<td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td data-v="pass"><span class="chip ok">PASS</span></td>
+<td class="num" data-v="37">37</td>
+<td class="num" data-v="0.37">0.37s</td>
+<td class="num" data-v="0.008">8ms</td>
+<td class="num" data-v="2026-12-05 15:27:56"><span class="fresh">2026-12-05</span><span class="dur"> · 2.24s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -4192,11 +4192,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.wavespeed/mcp"><a href="server/ai.wavespeed-mcp.html">WaveSpeed</a>
 <div class="sub">ai.wavespeed/mcp</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
-<td class="num" data-v="-1">–</td>
-<td class="num" data-v="-1">–</td>
-<td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td data-v="pass"><span class="chip ok">PASS</span></td>
+<td class="num" data-v="16">16</td>
+<td class="num" data-v="0.3">0.30s</td>
+<td class="num" data-v="0.004">4ms</td>
+<td class="num" data-v="2026-12-05 15:27:58"><span class="fresh">2026-12-05</span><span class="dur"> · 3.73s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -4204,11 +4204,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.webhound/webhound"><a href="server/ai.webhound-webhound.html">Webhound</a>
 <div class="sub">ai.webhound/webhound</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
-<td class="num" data-v="-1">–</td>
-<td class="num" data-v="-1">–</td>
-<td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td data-v="pass"><span class="chip ok">PASS</span></td>
+<td class="num" data-v="30">30</td>
+<td class="num" data-v="0.25">0.25s</td>
+<td class="num" data-v="0.01">10ms</td>
+<td class="num" data-v="2026-12-05 15:27:58"><span class="fresh">2026-12-05</span><span class="dur"> · 3.06s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -4216,11 +4216,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.webuplink/mcp"><a href="server/ai.webuplink-mcp.html">WebUplink</a>
 <div class="sub">ai.webuplink/mcp</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
+<td data-v="fail"><span class="chip bad">FAIL</span></td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td class="num" data-v="2026-12-05 15:27:58"><span class="fresh">2026-12-05</span><span class="dur"> · 3.18s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -4228,11 +4228,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.wild-card/deepcontext"><a href="server/ai.wild-card-deepcontext.html">ai.wild-card/deepcontext</a>
 <div class="sub">ai.wild-card/deepcontext</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
-<td class="num" data-v="-1">–</td>
-<td class="num" data-v="-1">–</td>
-<td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td data-v="pass"><span class="chip ok">PASS</span></td>
+<td class="num" data-v="4">4</td>
+<td class="num" data-v="0.141">0.14s</td>
+<td class="num" data-v="0.002">2ms</td>
+<td class="num" data-v="2026-12-05 15:28:00"><span class="fresh">2026-12-05</span><span class="dur"> · 2.19s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -4240,11 +4240,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.wilm/wilma"><a href="server/ai.wilm-wilma.html">WilmAI</a>
 <div class="sub">ai.wilm/wilma</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
+<td data-v="fail"><span class="chip bad">FAIL</span></td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td class="num" data-v="2026-12-05 15:28:03"><span class="fresh">2026-12-05</span><span class="dur"> · 4.48s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -4252,11 +4252,11 @@ see <a href="methodology.html">exactly how</a>.</p>
 <td data-v="ai.windsock/windsock"><a href="server/ai.windsock-windsock.html">ai.windsock/windsock</a>
 <div class="sub">ai.windsock/windsock</div></td>
 <td data-v="npm">npm</td>
-<td data-v="untested"><span class="chip mute">UNTESTED</span></td>
+<td data-v="fail"><span class="chip bad">FAIL</span></td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
 <td class="num" data-v="-1">–</td>
-<td class="num" data-v="0000"><span class="mute">not yet</span></td>
+<td class="num" data-v="2026-12-05 15:28:01"><span class="fresh">2026-12-05</span><span class="dur"> · 1.65s run</span></td>
 <td class="lic" data-v="">–</td>
 <td class="num" data-v="">–</td>
 <td class="num" data-v="0">–</td>
@@ -4397,9 +4397,9 @@ see <a href="methodology.html">exactly how</a>.</p>
 </div>
 </div>
 <p class="subnote">Numbers on this page are computed at build time from the live result
-database — never hand-edited. Common failure stages: <code>fail:handshake × 156</code>, <code>fail:install × 32</code>, <code>partial:list_tools × 15</code>, <code>fail:list_tools × 13</code>, <code>partial:call × 5</code>.
+database — never hand-edited. Common failure stages: <code>fail:handshake × 180</code>, <code>fail:install × 34</code>, <code>partial:list_tools × 16</code>, <code>fail:list_tools × 15</code>, <code>partial:call × 5</code>.
 Dates older than 7 days are marked <span class="stale">stale</span>.
-Untested servers (51) are queued for the daily batch.</p>
+Untested servers (11) are queued for the daily batch.</p>
 </main>
 <footer><div class="wrap">
 <nav class="foot-nav">
@@ -4412,7 +4412,7 @@ Untested servers (51) are queued for the daily batch.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="data.json">data.json</a> ·
-generated 2026-12-04 14:39 UTC</p>
+generated 2026-12-05 15:28 UTC</p>
 </div></footer>
 <script src="site.js" defer></script>
 </body></html>

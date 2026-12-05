@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Live smoke-test report for MCP server ai.veida/veida-mcp: UNTESTED.">
+<meta name="description" content="Live smoke-test report for MCP server ai.veida/veida-mcp: PASS, 4 tools.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fd">
 <meta property="og:title" content="MCP Health Index — ai.veida/veida-mcp">
-<meta property="og:description" content="Live smoke-test report for MCP server ai.veida/veida-mcp: UNTESTED.">
+<meta property="og:description" content="Live smoke-test report for MCP server ai.veida/veida-mcp: PASS, 4 tools.">
 <meta property="og:image" content="https://itsxwang.github.io/mcp-health/og/ai.veida-veida-mcp.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MCP Health Index — ai.veida/veida-mcp">
-<meta name="twitter:description" content="Live smoke-test report for MCP server ai.veida/veida-mcp: UNTESTED.">
+<meta name="twitter:description" content="Live smoke-test report for MCP server ai.veida/veida-mcp: PASS, 4 tools.">
 <meta name="twitter:image" content="https://itsxwang.github.io/mcp-health/og/ai.veida-veida-mcp.png">
 <title>MCP Health Index — ai.veida/veida-mcp</title>
 <link rel="preload" href="../fonts/spacegrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,28 +37,31 @@ document.documentElement.dataset.theme=t;})();</script>
 <header class="hero"><div class="wrap">
 <p class="eyebrow">smoke-test report</p>
 <div class="verdict">
-<div class="verdict-chip v-untested"><span>UNTESTED</span></div>
+<div class="verdict-chip v-pass"><span>PASS</span></div>
 <div class="verdict-meta">
 <h1>ai.veida/veida-mcp</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>–</code>
-<span class="dotsep">·</span> not yet tested (queued)</p>
+<p class="tagline"><span class="mute">stage:</span> <code>call</code>
+<span class="dotsep">·</span> last tested <strong>2026-12-05</strong> · full run took 2.72s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.veida-veida-mcp.svg" alt="badge" width="208" height="20">
 </div>
 </div></header>
 <main class="wrap">
-<div class="card" data-reveal><p class="subnote">No error output was captured for this run.</p></div>
+<div class="card" data-reveal><p class="subnote">No error output was captured for this run — the server completed the smoke test cleanly.</p></div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>❌</td><td>–</td><td></td></tr></tbody></table>
-<p>Launch argv: <code></code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>2.38s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>0.26s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.01s</td><td></td></tr><tr><td><code>list_resources</code></td><td>❌</td><td>–</td><td>MCPError: Method not found</td></tr><tr><td><code>call</code></td><td>✅</td><td>0.00s</td><td>tool=list_models args={}</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-oyxlpgs1/node_modules/veida-mcp/dist/index.js</code>
 </p>
 </div>
 <div class="card" data-reveal>
-<h3>Tools <span class="num">(0)</span></h3>
-<p class="subnote">none listed</p>
-
+<h3>Tools <span class="num">(4)</span></h3>
+<table class="tools"><thead><tr><th>name</th><th>description</th><th>required args</th></tr></thead><tbody><tr><td><code>generate_image</code></td><td>Generate an image from a text prompt and return a hosted image URL. No API key or account is needed — this runs on the anonymous free tier. Output is </td><td><code></code></td></tr><tr><td><code>list_models</code></td><td>List the image models Veida serves, which of them a signed-out caller can run, and the page a human can run each one on.</td><td><code></code></td></tr><tr><td><code>browse_tools</code></td><td>List the Veida pages worth sending a person to — generator, editor, upscaler, background remover, prompt library, pricing.</td><td><code></code></td></tr><tr><td><code>free_tier_limits</code></td><td>Explain exactly what the anonymous free tier allows, so the caller does not build something that always fails.</td><td><code></code></td></tr></tbody></table>
+<h4>Call result preview</h4><pre class="call">- **Veida AI Image v1** (`veida-image-v1`) — runs without an account. The only model an anonymous caller can run. Fast, cheap, 1K, watermarked on the free tier.
+  https://veida.ai/image?utm_source=mcp&amp;utm_medium=lobehub
+- **Nano Banana 2 Lite** (`nano-banana-2-lite`) — needs an account. The editing model — takes a source image. Costs more than the anonymous grant can pay, so it needs an account.
+ </pre>
 </div>
 
 <div class="card" data-reveal>
@@ -101,7 +104,7 @@ three ranked fixes, and one re-run — $19.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-04 14:39 UTC</p>
+generated 2026-12-05 15:28 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

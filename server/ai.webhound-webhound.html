@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Live smoke-test report for MCP server ai.webhound/webhound: UNTESTED.">
+<meta name="description" content="Live smoke-test report for MCP server ai.webhound/webhound: PASS, 30 tools.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fd">
 <meta property="og:title" content="MCP Health Index — Webhound">
-<meta property="og:description" content="Live smoke-test report for MCP server ai.webhound/webhound: UNTESTED.">
+<meta property="og:description" content="Live smoke-test report for MCP server ai.webhound/webhound: PASS, 30 tools.">
 <meta property="og:image" content="https://itsxwang.github.io/mcp-health/og/ai.webhound-webhound.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MCP Health Index — Webhound">
-<meta name="twitter:description" content="Live smoke-test report for MCP server ai.webhound/webhound: UNTESTED.">
+<meta name="twitter:description" content="Live smoke-test report for MCP server ai.webhound/webhound: PASS, 30 tools.">
 <meta name="twitter:image" content="https://itsxwang.github.io/mcp-health/og/ai.webhound-webhound.png">
 <title>MCP Health Index — Webhound</title>
 <link rel="preload" href="../fonts/spacegrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,28 +37,36 @@ document.documentElement.dataset.theme=t;})();</script>
 <header class="hero"><div class="wrap">
 <p class="eyebrow">smoke-test report</p>
 <div class="verdict">
-<div class="verdict-chip v-untested"><span>UNTESTED</span></div>
+<div class="verdict-chip v-pass"><span>PASS</span></div>
 <div class="verdict-meta">
 <h1>Webhound</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>–</code>
-<span class="dotsep">·</span> not yet tested (queued)</p>
+<p class="tagline"><span class="mute">stage:</span> <code>call</code>
+<span class="dotsep">·</span> last tested <strong>2026-12-05</strong> · full run took 3.06s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.webhound-webhound.svg" alt="badge" width="208" height="20">
 </div>
 </div></header>
 <main class="wrap">
-<div class="card" data-reveal><p class="subnote">No error output was captured for this run.</p></div>
+<div class="card" data-reveal><p class="subnote">No error output was captured for this run — the server completed the smoke test cleanly.</p></div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>❌</td><td>–</td><td></td></tr></tbody></table>
-<p>Launch argv: <code></code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>2.66s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>0.25s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.06s</td><td></td></tr><tr><td><code>list_resources</code></td><td>✅</td><td>0.01s</td><td></td></tr><tr><td><code>call</code></td><td>✅</td><td>0.01s</td><td>tool=webhound_health args={}</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-88z4mo3b/node_modules/webhound-mcp/dist/webhound-mcp.mjs</code>
 </p>
 </div>
 <div class="card" data-reveal>
-<h3>Tools <span class="num">(0)</span></h3>
-<p class="subnote">none listed</p>
-
+<h3>Tools <span class="num">(30)</span></h3>
+<table class="tools"><thead><tr><th>name</th><th>description</th><th>required args</th></tr></thead><tbody><tr><td><code>webhound_health</code></td><td>No-spend health check: auth, API status, credits, free-run pass, defaults, and MCP version.</td><td><code></code></td></tr><tr><td><code>webhound_onboarding</code></td><td>No-spend compact, client-aware first-run guide. It returns one message, choices, and one next action. Hosted clients never write workspace rules unles</td><td><code></code></td></tr><tr><td><code>webhound_help</code></td><td>No-spend topic-aware guide for explaining Hound, budgets, completion, setup, reports, datasets, sources, billing, troubleshooting, or general Webhound</td><td><code></code></td></tr><tr><td><code>webhound_uninstall</code></td><td>No-spend guidance for removing Webhound MCP config and Webhound-specific local rules from an agent workspace. Does not revoke keys automatically.</td><td><code></code></td></tr><tr><td><code>webhound_get_defaults</code></td><td>Read the saved MCP defaults for budget, product, and free-run use. The MCP always uses Hound.</td><td><code></code></td></tr><tr><td><code>webhound_set_defaults</code></td><td>Set default budget/product/free-run behavior for future MCP runs. The MCP always uses Hound. Recommended: $5 and use the free run when available. Do n</td><td><code></code></td></tr><tr><td><code>webhound_start_report</code></td><td>Start a private long-running report with Hound, Webhound&#x27;s DeepSeek V4 Pro + GPT-5.4 research harness. Budget controls research depth; watch until don</td><td><code></code></td></tr><tr><td><code>webhound_start_dataset</code></td><td>Start a private long-running dataset with Hound, Webhound&#x27;s DeepSeek V4 Pro + GPT-5.4 research harness. Budget controls extraction depth; watch until </td><td><code></code></td></tr><tr><td><code>webhound_watch</code></td><td>Authoritative session watcher. done=true means the run is terminal. output_ready=true without done=true can still be intermediate; keep waiting unless</td><td><code></code></td></tr><tr><td><code>webhound_wait</code></td><td>Bounded wait wrapper around webhound_watch. Max 110 seconds, then returns still_running if not terminal. still_running is normal for budgeted research</td><td><code></code></td></tr><tr><td><code>webhound_add_sidecar_notes</code></td><td>Save concrete source-backed notes or hypotheses found by the calling agent while Webhound keeps running. No spend. Does not interrupt the Planner/Exec</td><td><code></code></td></tr><tr><td><code>webhound_list_sidecar_notes</code></td><td>Read shared sidecar notes for a session. No spend. Use this to see what the calling agent has already shared with Webhound before adding, correcting, </td><td><code></code></td></tr><tr><td><code>webhound_update_sidecar_note</code></td><td>Edit, restore, or dismiss one shared sidecar note. No spend. Does not interrupt the Planner/Executor/Verifier cycle and does not change session status</td><td><code></code></td></tr><tr><td><code>webhound_send_message</code></td><td>Send user-provided guidance to a session. Use reason=&quot;awaiting_input&quot; to answer a checkpoint and resume. Use reason=&quot;user_guidance&quot; only for a real us</td><td><code></code></td></tr><tr><td><code>webhound_stop</code></td><td>Pause/stop a running Webhound report or dataset without deleting it. Use only when the user explicitly asks to stop, pause, or cancel. Do not use for </td><td><code></code></td></tr><tr><td><code>webhound_resume</code></td><td>Resume a paused/completed/awaiting-input session with optional additional budget and guidance.</td><td><code></code></td></tr><tr><td><code>webhound_add_budget</code></td><td>Add research budget and optional guidance/context to a session.</td><td><code></code></td></tr><tr><td><code>webhound_set_budget</code></td><td>Lower a running or paused report budget only after the user explicitly asks to reduce the remaining research scope or finish with the research already</td><td><code></code></td></tr><tr><td><code>webhound_get_output</code></td><td>Read final report/working document or dataset rows. By default this is for terminal sessions only; do not read or summarize partial working notes whil</td><td><code></code></td></tr><tr><td><code>webhound_export_session</code></td><td>Export a completed report or dataset as Markdown, HTML, TXT, JSON traces, CSV, JSONL, or PDF. Does not spend credits. Wait for done=true before export</td><td><code></code></td></tr><tr><td><code>webhound_get_evidence_pack</code></td><td>Read the full evidence payload for a completed Webhound session: final output, working docs, claim traces, sources, and export links. Use this before </td><td><code></code></td></tr><tr><td><code>webhound_get_shareable_link</code></td><td>Make a report or dataset accessible to anyone with the link and return the share URL. This is share-only: reports use /document/:id, datasets use /dat</td><td><code></code></td></tr><tr><td><code>webhound_get_claims</code></td><td>Read normalized claim traces and provenance for a session.</td><td><code></code></td></tr><tr><td><code>webhound_get_sources</code></td><td>Read source inventory and citation counts for a session.</td><td><code></code></td></tr><tr><td><code>webhound_search_sessions</code></td><td>Semantic search across prior Webhound sessions.</td><td><code></code></td></tr><tr><td><code>webhound_list_sessions</code></td><td>List recent Webhound sessions.</td><td><code></code></td></tr><tr><td><code>webhound_get_session</code></td><td>Read the complete canonical session in one uncapped response: prompts, messages, phases, tasks, agents, final and working documents, dataset rows, cla</td><td><code></code></td></tr><tr><td><code>webhound_upload_file</code></td><td>Upload a CSV, XLSX, PDF, DOCX, TXT, Markdown, or VTT ChatGPT attachment, local file, text, or base64 content for use in a report or dataset. Convert l</td><td><code></code></td></tr><tr><td><code>webhound_account</code></td><td>Read credits, recent usage, free-run status, and defaults. Does not spend.</td><td><code></code></td></tr><tr><td><code>webhound_diagnose</code></td><td>Explain whether a session is healthy, done, usable, and what to do next. For a healthy running session, the correct next action is to keep waiting; bu</td><td><code></code></td></tr></tbody></table>
+<h4>Call result preview</h4><pre class="call">{
+  &quot;ok&quot;: false,
+  &quot;schema_version&quot;: &quot;webhound-mcp-0.5&quot;,
+  &quot;summary&quot;: &quot;Webhound MCP is not ready.\nAPI reachable: no.\nAuthenticated: no.\nCredit balance: unavailable.\nIncluded $5 run: unavailable.\nMCP version: 0.5.2; tools: 30.\nFailed checks: api_health, credits, defaults, free_run.&quot;,
+  &quot;tool&quot;: &quot;webhound_health&quot;,
+  &quot;mcp_ready&quot;: false,
+  &quot;api_reachable&quot;: false,
+  &quot;authenticated&quot;: false,
+  &quot;serv</pre>
 </div>
 
 <div class="card" data-reveal>
@@ -101,7 +109,7 @@ three ranked fixes, and one re-run — $19.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-04 14:39 UTC</p>
+generated 2026-12-05 15:28 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

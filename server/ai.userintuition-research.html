@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Live smoke-test report for MCP server ai.userintuition/research: UNTESTED.">
+<meta name="description" content="Live smoke-test report for MCP server ai.userintuition/research: PASS, 79 tools.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fd">
 <meta property="og:title" content="MCP Health Index — User Intuition">
-<meta property="og:description" content="Live smoke-test report for MCP server ai.userintuition/research: UNTESTED.">
+<meta property="og:description" content="Live smoke-test report for MCP server ai.userintuition/research: PASS, 79 tools.">
 <meta property="og:image" content="https://itsxwang.github.io/mcp-health/og/ai.userintuition-research.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MCP Health Index — User Intuition">
-<meta name="twitter:description" content="Live smoke-test report for MCP server ai.userintuition/research: UNTESTED.">
+<meta name="twitter:description" content="Live smoke-test report for MCP server ai.userintuition/research: PASS, 79 tools.">
 <meta name="twitter:image" content="https://itsxwang.github.io/mcp-health/og/ai.userintuition-research.png">
 <title>MCP Health Index — User Intuition</title>
 <link rel="preload" href="../fonts/spacegrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,28 +37,28 @@ document.documentElement.dataset.theme=t;})();</script>
 <header class="hero"><div class="wrap">
 <p class="eyebrow">smoke-test report</p>
 <div class="verdict">
-<div class="verdict-chip v-untested"><span>UNTESTED</span></div>
+<div class="verdict-chip v-pass"><span>PASS</span></div>
 <div class="verdict-meta">
 <h1>User Intuition</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>–</code>
-<span class="dotsep">·</span> not yet tested (queued)</p>
+<p class="tagline"><span class="mute">stage:</span> <code>call</code>
+<span class="dotsep">·</span> last tested <strong>2026-12-05</strong> · full run took 3.93s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.userintuition-research.svg" alt="badge" width="208" height="20">
 </div>
 </div></header>
 <main class="wrap">
-<div class="card" data-reveal><p class="subnote">No error output was captured for this run.</p></div>
+<div class="card" data-reveal><p class="subnote">No error output was captured for this run — the server completed the smoke test cleanly.</p></div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>❌</td><td>–</td><td></td></tr></tbody></table>
-<p>Launch argv: <code></code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>3.42s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>0.37s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.06s</td><td></td></tr><tr><td><code>list_resources</code></td><td>✅</td><td>0.00s</td><td></td></tr><tr><td><code>call</code></td><td>✅</td><td>0.01s</td><td>tool=get_customize_study_job args={}</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-uqt4ed37/node_modules/@userintuition-ai/mcp/dist/index.js</code>
 </p>
 </div>
 <div class="card" data-reveal>
-<h3>Tools <span class="num">(0)</span></h3>
-<p class="subnote">none listed</p>
-
+<h3>Tools <span class="num">(79)</span></h3>
+<table class="tools"><thead><tr><th>name</th><th>description</th><th>required args</th></tr></thead><tbody><tr><td><code>create_study</code></td><td>Start a qualitative research study with real people: AI-moderated in-depth interviews (user interviews, customer interviews, market research; the mode</td><td><code></code></td></tr><tr><td><code>customize_study</code></td><td>Draft or revise a study&#x27;s discussion guide, interview questions, screener, and audience from the research brief, one design turn per call. May fetch a</td><td><code></code></td></tr><tr><td><code>queue_customize_study</code></td><td>Queue one design turn that drafts or revises the study&#x27;s discussion guide, questions, screener, and audience from the research brief. May fetch a rese</td><td><code></code></td></tr><tr><td><code>get_customize_study_job</code></td><td>Poll a queued study customization turn. On succeeded, inspect result and call get_study to return the persisted plan. On failed, inspect the saved stu</td><td><code></code></td></tr><tr><td><code>get_study</code></td><td>Get the full persisted study, including the plan, audience targeting, screeners, and concept assets managed by customize_study. Call before metadata u</td><td><code></code></td></tr><tr><td><code>review_study</code></td><td>Open an interactive, read-only view of the saved study plan and current fielding progress. The view does not approve a plan or launch recruitment. Ask</td><td><code></code></td></tr><tr><td><code>estimate_panel</code></td><td>Estimate the cost and timeline of recruiting real interview participants from User Intuition&#x27;s 4M+ vetted consumer panel for one study, without spendi</td><td><code></code></td></tr><tr><td><code>launch_panel</code></td><td>Recruit real interview participants from User Intuition&#x27;s 4M+ vetted consumer panel. Nothing is spent until a human approves the saved plan and quote.</td><td><code></code></td></tr><tr><td><code>approve_panel_launch</code></td><td>MCP App button action. Consumes one short-lived approval challenge, rechecks the saved study and price, then launches one paid panel cycle.</td><td><code></code></td></tr><tr><td><code>create_participants</code></td><td>Invite people you recruit yourself by email, such as your customers, to a study (BYOP = bring your own participants). Queues creation of 1–100 unique </td><td><code></code></td></tr><tr><td><code>get_participant_job</code></td><td>Poll a participant batch. On success, list_participants for the study to retrieve the participants.</td><td><code></code></td></tr><tr><td><code>get_fielding_progress</code></td><td>Get qualifying completions versus the current target, completed interview quality counts, and a rate-based expected finish when enough progress exists</td><td><code></code></td></tr><tr><td><code>generate_report</code></td><td>Queue an AI analysis of completed interviews into a cited report (findings, themes, quotes). Clients that support MCP background tasks receive a task </td><td><code></code></td></tr><tr><td><code>get_report_job</code></td><td>Poll an asynchronous report request. A succeeded job provides result_url; then fetch the report with get_study_report.</td><td><code></code></td></tr><tr><td><code>get_study_report</code></td><td>Read one study&#x27;s finished report (findings, themes, quotes); does not answer new questions. Returns a small overview by default. Set view to one secti</td><td><code></code></td></tr><tr><td><code>answer_research</code></td><td>Fastest cited answer to one question across selected studies (&quot;why did customers churn?&quot;). For multi-turn follow-ups with clickable quote cards use ch</td><td><code></code></td></tr><tr><td><code>search_research</code></td><td>Search findings, participant responses, and study plans from your User Intuition study reports, across one or more studies. Results are grouped under </td><td><code></code></td></tr><tr><td><code>chat_research_session</code></td><td>Ask a multi-turn question about your User Intuition studies and get an answer grounded in verified participant quotes. Waits for the answer; use queue</td><td><code></code></td></tr><tr><td><code>view_research_answer</code></td><td>Show the full answer in this MCP chat with clickable verified quotes and original recordings. Use this to display the answer after research chat, rath</td><td><code></code></td></tr><tr><td><code>list_studies</code></td><td>List lightweight studies, sorted by updated_at descending then ID. Filter before pagination by provisioning status, recruiting method, creation date, </td><td><code></code></td></tr><tr><td><code>list_organizations</code></td><td>List organizations you can access. Users can belong to multiple organizations. Search by organization name, active owner name, or owner email; returns</td><td><code></code></td></tr><tr><td><code>get_account</code></td><td>Read the effective workspace, role, available credit balance, payment method readiness, and incentive limits before a paid action. A payment method on</td><td><code></code></td></tr><tr><td><code>update_study</code></td><td>Update ordinary study metadata only, such as name, format, language, voice, or incentives. Use customize_study—not this tool—for the research plan, au</td><td><code></code></td></tr><tr><td><code>delete_study</code></td><td>Soft-delete a study and its linked participants, interviews, and reports from normal reads. Participant links stop working. There is no public restore</td><td><code></code></td></tr><tr><td><code>pause_study</code></td><td>Pause a study while preserving its panel survey, target cycle, progress, and reward hold.</td><td><code></code></td></tr><tr><td><code>resume_study</code></td><td>Resume a paused study and continue its preserved panel recruitment.</td><td><code></code></td></tr><tr><td><code>stop_study</code></td><td>Stop panel recruitment, close the target cycle, and settle/release the active reward hold. Call only after the human explicitly chooses to end this st</td><td><code></code></td></tr><tr><td><code>queue_report_slides</code></td><td>Queue an editable PowerPoint deck from the latest saved report. Common text identifiers are masked by default. Poll get_report_slide_job for a private</td><td><code></code></td></tr><tr><td><code>get_report_slide_job</code></td><td>Poll an editable PowerPoint export. A succeeded job returns a fresh private download URL valid for 15 minutes. The export expires after seven days.</td><td><code></code></td></tr><tr><td><code>list_participants</code></td><td>List participants (BYOP invitations) with each personal interview link, status and visible interview count. These are study participations, not dedupl</td><td><code></code></td></tr><tr><td><code>get_participant</code></td><td>Read one BYOP participant, including its current status, personal interview link, interview count, and reward state. Use it to verify the participant </td><td><code></code></td></tr><tr><td><code>update_participant</code></td><td>Change the email, external customer ID, or customer metadata fields on one BYOP participant. Call get_participant first to verify the intended partici</td><td><code></code></td></tr><tr><td><code>send_participant_reward</code></td><td>Send the configured incentive to a BYOP participant when the human requests it. Before calling, confirm the participant (get_participant) and the rewa</td><td><code></code></td></tr><tr><td><code>delete_participant</code></td><td>Soft-delete one BYOP participant after the user explicitly requests it. Deletion also removes its personal link. If interviews exist, the request retu</td><td><code></code></td></tr><tr><td><code>list_interviews</code></td><td>List lightweight interview rows. Fetch an interview to get messages, recordings, and screener responses.</td><td><code></code></td></tr><tr><td><code>get_interview</code></td><td>Get one interview: transcript, participant details, recording links, screener answers, timing, stored format, current configured study language, and u</td><td><code></code></td></tr><tr><td><code>delete_interview</code></td><td>Soft-delete an interview owned by the authenticated user. Call only when the human explicitly requests deletion of this interview.</td><td><code></code></td></tr><tr><td><code>list_targeting_attributes</code></td><td>Search the panel targeting catalog by name or category. Use its qualification and option IDs when configuring a panel study. The full study response a</td><td><code></code></td></tr><tr><td><code>create_research_session</code></td><td>Create a research session (a saved analysis workspace) for selected studies and uploaded sources. Reuse the same idempotency key after an uncertain re</td><td><code></code></td></tr><tr><td><code>rename_research_session</code></td><td>Rename one research session without changing its sources or analysis.</td><td><code></code></td></tr></tbody></table>
+<h4>Call result preview</h4><pre class="call">Input validation error: Invalid arguments for tool get_customize_study_job: study_id: Invalid input: expected string, received undefined, job_id: Invalid input: expected string, received undefined</pre>
 </div>
 
 <div class="card" data-reveal>
@@ -101,7 +101,7 @@ three ranked fixes, and one re-run — $19.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-04 14:39 UTC</p>
+generated 2026-12-05 15:28 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

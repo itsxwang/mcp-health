@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Live smoke-test report for MCP server ai.txscribe/txscribe: UNTESTED.">
+<meta name="description" content="Live smoke-test report for MCP server ai.txscribe/txscribe: PASS, 8 tools.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fd">
 <meta property="og:title" content="MCP Health Index — txscribe">
-<meta property="og:description" content="Live smoke-test report for MCP server ai.txscribe/txscribe: UNTESTED.">
+<meta property="og:description" content="Live smoke-test report for MCP server ai.txscribe/txscribe: PASS, 8 tools.">
 <meta property="og:image" content="https://itsxwang.github.io/mcp-health/og/ai.txscribe-txscribe.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MCP Health Index — txscribe">
-<meta name="twitter:description" content="Live smoke-test report for MCP server ai.txscribe/txscribe: UNTESTED.">
+<meta name="twitter:description" content="Live smoke-test report for MCP server ai.txscribe/txscribe: PASS, 8 tools.">
 <meta name="twitter:image" content="https://itsxwang.github.io/mcp-health/og/ai.txscribe-txscribe.png">
 <title>MCP Health Index — txscribe</title>
 <link rel="preload" href="../fonts/spacegrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,28 +37,28 @@ document.documentElement.dataset.theme=t;})();</script>
 <header class="hero"><div class="wrap">
 <p class="eyebrow">smoke-test report</p>
 <div class="verdict">
-<div class="verdict-chip v-untested"><span>UNTESTED</span></div>
+<div class="verdict-chip v-pass"><span>PASS</span></div>
 <div class="verdict-meta">
 <h1>txscribe</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>–</code>
-<span class="dotsep">·</span> not yet tested (queued)</p>
+<p class="tagline"><span class="mute">stage:</span> <code>call</code>
+<span class="dotsep">·</span> last tested <strong>2026-12-05</strong> · full run took 3.55s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.txscribe-txscribe.svg" alt="badge" width="208" height="20">
 </div>
 </div></header>
 <main class="wrap">
-<div class="card" data-reveal><p class="subnote">No error output was captured for this run.</p></div>
+<div class="card" data-reveal><p class="subnote">No error output was captured for this run — the server completed the smoke test cleanly.</p></div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>❌</td><td>–</td><td></td></tr></tbody></table>
-<p>Launch argv: <code></code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>3.17s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>0.27s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.01s</td><td></td></tr><tr><td><code>list_resources</code></td><td>❌</td><td>–</td><td>MCPError: Method not found</td></tr><tr><td><code>call</code></td><td>✅</td><td>0.00s</td><td>tool=list_transcriptions args={}</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-bns1wb4l/node_modules/@txscribe/mcp/src/index.mjs</code>
 </p>
 </div>
 <div class="card" data-reveal>
-<h3>Tools <span class="num">(0)</span></h3>
-<p class="subnote">none listed</p>
-
+<h3>Tools <span class="num">(8)</span></h3>
+<table class="tools"><thead><tr><th>name</th><th>description</th><th>required args</th></tr></thead><tbody><tr><td><code>list_transcriptions</code></td><td>The account&#x27;s transcriptions, newest first. Pass the previous page&#x27;s nextCursor to read on.</td><td><code></code></td></tr><tr><td><code>transcribe_link</code></td><td>Create a transcription from a link to a video or recording (YouTube, Google Drive, Dropbox and others; the recording is transcribed, never downloaded)</td><td><code></code></td></tr><tr><td><code>search_transcriptions</code></td><td>Which of the account&#x27;s recordings said something, and when. Looks for the words as one phrase in what was said (not in titles), in the newest 500 reco</td><td><code></code></td></tr><tr><td><code>get_transcription</code></td><td>Status and metadata of one transcription: fetching, uploading, preparing, transcribing, done or error.</td><td><code></code></td></tr><tr><td><code>get_transcript</code></td><td>The finished transcript. json gives segments with word timings and speakers (what the app shows); txt, srt and vtt give the file the app&#x27;s Export menu</td><td><code></code></td></tr><tr><td><code>get_summary</code></td><td>The summary of a finished transcription and its status. Ask for one with request_summary if there is none yet.</td><td><code></code></td></tr><tr><td><code>request_summary</code></td><td>Ask for a summary of a finished transcription, or a new one. Returns at once with status generating; read it with get_summary.</td><td><code></code></td></tr><tr><td><code>delete_transcription</code></td><td>Delete a transcription, its media and everything made from it. Cannot be undone.</td><td><code></code></td></tr></tbody></table>
+<h4>Call result preview</h4><pre class="call">TXSCRIBE_API_KEY is not set. Make a key in the app (Plan and billing → Developer API) and start the server with it.</pre>
 </div>
 
 <div class="card" data-reveal>
@@ -101,7 +101,7 @@ three ranked fixes, and one re-run — $19.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-04 14:39 UTC</p>
+generated 2026-12-05 15:28 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>
