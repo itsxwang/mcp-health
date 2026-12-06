@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://itsxwang.github.io/mcp-health/index.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/methodology.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/summary.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/badges.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/data.json</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/index.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/methodology.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/summary.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/badges.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/data.json</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://itsxwang.github.io/mcp-health/server/koala73-worldmonitor.html</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://itsxwang.github.io/mcp-health/server/ruvnet-ruflo.html</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://itsxwang.github.io/mcp-health/server/upstash-context7.html</loc><lastmod>2026-11-15</lastmod></url>
@@ -353,15 +353,15 @@
   <url><loc>https://itsxwang.github.io/mcp-health/server/ai.wild-card-deepcontext.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://itsxwang.github.io/mcp-health/server/ai.wilm-wilma.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://itsxwang.github.io/mcp-health/server/ai.windsock-windsock.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.wiro-mcp.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.withone-mcp.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.workpods-agent-ready.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.workpods-local-seo.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.wpconvert-mcp.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.zendiq-mcp.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.zens-call-grokbot.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.zensation-zenbrain.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.zihin-mcp-server.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.zils-zils.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://itsxwang.github.io/mcp-health/server/app.3dstreet-3dstreet.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.wiro-mcp.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.withone-mcp.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.workpods-agent-ready.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.workpods-local-seo.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.wpconvert-mcp.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.zendiq-mcp.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.zens-call-grokbot.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.zensation-zenbrain.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.zihin-mcp-server.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/ai.zils-zils.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://itsxwang.github.io/mcp-health/server/app.3dstreet-3dstreet.html</loc><lastmod>2026-12-06</lastmod></url>
 </urlset>

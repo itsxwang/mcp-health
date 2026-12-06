@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Live smoke-test report for MCP server ai.wpconvert/mcp: UNTESTED.">
+<meta name="description" content="Live smoke-test report for MCP server ai.wpconvert/mcp: PASS, 10 tools.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fd">
 <meta property="og:title" content="MCP Health Index — WPConvert MCP">
-<meta property="og:description" content="Live smoke-test report for MCP server ai.wpconvert/mcp: UNTESTED.">
+<meta property="og:description" content="Live smoke-test report for MCP server ai.wpconvert/mcp: PASS, 10 tools.">
 <meta property="og:image" content="https://itsxwang.github.io/mcp-health/og/ai.wpconvert-mcp.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MCP Health Index — WPConvert MCP">
-<meta name="twitter:description" content="Live smoke-test report for MCP server ai.wpconvert/mcp: UNTESTED.">
+<meta name="twitter:description" content="Live smoke-test report for MCP server ai.wpconvert/mcp: PASS, 10 tools.">
 <meta name="twitter:image" content="https://itsxwang.github.io/mcp-health/og/ai.wpconvert-mcp.png">
 <title>MCP Health Index — WPConvert MCP</title>
 <link rel="preload" href="../fonts/spacegrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,28 +37,31 @@ document.documentElement.dataset.theme=t;})();</script>
 <header class="hero"><div class="wrap">
 <p class="eyebrow">smoke-test report</p>
 <div class="verdict">
-<div class="verdict-chip v-untested"><span>UNTESTED</span></div>
+<div class="verdict-chip v-pass"><span>PASS</span></div>
 <div class="verdict-meta">
 <h1>WPConvert MCP</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>–</code>
-<span class="dotsep">·</span> not yet tested (queued)</p>
+<p class="tagline"><span class="mute">stage:</span> <code>call</code>
+<span class="dotsep">·</span> last tested <strong>2026-12-06</strong> · full run took 5.01s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.wpconvert-mcp.svg" alt="badge" width="208" height="20">
 </div>
 </div></header>
 <main class="wrap">
-<div class="card" data-reveal><p class="subnote">No error output was captured for this run.</p></div>
+<div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl err">wpconvert-mcp server running on stdio</span></pre>
+</div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>❌</td><td>–</td><td></td></tr></tbody></table>
-<p>Launch argv: <code></code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>4.38s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>0.53s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.01s</td><td></td></tr><tr><td><code>list_resources</code></td><td>❌</td><td>–</td><td>MCPError: Method not found</td></tr><tr><td><code>call</code></td><td>✅</td><td>0.01s</td><td>tool=wpconvert_convert_folder args={}</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-cn1v6ro8/node_modules/@wpconvert/mcp/src/server.mjs</code>
 </p>
 </div>
 <div class="card" data-reveal>
-<h3>Tools <span class="num">(0)</span></h3>
-<p class="subnote">none listed</p>
-
+<h3>Tools <span class="num">(10)</span></h3>
+<table class="tools"><thead><tr><th>name</th><th>description</th><th>required args</th></tr></thead><tbody><tr><td><code>wpconvert_convert_folder</code></td><td>Zip a local folder (excluding node_modules, build output, and secrets by default) and start a WordPress theme conversion. Call wpconvert_quota first t</td><td><code></code></td></tr><tr><td><code>wpconvert_check_status</code></td><td>Check the status of a conversion job. Returns persisted status per the OpenAPI ConversionStatus enum (queued, analyzing, building, rendering, labeling</td><td><code></code></td></tr><tr><td><code>wpconvert_download_result</code></td><td>Download a completed conversion to disk. Only use when wpconvert_check_status shows download_available and recommended_next is wpconvert_download_resu</td><td><code></code></td></tr><tr><td><code>wpconvert_create_preview</code></td><td>Create a WordPress Playground preview link for a completed conversion so the user can view the theme running in a live, in-browser WordPress (no local</td><td><code></code></td></tr><tr><td><code>wpconvert_explain_failure</code></td><td>Return the failure reason for a failed conversion job. Distinguishes status retries, recovering a submission with the same idempotency_key via wpconve</td><td><code></code></td></tr><tr><td><code>wpconvert_quota</code></td><td>Show account quota, capabilities (conversion mode, can_start, download availability), and recommended_next. Call this before wpconvert_convert_folder </td><td><code></code></td></tr><tr><td><code>wpconvert_connect</code></td><td>Connect WPConvert without an API key. kind &quot;guest&quot;: the user confirms they are human once in the browser and gets a few free previews (no account; dow</td><td><code></code></td></tr><tr><td><code>wpconvert_connect_status</code></td><td>Check whether the user finished the wpconvert_connect link (waits up to about 20 seconds). Call it again while it says &quot;waiting&quot;. Also reports how WPC</td><td><code></code></td></tr><tr><td><code>wpconvert_plans</code></td><td>List what the user can buy: Starter (unlock one theme), Pro, Agency (monthly or yearly) and pay-as-you-go credit packs, with what each includes and to</td><td><code></code></td></tr><tr><td><code>wpconvert_checkout</code></td><td>Create a Stripe checkout link for the option the user picked from wpconvert_plans. Call this only after the user has chosen; pass that choice&#x27;s checko</td><td><code></code></td></tr></tbody></table>
+<h4>Call result preview</h4><pre class="call">A folder &quot;path&quot; is required.</pre>
 </div>
 
 <div class="card" data-reveal>
@@ -101,7 +104,7 @@ three ranked fixes, and one re-run — $19.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-05 15:28 UTC</p>
+generated 2026-12-06 15:29 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

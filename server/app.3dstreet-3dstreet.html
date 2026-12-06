@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Live smoke-test report for MCP server app.3dstreet/3dstreet: UNTESTED.">
+<meta name="description" content="Live smoke-test report for MCP server app.3dstreet/3dstreet: PARTIAL, 0 tools.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fd">
 <meta property="og:title" content="MCP Health Index — app.3dstreet/3dstreet">
-<meta property="og:description" content="Live smoke-test report for MCP server app.3dstreet/3dstreet: UNTESTED.">
+<meta property="og:description" content="Live smoke-test report for MCP server app.3dstreet/3dstreet: PARTIAL, 0 tools.">
 <meta property="og:image" content="https://itsxwang.github.io/mcp-health/og/app.3dstreet-3dstreet.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MCP Health Index — app.3dstreet/3dstreet">
-<meta name="twitter:description" content="Live smoke-test report for MCP server app.3dstreet/3dstreet: UNTESTED.">
+<meta name="twitter:description" content="Live smoke-test report for MCP server app.3dstreet/3dstreet: PARTIAL, 0 tools.">
 <meta name="twitter:image" content="https://itsxwang.github.io/mcp-health/og/app.3dstreet-3dstreet.png">
 <title>MCP Health Index — app.3dstreet/3dstreet</title>
 <link rel="preload" href="../fonts/spacegrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,22 +37,25 @@ document.documentElement.dataset.theme=t;})();</script>
 <header class="hero"><div class="wrap">
 <p class="eyebrow">smoke-test report</p>
 <div class="verdict">
-<div class="verdict-chip v-untested"><span>UNTESTED</span></div>
+<div class="verdict-chip v-partial"><span>PARTIAL</span></div>
 <div class="verdict-meta">
 <h1>app.3dstreet/3dstreet</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>–</code>
-<span class="dotsep">·</span> not yet tested (queued)</p>
+<p class="tagline"><span class="mute">stage:</span> <code>list_tools</code>
+<span class="dotsep">·</span> last tested <strong>2026-12-06</strong> · full run took 1.34s</p>
 </div>
 <img class="verdict-badge" src="../badges/app.3dstreet-3dstreet.svg" alt="badge" width="208" height="20">
 </div>
 </div></header>
 <main class="wrap">
-<div class="card" data-reveal><p class="subnote">No error output was captured for this run.</p></div>
+<div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl mut">[3dstreet-mcp] listening on ws://127.0.0.1:51735</span><span class="tl mut">[3dstreet-mcp] open this URL to pair a 3DStreet tab: https://3dstreet.app/#mcp</span><span class="tl mut">[3dstreet-mcp] shutting down</span></pre>
+</div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>❌</td><td>–</td><td></td></tr></tbody></table>
-<p>Launch argv: <code></code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>1.05s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>0.22s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.00s</td><td></td></tr><tr><td><code>list_resources</code></td><td>❌</td><td>–</td><td>MCPError: Method not found: resources/list</td></tr><tr><td><code>call</code></td><td>⏭</td><td>–</td><td>tool= args={} — no read-only-looking tool name found; call skipped by policy</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-y0r37c22/node_modules/3dstreet-mcp/src/cli.js</code>
 </p>
 </div>
 <div class="card" data-reveal>
@@ -101,7 +104,7 @@ three ranked fixes, and one re-run — $19.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-05 15:28 UTC</p>
+generated 2026-12-06 15:29 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

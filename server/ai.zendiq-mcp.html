@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Live smoke-test report for MCP server ai.zendiq/mcp: UNTESTED.">
+<meta name="description" content="Live smoke-test report for MCP server ai.zendiq/mcp: FAIL.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fd">
 <meta property="og:title" content="MCP Health Index — ZendIQ">
-<meta property="og:description" content="Live smoke-test report for MCP server ai.zendiq/mcp: UNTESTED.">
+<meta property="og:description" content="Live smoke-test report for MCP server ai.zendiq/mcp: FAIL.">
 <meta property="og:image" content="https://itsxwang.github.io/mcp-health/og/ai.zendiq-mcp.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MCP Health Index — ZendIQ">
-<meta name="twitter:description" content="Live smoke-test report for MCP server ai.zendiq/mcp: UNTESTED.">
+<meta name="twitter:description" content="Live smoke-test report for MCP server ai.zendiq/mcp: FAIL.">
 <meta name="twitter:image" content="https://itsxwang.github.io/mcp-health/og/ai.zendiq-mcp.png">
 <title>MCP Health Index — ZendIQ</title>
 <link rel="preload" href="../fonts/spacegrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,22 +37,31 @@ document.documentElement.dataset.theme=t;})();</script>
 <header class="hero"><div class="wrap">
 <p class="eyebrow">smoke-test report</p>
 <div class="verdict">
-<div class="verdict-chip v-untested"><span>UNTESTED</span></div>
+<div class="verdict-chip v-fail"><span>FAIL</span></div>
 <div class="verdict-meta">
 <h1>ZendIQ</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>–</code>
-<span class="dotsep">·</span> not yet tested (queued)</p>
+<p class="tagline"><span class="mute">stage:</span> <code>list_tools</code>
+<span class="dotsep">·</span> last tested <strong>2026-12-06</strong> · full run took 11.48s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.zendiq-mcp.svg" alt="badge" width="208" height="20">
 </div>
 </div></header>
 <main class="wrap">
-<div class="card" data-reveal><p class="subnote">No error output was captured for this run.</p></div>
+<div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>captured error — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl err">list_tools: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</span></pre>
+</div><div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>harness errors — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl err">list_tools: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</span></pre>
+</div><div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl mut">[zendiq-mcp] payer: none (no key at /tmp/opencode/mcphi-runs/mcphi-run-isv5xfx1/.zendiq/payer-mainnet.key.json; the free tool works, paid tools will refuse)</span><span class="tl mut">[zendiq-mcp] ready — https://api.zendiq.ai/v1/agent/analyse (mainnet) · state /tmp/opencode/mcphi-runs/mcphi-run-isv5xfx1/.zendiq</span><span class="tl mut">node:internal/deps/undici/undici:6054</span><span class="tl mut">      return await WebAssembly.instantiate(mod, {</span><span class="tl mut">                               ^</span><span class="tl err">RangeError: WebAssembly.instantiate(): Out of memory: Cannot allocate Wasm memory for new instance</span><span class="tl mut">    at lazyllhttp (node:internal/deps/undici/undici:6054:32)</span><span class="tl mut">Node.js v22.23.5</span></pre>
+</div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>❌</td><td>–</td><td></td></tr></tbody></table>
-<p>Launch argv: <code></code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>11.01s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>0.25s</td><td></td></tr><tr><td><code>list_tools</code></td><td>❌</td><td>–</td><td>list_tools: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-isv5xfx1/node_modules/@zendiq/mcp/src/mcp-server.js</code>
 </p>
 </div>
 <div class="card" data-reveal>
@@ -101,7 +110,7 @@ three ranked fixes, and one re-run — $19.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-05 15:28 UTC</p>
+generated 2026-12-06 15:29 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>
