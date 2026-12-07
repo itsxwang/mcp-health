@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Live smoke-test report for MCP server ai.shipeasy/mcp: FAIL.">
+<meta name="description" content="Live smoke-test report for MCP server ai.shipeasy/mcp: PASS, 180 tools.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fd">
 <meta property="og:title" content="MCP Health Index — ai.shipeasy/mcp">
-<meta property="og:description" content="Live smoke-test report for MCP server ai.shipeasy/mcp: FAIL.">
+<meta property="og:description" content="Live smoke-test report for MCP server ai.shipeasy/mcp: PASS, 180 tools.">
 <meta property="og:image" content="https://itsxwang.github.io/mcp-health/og/ai.shipeasy-mcp.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MCP Health Index — ai.shipeasy/mcp">
-<meta name="twitter:description" content="Live smoke-test report for MCP server ai.shipeasy/mcp: FAIL.">
+<meta name="twitter:description" content="Live smoke-test report for MCP server ai.shipeasy/mcp: PASS, 180 tools.">
 <meta name="twitter:image" content="https://itsxwang.github.io/mcp-health/og/ai.shipeasy-mcp.png">
 <title>MCP Health Index — ai.shipeasy/mcp</title>
 <link rel="preload" href="../fonts/spacegrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,37 +37,37 @@ document.documentElement.dataset.theme=t;})();</script>
 <header class="hero"><div class="wrap">
 <p class="eyebrow">smoke-test report</p>
 <div class="verdict">
-<div class="verdict-chip v-fail"><span>FAIL</span></div>
+<div class="verdict-chip v-pass"><span>PASS</span></div>
 <div class="verdict-meta">
 <h1>ai.shipeasy/mcp</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>handshake</code>
-<span class="dotsep">·</span> last tested <strong>2026-12-04</strong> · full run took 11.63s</p>
+<p class="tagline"><span class="mute">stage:</span> <code>call</code>
+<span class="dotsep">·</span> last tested <strong>2026-12-07</strong> · full run took 18.19s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.shipeasy-mcp.svg" alt="badge" width="208" height="20">
 </div>
 </div></header>
 <main class="wrap">
 <div class="term" data-reveal>
-<div class="term-bar"><i></i><i></i><i></i><span>captured error — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl err">handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</span></pre>
-</div><div class="term" data-reveal>
-<div class="term-bar"><i></i><i></i><i></i><span>harness errors — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl err">handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</span></pre>
-</div><div class="term" data-reveal>
 <div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl mut">node:internal/deps/undici/undici:6054</span><span class="tl mut">      return await WebAssembly.instantiate(mod, {</span><span class="tl mut">                               ^</span><span class="tl err">RangeError: WebAssembly.instantiate(): Out of memory: Cannot allocate Wasm memory for new instance</span><span class="tl mut">    at lazyllhttp (node:internal/deps/undici/undici:6054:32)</span><span class="tl mut">Node.js v22.23.5</span></pre>
+<pre class="term-body"><span class="tl err">[shipeasy-mcp] v0.1.0 ready on stdio — 180 tools, 5 prompts, 6 resource templates</span></pre>
 </div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>✅</td><td>11.15s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>❌</td><td>–</td><td>handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</td></tr></tbody></table>
-<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-ju3n0luc/node_modules/@shipeasy/mcp/bin/mcp.js</code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>16.59s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>1.39s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.04s</td><td></td></tr><tr><td><code>list_resources</code></td><td>✅</td><td>0.01s</td><td></td></tr><tr><td><code>call</code></td><td>✅</td><td>0.01s</td><td>tool=errors_get args={}</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-_st5a64t/node_modules/@shipeasy/mcp/bin/mcp.js</code>
 </p>
 </div>
 <div class="card" data-reveal>
-<h3>Tools <span class="num">(0)</span></h3>
-<p class="subnote">none listed</p>
+<h3>Tools <span class="num">(180)</span></h3>
+<table class="tools"><thead><tr><th>name</th><th>description</th><th>required args</th></tr></thead><tbody><tr><td><code>projects_upsert</code></td><td>Find-or-create a Shipeasy project by domain (idempotent) and bind the cwd to it via .shipeasy. Use this on fresh installs BEFORE any other write tool </td><td><code></code></td></tr><tr><td><code>auth_check</code></td><td>Report whether ~/.config/shipeasy/config.json holds a valid CLI token. Returns { authenticated, project_id, base_url, user_email }.</td><td><code></code></td></tr><tr><td><code>auth_login</code></td><td>Launch the PKCE device-auth flow via `shipeasy login`. Opens a browser; blocks up to 5 minutes. Caller should render a &#x27;waiting for browser…&#x27; spinner.</td><td><code></code></td></tr><tr><td><code>auth_logout</code></td><td>Delete ~/.config/shipeasy/config.json — the ONE session shared by the `shipeasy` CLI and every MCP client on this machine. No network call. **This is </td><td><code></code></td></tr><tr><td><code>api_keys_create</code></td><td>Create an API key. Mints a new API key and returns the plaintext token **once** — it is stored hashed and can never be retrieved again, so capture it </td><td><code></code></td></tr><tr><td><code>errors_get</code></td><td>Get a tracked error. Returns a single tracked error by its id, including the latest occurrence&#x27;s stack, extras, and consequence, plus `occurrences` — </td><td><code></code></td></tr><tr><td><code>errors_list</code></td><td>List tracked errors. Returns a single page of tracked production errors as a **bare JSON array** (no pagination envelope), ordered by `lastSeenAt desc</td><td><code></code></td></tr><tr><td><code>errors_resolve</code></td><td>Resolve a tracked error. Marks one tracked error `resolved` — the single-purpose &quot;close out&quot; action. Takes no body; it is `PATCH /api/admin/errors/{id</td><td><code></code></td></tr><tr><td><code>errors_series</code></td><td>Get an error&#x27;s occurrence series. Returns a bucketed occurrence timeseries for one tracked error (by its fingerprint), read from the `shipeasy_errors`</td><td><code></code></td></tr><tr><td><code>i18n_drafts_create</code></td><td>Create a translation draft. Stage a new translation draft against a target profile, optionally seeding its keys from a source profile.</td><td><code></code></td></tr><tr><td><code>i18n_drafts_list</code></td><td>List translation drafts. List staged translation drafts awaiting review/publish.</td><td><code></code></td></tr><tr><td><code>i18n_drafts_update</code></td><td>Update a translation draft. Transition a draft&#x27;s lifecycle state (`open` / `merged` / `abandoned`).</td><td><code></code></td></tr><tr><td><code>i18n_keys_list</code></td><td>List i18n keys. List keys for a profile, optionally filtered to a name `prefix`.</td><td><code></code></td></tr><tr><td><code>i18n_keys_push</code></td><td>Push i18n keys (insert-only, or `force` to overwrite). Add NEW keys to a profile. Insert-only by default — existing keys are left untouched and report</td><td><code></code></td></tr><tr><td><code>i18n_keys_set</code></td><td>Set a key&#x27;s value and publish it live. Upsert a single key&#x27;s value into a profile and immediately publish the whole profile (KV rebuild + CDN purge) s</td><td><code></code></td></tr><tr><td><code>i18n_keys_update</code></td><td>Update one i18n key. Overwrite a single existing key&#x27;s value — the only overwrite path.</td><td><code></code></td></tr><tr><td><code>i18n_profiles_create</code></td><td>Create an i18n profile. Create a locale profile. `name` is the stable handle (e.g. `fr:prod`).</td><td><code></code></td></tr><tr><td><code>i18n_profiles_list</code></td><td>List i18n profiles. Returns every locale profile in the project (e.g. `en:prod`, `fr:prod`).</td><td><code></code></td></tr><tr><td><code>i18n_profiles_publish</code></td><td>Publish a profile live. Publish a profile to the CDN — rebuild its KV snapshot + purge the edge. Publishing is PROFILE-WIDE: the whole profile is snap</td><td><code></code></td></tr><tr><td><code>metrics_archive</code></td><td>Archive a metric. Soft-deletes (archives) the metric. Returns `409` if it is attached to a running experiment — stop those experiments first.</td><td><code></code></td></tr><tr><td><code>metrics_create</code></td><td>Create a metric. Creates an event-backed metric. Pass the query as the DSL string (`query`) **or** the typed IR (`query_ir`) — exactly one. `event_nam</td><td><code></code></td></tr><tr><td><code>metrics_events_approve</code></td><td>Approve a pending event. Promotes a pending (auto-discovered) event to usable so metrics can query it (`pending` → `0`).</td><td><code></code></td></tr><tr><td><code>metrics_events_archive</code></td><td>Archive an event. Soft-deletes (archives) the event. Returns `409` if any metric still references it — delete those metrics first.</td><td><code></code></td></tr><tr><td><code>metrics_events_create</code></td><td>Register an event. Registers a new event name and (optionally) its typed properties. Only `name` is required.</td><td><code></code></td></tr><tr><td><code>metrics_events_get</code></td><td>Get an event. Returns one event&#x27;s full detail. Resolves by exact id, unique id-prefix, or exact (unique) name.</td><td><code></code></td></tr><tr><td><code>metrics_events_list</code></td><td>List events. Returns every catalogued event in the project, including pending auto-discovered names. Each row carries its own `pending` flag, so the u</td><td><code></code></td></tr><tr><td><code>metrics_events_update</code></td><td>Update an event. Partial update of an event&#x27;s folder, description, or properties. `name` is immutable.</td><td><code></code></td></tr><tr><td><code>metrics_experiments</code></td><td>List experiments using a metric. Returns every experiment that attaches this metric — as `goal`, `guardrail`, or `secondary` — ordered with running ex</td><td><code></code></td></tr><tr><td><code>metrics_list</code></td><td>List metrics. Returns every metric in the project (not paginated) — name, folder, source event, the typed `queryIr`, and the rendered query.</td><td><code></code></td></tr><tr><td><code>metrics_series</code></td><td>Get a metric&#x27;s time series. Compiles the metric&#x27;s typed IR into Analytics Engine SQL and returns the bucketed series over the requested window (near-r</td><td><code></code></td></tr><tr><td><code>metrics_show</code></td><td>Get a metric. Fetch one metric by its id or name, including the rendered DSL query and the typed IR.</td><td><code></code></td></tr><tr><td><code>metrics_unarchive</code></td><td>Unarchive a metric. Reverses a soft-delete (archive), making the metric live again. Idempotent — unarchiving a metric that is already live succeeds wi</td><td><code></code></td></tr><tr><td><code>metrics_update</code></td><td>Update a metric. Update a metric&#x27;s definition — folder, source event, query (`query` DSL or typed `query_ir`), winsorisation, minimum detectable effec</td><td><code></code></td></tr><tr><td><code>ops_ack</code></td><td>Ack an item (start a run). Acknowledge a queue item — a person or an AI agent declaring &quot;I&#x27;m on this now&quot;. Opens a run: stamps who picked the item up </td><td><code></code></td></tr><tr><td><code>ops_activity_list</code></td><td>List queue activity. The activity feed of the project&#x27;s queue items, newest first: every status, priority, owner, tag and content change, every commen</td><td><code></code></td></tr><tr><td><code>ops_agents_list</code></td><td>List connected AI agents. The project&#x27;s connected AI agents — one per authenticated trigger connector (Claude / Cursor / Copilot / Jules). These are t</td><td><code></code></td></tr><tr><td><code>ops_alerts_archive</code></td><td>Delete an alert rule. Deletes the alert rule. The cron stops evaluating it immediately. Use this (then create a new rule) to repoint alerting at a dif</td><td><code></code></td></tr><tr><td><code>ops_alerts_channels</code></td><td>List Slack channels. List the project&#x27;s connected Slack channels — used to resolve an alert rule&#x27;s notification target.</td><td><code></code></td></tr><tr><td><code>ops_alerts_create</code></td><td>Create an alert rule. Creates a metric-threshold alert rule. `name`, `metricId`, `comparator`, and `threshold` are required; `windowHours` defaults to</td><td><code></code></td></tr><tr><td><code>ops_alerts_list</code></td><td>List alert rules. Returns every alert rule in the project (not paginated). Each rule carries its bound `metricId`, the denormalised `metricName` (or `</td><td><code></code></td></tr></tbody></table>
+<h4>Call result preview</h4><pre class="call">AUTH_REQUIRED: no valid Shipeasy credentials found for this MCP server.
 
+Cause: no /tmp/opencode/mcphi-runs/mcphi-run-_st5a64t/.config/shipeasy/config.json
+Fix:
+  1. Run in a terminal: shipeasy-mcp install
+  2. Complete the browser login it opens.
+  3. Retry the tool call that failed.</pre>
 </div>
 
 <div class="card" data-reveal>
@@ -110,7 +110,7 @@ three ranked fixes, and one re-run — $19.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-06 15:29 UTC</p>
+generated 2026-12-07 05:41 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Live smoke-test report for MCP server ai.knowall/reverie: PASS, 12 tools.">
+<meta name="description" content="Live smoke-test report for MCP server ai.knowall/reverie: FAIL.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fd">
 <meta property="og:title" content="MCP Health Index — Reverie">
-<meta property="og:description" content="Live smoke-test report for MCP server ai.knowall/reverie: PASS, 12 tools.">
+<meta property="og:description" content="Live smoke-test report for MCP server ai.knowall/reverie: FAIL.">
 <meta property="og:image" content="https://itsxwang.github.io/mcp-health/og/ai.knowall-reverie.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MCP Health Index — Reverie">
-<meta name="twitter:description" content="Live smoke-test report for MCP server ai.knowall/reverie: PASS, 12 tools.">
+<meta name="twitter:description" content="Live smoke-test report for MCP server ai.knowall/reverie: FAIL.">
 <meta name="twitter:image" content="https://itsxwang.github.io/mcp-health/og/ai.knowall-reverie.png">
 <title>MCP Health Index — Reverie</title>
 <link rel="preload" href="../fonts/spacegrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,31 +37,42 @@ document.documentElement.dataset.theme=t;})();</script>
 <header class="hero"><div class="wrap">
 <p class="eyebrow">smoke-test report</p>
 <div class="verdict">
-<div class="verdict-chip v-pass"><span>PASS</span></div>
+<div class="verdict-chip v-fail"><span>FAIL</span></div>
 <div class="verdict-meta">
 <h1>Reverie</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>call</code>
-<span class="dotsep">·</span> last tested <strong>2026-11-15</strong> · full run took 91.77s <span class="stale">stale — will be refreshed by the next daily run</span></p>
+<p class="tagline"><span class="mute">stage:</span> <code>install</code>
+<span class="dotsep">·</span> last tested <strong>2026-12-06</strong> · full run took 16.35s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.knowall-reverie.svg" alt="badge" width="208" height="20">
 </div>
 </div></header>
 <main class="wrap">
 <div class="term" data-reveal>
-<div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl err">Neo4j MCP server running on stdio</span></pre>
+<div class="term-bar"><i></i><i></i><i></i><span>captured error — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl err">npm install failed: 19:28)</span><span class="tl mut">npm ERR!     at TLSSocket.emit (node:domain:489:12)</span><span class="tl mut">npm ERR!     at addChunk (node:internal/streams/readable:561:12)</span><span class="tl mut">npm ERR! </span><span class="tl mut">npm ERR! Node.js v22.22.1</span><span class="tl mut">npm ERR! A complete log of this run can be found in:</span><span class="tl mut">npm ERR!     /tmp/opencode/mcphi-npm-cache/_logs/2026-12-06T20_01_15_400Z-debug-0.log</span></pre>
+</div><div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>harness errors — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl err">npm install failed: 19:28)</span><span class="tl mut">npm ERR!     at TLSSocket.emit (node:domain:489:12)</span><span class="tl mut">npm ERR!     at addChunk (node:internal/streams/readable:561:12)</span><span class="tl mut">npm ERR! </span><span class="tl mut">npm ERR! Node.js v22.22.1</span><span class="tl mut">npm ERR! A complete log of this run can be found in:</span><span class="tl mut">npm ERR!     /tmp/opencode/mcphi-npm-cache/_logs/2026-12-06T20_01_15_400Z-debug-0.log</span></pre>
 </div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>✅</td><td>90.56s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>1.15s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.01s</td><td></td></tr><tr><td><code>list_resources</code></td><td>❌</td><td>–</td><td>MCPError: Method not found</td></tr><tr><td><code>call</code></td><td>✅</td><td>0.01s</td><td>tool=search_memories args={}</td></tr></tbody></table>
-<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-vb4enj89/node_modules/@knowall-ai/reverie/build/index.js</code>
+<tbody><tr><td><code>install</code></td><td>❌</td><td>16.27s</td><td>npm — npm install failed: 19:28)
+npm ERR!     at TLSSocket.emit (node:domain:489:12)
+npm ERR!     at addChunk (node:internal/streams/readable:561:12)
+npm ERR! 
+npm ERR! Node.js v22.22.1
+
+npm ERR! A complete log of this run can be found in:
+npm ERR!     /tmp/opencode/mcphi-npm-cache/_logs/2026-12-06T20_01_15_400Z-debug-0.log
+</td></tr></tbody></table>
+<p>Launch argv: <code></code>
 </p>
 </div>
 <div class="card" data-reveal>
-<h3>Tools <span class="num">(12)</span></h3>
-<table class="tools"><thead><tr><th>name</th><th>description</th><th>required args</th></tr></thead><tbody><tr><td><code>search_memories</code></td><td>Hybrid keyword + semantic + fuzzy name search across the knowledge graph. &quot;Ben Wicks&quot; can find &quot;Benjamin Weeks&quot;. Each result&#x27;s memory carries _score (</td><td><code></code></td></tr><tr><td><code>create_memory</code></td><td>Create a new memory in the knowledge graph. Consider that the memory might already exist, so Search → Create → Connect (its important to try and conne</td><td><code></code></td></tr><tr><td><code>create_connection</code></td><td>Create a connection between two memories (its good to have connected memories)</td><td><code></code></td></tr><tr><td><code>update_memory</code></td><td>Update properties of an existing memory such as adding more detail or make a change when you find out something new</td><td><code></code></td></tr><tr><td><code>update_connection</code></td><td>Update properties of an existing connection between memories</td><td><code></code></td></tr><tr><td><code>delete_memory</code></td><td>Delete a memory and all its connections (use with caution - this permanently removes the memory and all its connections)</td><td><code></code></td></tr><tr><td><code>delete_connection</code></td><td>Delete a specific connection between two memories (use with caution - this permanently removes the relationship)</td><td><code></code></td></tr><tr><td><code>list_memory_labels</code></td><td>List all unique memory labels currently in use with their counts (useful for getting an overview of the knowledge graph)</td><td><code></code></td></tr><tr><td><code>query_memories</code></td><td>Run a read-only Cypher query and return up to 200 scrubbed rows.</td><td><code></code></td></tr><tr><td><code>memory_stats</code></td><td>Summarize node, relationship, label, embedding, and orphan counts for the graph.</td><td><code></code></td></tr><tr><td><code>dream</code></td><td>Deterministically relabel, merge duplicates, and refresh embeddings, with an optional dry run report.</td><td><code></code></td></tr><tr><td><code>get_guidance</code></td><td>Get help on using the memory tools effectively</td><td><code></code></td></tr></tbody></table>
-<h4>Call result preview</h4><pre class="call">Neo4j connection not configured. Please set NEO4J_URI, NEO4J_USERNAME, and NEO4J_PASSWORD environment variables.</pre>
+<h3>Tools <span class="num">(0)</span></h3>
+<p class="subnote">none listed</p>
+
 </div>
 
 <div class="card" data-reveal>
@@ -104,7 +115,7 @@ three ranked fixes, and one re-run — $19.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-06 15:29 UTC</p>
+generated 2026-12-07 05:41 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

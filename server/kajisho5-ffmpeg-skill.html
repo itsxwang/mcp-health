@@ -41,7 +41,7 @@ document.documentElement.dataset.theme=t;})();</script>
 <div class="verdict-meta">
 <h1>ffmpeg-skill</h1>
 <p class="tagline"><span class="mute">stage:</span> <code>handshake</code>
-<span class="dotsep">·</span> last tested <strong>2026-11-15</strong> · full run took 1.84s <span class="stale">stale — will be refreshed by the next daily run</span></p>
+<span class="dotsep">·</span> last tested <strong>2026-12-06</strong> · full run took 2.83s</p>
 </div>
 <img class="verdict-badge" src="../badges/kajisho5-ffmpeg-skill.svg" alt="badge" width="208" height="20">
 </div>
@@ -53,15 +53,12 @@ document.documentElement.dataset.theme=t;})();</script>
 </div><div class="term" data-reveal>
 <div class="term-bar"><i></i><i></i><i></i><span>harness errors — verbatim, not paraphrased</span></div>
 <pre class="term-body"><span class="tl err">handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</span></pre>
-</div><div class="term" data-reveal>
-<div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl err">  warning: ffmpeg was not found on PATH. The skill needs FFmpeg to run:</span><span class="tl mut">    macOS:   brew install ffmpeg-full; export PATH=&quot;$(brew --prefix ffmpeg-full)/bin:$PATH&quot;</span><span class="tl mut">             # keg-only, so installing it does not put it on PATH: keep the export in your shell profile;</span><span class="tl mut">             # the plain ffmpeg formula lacks subtitles/drawtext/zscale</span><span class="tl mut">    Ubuntu:  sudo apt install ffmpeg</span><span class="tl mut">    Windows: winget install Gyan.FFmpeg</span></pre>
 </div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>✅</td><td>1.46s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>❌</td><td>–</td><td>handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</td></tr></tbody></table>
-<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-e0ogr3mm/node_modules/ffmpeg-skill/bin/install.js</code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>2.13s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>❌</td><td>–</td><td>handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-9l8p6v4m/node_modules/ffmpeg-skill/bin/install.js</code>
 </p>
 </div>
 <div class="card" data-reveal>
@@ -110,7 +107,7 @@ three ranked fixes, and one re-run — $19.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-06 15:29 UTC</p>
+generated 2026-12-07 05:41 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

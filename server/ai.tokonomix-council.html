@@ -41,7 +41,7 @@ document.documentElement.dataset.theme=t;})();</script>
 <div class="verdict-meta">
 <h1>Tokonomix Council</h1>
 <p class="tagline"><span class="mute">stage:</span> <code>call</code>
-<span class="dotsep">·</span> last tested <strong>2026-12-05</strong> · full run took 4.35s</p>
+<span class="dotsep">·</span> last tested <strong>2026-12-07</strong> · full run took 4.96s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.tokonomix-council.svg" alt="badge" width="208" height="20">
 </div>
@@ -49,13 +49,13 @@ document.documentElement.dataset.theme=t;})();</script>
 <main class="wrap">
 <div class="term" data-reveal>
 <div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl mut">t async file:///tmp/opencode/mcphi-runs/mcphi-run-fukakd2u/node_modules/tokonomix-council-mcp/dist/index.js:90:5</span><span class="tl mut">    at async wrappedHandler (file:///tmp/opencode/mcphi-runs/mcphi-run-fukakd2u/node_modules/@modelcontextprotocol/sdk/dist/esm/server/index.js:114:32) {</span><span class="tl err">  [cause]: Error: getaddrinfo EAI_AGAIN tokonomix.ai</span><span class="tl mut">      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26) {</span><span class="tl mut">    errno: -3001,</span><span class="tl mut">    code: &#x27;EAI_AGAIN&#x27;,</span><span class="tl mut">    syscall: &#x27;getaddrinfo&#x27;,</span><span class="tl mut">    hostname: &#x27;tokonomix.ai&#x27;</span><span class="tl mut">  }</span><span class="tl mut">}</span><span class="tl mut">node:internal/deps/undici/undici:6054</span><span class="tl mut">      return await WebAssembly.instantiate(mod, {</span><span class="tl mut">                               ^</span><span class="tl err">RangeError: WebAssembly.instantiate(): Out of memory: Cannot allocate Wasm memory for new instance</span><span class="tl mut">    at lazyllhttp (node:internal/deps/undici/undici:6054:32)</span><span class="tl mut">Node.js v22.23.5</span></pre>
+<pre class="term-body"><span class="tl mut">task_queues:103:5)</span><span class="tl mut">    at async getSkill (file:///tmp/opencode/mcphi-runs/mcphi-run-idskqb68/node_modules/tokonomix-council-mcp/dist/skill.js:155:21)</span><span class="tl mut">    at async ensureStartupSkillCheck (file:///tmp/opencode/mcphi-runs/mcphi-run-idskqb68/node_modules/tokonomix-council-mcp/dist/skill.js:114:9)</span><span class="tl mut">    at async file:///tmp/opencode/mcphi-runs/mcphi-run-idskqb68/node_modules/tokonomix-council-mcp/dist/index.js:90:5</span><span class="tl mut">    at async wrappedHandler (file:///tmp/opencode/mcphi-runs/mcphi-run-idskqb68/node_modules/@modelcontextprotocol/sdk/dist/esm/server/index.js:114:32) {</span><span class="tl err">  [cause]: Error: getaddrinfo EAI_AGAIN tokonomix.ai</span><span class="tl mut">      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26) {</span><span class="tl mut">    errno: -3001,</span><span class="tl mut">    code: &#x27;EAI_AGAIN&#x27;,</span><span class="tl mut">    syscall: &#x27;getaddrinfo&#x27;,</span><span class="tl mut">    hostname: &#x27;tokonomix.ai&#x27;</span><span class="tl mut">  }</span><span class="tl mut">}</span></pre>
 </div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>✅</td><td>3.72s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>0.31s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.01s</td><td></td></tr><tr><td><code>list_resources</code></td><td>❌</td><td>–</td><td>MCPError: Method not found</td></tr><tr><td><code>call</code></td><td>✅</td><td>0.08s</td><td>tool=tokonomix_list_models args={}</td></tr></tbody></table>
-<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-fukakd2u/node_modules/tokonomix-council-mcp/dist/index.js</code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>4.17s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>0.57s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.01s</td><td></td></tr><tr><td><code>list_resources</code></td><td>❌</td><td>–</td><td>MCPError: Method not found</td></tr><tr><td><code>call</code></td><td>✅</td><td>0.13s</td><td>tool=tokonomix_list_models args={}</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-idskqb68/node_modules/tokonomix-council-mcp/dist/index.js</code>
 </p>
 </div>
 <div class="card" data-reveal>
@@ -104,7 +104,7 @@ three ranked fixes, and one re-run — $19.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-06 15:29 UTC</p>
+generated 2026-12-07 05:41 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

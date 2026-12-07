@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Live smoke-test report for MCP server ai.shiplight/shiplight: PARTIAL, 12 tools.">
+<meta name="description" content="Live smoke-test report for MCP server ai.shiplight/shiplight: FAIL.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fd">
 <meta property="og:title" content="MCP Health Index — Shiplight">
-<meta property="og:description" content="Live smoke-test report for MCP server ai.shiplight/shiplight: PARTIAL, 12 tools.">
+<meta property="og:description" content="Live smoke-test report for MCP server ai.shiplight/shiplight: FAIL.">
 <meta property="og:image" content="https://itsxwang.github.io/mcp-health/og/ai.shiplight-shiplight.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MCP Health Index — Shiplight">
-<meta name="twitter:description" content="Live smoke-test report for MCP server ai.shiplight/shiplight: PARTIAL, 12 tools.">
+<meta name="twitter:description" content="Live smoke-test report for MCP server ai.shiplight/shiplight: FAIL.">
 <meta name="twitter:image" content="https://itsxwang.github.io/mcp-health/og/ai.shiplight-shiplight.png">
 <title>MCP Health Index — Shiplight</title>
 <link rel="preload" href="../fonts/spacegrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,54 +37,39 @@ document.documentElement.dataset.theme=t;})();</script>
 <header class="hero"><div class="wrap">
 <p class="eyebrow">smoke-test report</p>
 <div class="verdict">
-<div class="verdict-chip v-partial"><span>PARTIAL</span></div>
+<div class="verdict-chip v-fail"><span>FAIL</span></div>
 <div class="verdict-meta">
 <h1>Shiplight</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>call</code>
-<span class="dotsep">·</span> last tested <strong>2026-12-04</strong> · full run took 24.92s</p>
+<p class="tagline"><span class="mute">stage:</span> <code>install</code>
+<span class="dotsep">·</span> last tested <strong>2026-12-07</strong> · full run took 76.21s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.shiplight-shiplight.svg" alt="badge" width="208" height="20">
 </div>
 </div></header>
 <main class="wrap">
 <div class="term" data-reveal>
-<div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl mut">[INFO] Shiplight MCP Server running on stdio</span><span class="tl mut">[MCP] Unhandled rejection (non-fatal):</span><span class="tl err">RangeError: WebAssembly.instantiate(): Out of memory: Cannot allocate Wasm memory for new instance</span><span class="tl mut">    at lazyllhttp (node:internal/deps/undici/undici:6054:32)</span></pre>
+<div class="term-bar"><i></i><i></i><i></i><span>captured error — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl err">npm install failed: pm ERR! network </span><span class="tl mut">npm ERR! network If you are behind a proxy, please make sure that the</span><span class="tl mut">npm ERR! network &#x27;proxy&#x27; config is set properly.  See: &#x27;npm help config&#x27;</span><span class="tl mut">npm ERR! A complete log of this run can be found in:</span><span class="tl mut">npm ERR!     /tmp/opencode/mcphi-npm-cache/_logs/2026-12-07T05_31_31_562Z-debug-0.log</span></pre>
+</div><div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>harness errors — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl err">npm install failed: pm ERR! network </span><span class="tl mut">npm ERR! network If you are behind a proxy, please make sure that the</span><span class="tl mut">npm ERR! network &#x27;proxy&#x27; config is set properly.  See: &#x27;npm help config&#x27;</span><span class="tl mut">npm ERR! A complete log of this run can be found in:</span><span class="tl mut">npm ERR!     /tmp/opencode/mcphi-npm-cache/_logs/2026-12-07T05_31_31_562Z-debug-0.log</span></pre>
 </div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>✅</td><td>21.97s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>1.66s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>1.17s</td><td></td></tr><tr><td><code>list_resources</code></td><td>✅</td><td>0.01s</td><td></td></tr><tr><td><code>call</code></td><td>❌</td><td>0.01s</td><td>tool=get_page_info args={} — MCPError: MCP error -32603: [
-  {
-    "code": "invalid_type",
-    "expected": "string",
-    "received": "undefined",
-    "path": [
-      "session_id"
-    ],
-    "message": "Required"
-  }
-]</td></tr></tbody></table>
-<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-d3s5_24a/node_modules/@shiplightai/mcp/dist/index.js</code>
+<tbody><tr><td><code>install</code></td><td>❌</td><td>76.13s</td><td>npm — npm install failed: pm ERR! network 
+npm ERR! network If you are behind a proxy, please make sure that the
+npm ERR! network &#x27;proxy&#x27; config is set properly.  See: &#x27;npm help config&#x27;
+
+npm ERR! A complete log of this run can be found in:
+npm ERR!     /tmp/opencode/mcphi-npm-cache/_logs/2026-12-07T05_31_31_562Z-debug-0.log
+</td></tr></tbody></table>
+<p>Launch argv: <code></code>
 </p>
 </div>
 <div class="card" data-reveal>
-<h3>Tools <span class="num">(12)</span></h3>
-<table class="tools"><thead><tr><th>name</th><th>description</th><th>required args</th></tr></thead><tbody><tr><td><code>new_session</code></td><td>Create a new browser session with optional device emulation. Returns a session_id for subsequent operations. Use storage_state_path to restore a previ</td><td><code></code></td></tr><tr><td><code>save_storage_state</code></td><td>Save the browser session&#x27;s storage state (cookies, localStorage, IndexedDB) to a file. Use this after logging in to cache the session for fast restore</td><td><code></code></td></tr><tr><td><code>close_session</code></td><td>Close a browser session. Omit session_id entirely to close ALL open sessions.</td><td><code></code></td></tr><tr><td><code>navigate</code></td><td>Navigate to a URL in an existing browser session.
-
-Examples:
-- Navigate to a specific page: url=&quot;https://example.com/login&quot;
-- Stay at current page and</td><td><code></code></td></tr><tr><td><code>get_page_info</code></td><td>Get basic page information (URL and title) without taking a screenshot.
-
-Use this as a lightweight way to check what page you&#x27;re on.
-For visual inspec</td><td><code></code></td></tr><tr><td><code>inspect_page</code></td><td>Inspect the current page: extracts the DOM tree and saves a Set-of-Mark screenshot.
-
-Returns the DOM file path (with element indices [0], [1], etc. fo</td><td><code></code></td></tr><tr><td><code>act</code></td><td>Execute browser actions using element indices from inspect_page.
-
-CRITICAL: Before your first act call, you MUST read resource &#x27;shiplight://schemas/ac</td><td><code></code></td></tr><tr><td><code>get_locators</code></td><td>Extract Playwright locators for one or more elements by index. Call inspect_page first.
-
-Returns locator, xpath, frame path, tag name, and text for ea</td><td><code></code></td></tr><tr><td><code>get_browser_console_logs</code></td><td>Get console logs from the browser (errors, warnings, etc.)</td><td><code></code></td></tr><tr><td><code>get_browser_network_logs</code></td><td>Get network request logs from the browser</td><td><code></code></td></tr><tr><td><code>generate_html_report</code></td><td>Generate a self-contained HTML session report. Can be called while the session is live OR after close_session. Embeds per-step screenshots, an optiona</td><td><code></code></td></tr><tr><td><code>attach_to_browser</code></td><td>Connect to a browser for testing. Two modes:
-1. Direct CDP: pass cdp_url (e.g. from a debugger&#x27;s /api/browser-cdp endpoint) to connect directly via Ch</td><td><code></code></td></tr></tbody></table>
+<h3>Tools <span class="num">(0)</span></h3>
+<p class="subnote">none listed</p>
 
 </div>
 
@@ -128,7 +113,7 @@ three ranked fixes, and one re-run — $19.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-06 15:29 UTC</p>
+generated 2026-12-07 05:41 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

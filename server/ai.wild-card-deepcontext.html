@@ -41,7 +41,7 @@ document.documentElement.dataset.theme=t;})();</script>
 <div class="verdict-meta">
 <h1>ai.wild-card/deepcontext</h1>
 <p class="tagline"><span class="mute">stage:</span> <code>call</code>
-<span class="dotsep">·</span> last tested <strong>2026-12-05</strong> · full run took 2.19s</p>
+<span class="dotsep">·</span> last tested <strong>2026-12-07</strong> · full run took 8.14s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.wild-card-deepcontext.svg" alt="badge" width="208" height="20">
 </div>
@@ -49,13 +49,13 @@ document.documentElement.dataset.theme=t;})();</script>
 <main class="wrap">
 <div class="term" data-reveal>
 <div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl mut">ncekb8j/.codex-context/indexed-codebases.json&#x27;</span><span class="tl mut">[2026-12-05T15:28:00.021Z] [NamespaceManagerService] [INFO] 📂 Starting with empty indexed codebases (no existing data)</span><span class="tl mut">[2026-12-05T15:28:00.021Z] [STANDALONE-INTEGRATION] [INFO] Initialized with 0 indexed codebases</span><span class="tl mut">🔍 Registry initialized successfully</span><span class="tl err">[DEBUG] Failed to load registry: ENOENT: no such file or directory, open &#x27;/tmp/opencode/mcphi-runs/mcphi-run-nncekb8j/.codex-context/indexed-codebases.json&#x27;</span><span class="tl mut">[2026-12-05T15:28:00.021Z] [NamespaceManagerService] [INFO] 📂 Starting with empty indexed codebases (no existing data)</span><span class="tl mut">[2026-12-05T15:28:00.021Z] [STANDALONE-INTEGRATION] [INFO] Initialized with 0 indexed codebases</span><span class="tl mut">🚀 Intelligent Context MCP Server ready!</span><span class="tl mut">🔄 Result Reranking: ❌ Disabled</span><span class="tl mut">📝 Local BM25 Search: ✅ Always Available</span><span class="tl mut">🔌 Transport: stdio</span></pre>
+<pre class="term-body"><span class="tl mut">f1dl90q/.codex-context/indexed-codebases.json&#x27;</span><span class="tl mut">[2026-12-07T05:40:45.873Z] [NamespaceManagerService] [INFO] 📂 Starting with empty indexed codebases (no existing data)</span><span class="tl mut">[2026-12-07T05:40:45.873Z] [STANDALONE-INTEGRATION] [INFO] Initialized with 0 indexed codebases</span><span class="tl mut">🔍 Registry initialized successfully</span><span class="tl err">[DEBUG] Failed to load registry: ENOENT: no such file or directory, open &#x27;/tmp/opencode/mcphi-runs/mcphi-run-5f1dl90q/.codex-context/indexed-codebases.json&#x27;</span><span class="tl mut">[2026-12-07T05:40:45.873Z] [NamespaceManagerService] [INFO] 📂 Starting with empty indexed codebases (no existing data)</span><span class="tl mut">[2026-12-07T05:40:45.873Z] [STANDALONE-INTEGRATION] [INFO] Initialized with 0 indexed codebases</span><span class="tl mut">🚀 Intelligent Context MCP Server ready!</span><span class="tl mut">🔄 Result Reranking: ❌ Disabled</span><span class="tl mut">📝 Local BM25 Search: ✅ Always Available</span><span class="tl mut">🔌 Transport: stdio</span></pre>
 </div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>✅</td><td>1.98s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>0.14s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.00s</td><td></td></tr><tr><td><code>list_resources</code></td><td>✅</td><td>0.00s</td><td></td></tr><tr><td><code>call</code></td><td>✅</td><td>0.00s</td><td>tool=index_codebase args={}</td></tr></tbody></table>
-<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-nncekb8j/node_modules/@wildcard-ai/deepcontext/dist/standalone-mcp-integration.js</code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>7.55s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>0.48s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.01s</td><td></td></tr><tr><td><code>list_resources</code></td><td>✅</td><td>0.01s</td><td></td></tr><tr><td><code>call</code></td><td>✅</td><td>0.01s</td><td>tool=index_codebase args={}</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-5f1dl90q/node_modules/@wildcard-ai/deepcontext/dist/standalone-mcp-integration.js</code>
 </p>
 </div>
 <div class="card" data-reveal>
@@ -82,7 +82,7 @@ document.documentElement.dataset.theme=t;})();</script>
 Stack trace:
 TypeError [ERR_INVALID_ARG_TYPE]: The &quot;paths[0]&quot; argument must be of type string. Received undefined
     at Module.resolve (node:path:1272:7)
-    at file:///tmp/opencode/mcphi-runs/mcphi-run-nncekb8j/node_modules/@wildcard-ai/deepcontext/dist/standalone-mcp-integration.js:630:55
+    at file:///tmp/opencode/mcphi-runs/mcphi-run-5f1dl90q/node_modules/@wildcard-ai/deepcontext/dist/standalone-mcp-integration.js:630:55
     at file:///tmp/op</pre>
 </div>
 
@@ -126,7 +126,7 @@ three ranked fixes, and one re-run — $19.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-06 15:29 UTC</p>
+generated 2026-12-07 05:41 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

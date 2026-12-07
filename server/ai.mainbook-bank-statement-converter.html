@@ -41,7 +41,7 @@ document.documentElement.dataset.theme=t;})();</script>
 <div class="verdict-meta">
 <h1>MainBook Bank Statement Converter</h1>
 <p class="tagline"><span class="mute">stage:</span> <code>call</code>
-<span class="dotsep">·</span> last tested <strong>2026-11-15</strong> · full run took 5.49s <span class="stale">stale — will be refreshed by the next daily run</span></p>
+<span class="dotsep">·</span> last tested <strong>2026-12-06</strong> · full run took 5.69s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.mainbook-bank-statement-converter.svg" alt="badge" width="208" height="20">
 </div>
@@ -49,13 +49,13 @@ document.documentElement.dataset.theme=t;})();</script>
 <main class="wrap">
 <div class="term" data-reveal>
 <div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl mut">tool</span><span class="tl mut">    return await self._tool_manager.call_tool(name, arguments, context, convert_result=True)</span><span class="tl mut">           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</span><span class="tl mut">  File &quot;/tmp/opencode/mcphi-runs/mcphi-run-4kk85cb8/venv/lib/python3.14/site-packages/mcp/server/mcpserver/tools/tool_manager.py&quot;, line 87, in call_tool</span><span class="tl mut">    return await tool.run(arguments, context, convert_result=convert_result)</span><span class="tl mut">           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</span><span class="tl mut">  File &quot;/tmp/opencode/mcphi-runs/mcphi-run-4kk85cb8/venv/lib/python3.14/site-packages/mcp/server/mcpserver/tools/base.py&quot;, line 213, in run</span><span class="tl err">    raise UnexpectedToolError(f&quot;Error executing tool {self.name}&quot;) from exc</span><span class="tl err">mcp.server.mcpserver.exceptions.UnexpectedToolError: Error executing tool get_balance</span></pre>
+<pre class="term-body"><span class="tl mut">tool</span><span class="tl mut">    return await self._tool_manager.call_tool(name, arguments, context, convert_result=True)</span><span class="tl mut">           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</span><span class="tl mut">  File &quot;/tmp/opencode/mcphi-runs/mcphi-run-y4cz_o4p/venv/lib/python3.14/site-packages/mcp/server/mcpserver/tools/tool_manager.py&quot;, line 87, in call_tool</span><span class="tl mut">    return await tool.run(arguments, context, convert_result=convert_result)</span><span class="tl mut">           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</span><span class="tl mut">  File &quot;/tmp/opencode/mcphi-runs/mcphi-run-y4cz_o4p/venv/lib/python3.14/site-packages/mcp/server/mcpserver/tools/base.py&quot;, line 213, in run</span><span class="tl err">    raise UnexpectedToolError(f&quot;Error executing tool {self.name}&quot;) from exc</span><span class="tl err">mcp.server.mcpserver.exceptions.UnexpectedToolError: Error executing tool get_balance</span></pre>
 </div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>✅</td><td>1.23s</td><td>pypi:python -m</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>3.85s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.01s</td><td></td></tr><tr><td><code>list_resources</code></td><td>✅</td><td>0.00s</td><td></td></tr><tr><td><code>call</code></td><td>✅</td><td>0.01s</td><td>tool=get_balance args={}</td></tr></tbody></table>
-<p>Launch argv: <code>/tmp/opencode/mcphi-runs/mcphi-run-4kk85cb8/venv/bin/python -m mainbook_mcp</code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>0.58s</td><td>pypi:python -m</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>4.55s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.01s</td><td></td></tr><tr><td><code>list_resources</code></td><td>✅</td><td>0.01s</td><td></td></tr><tr><td><code>call</code></td><td>✅</td><td>0.01s</td><td>tool=get_balance args={}</td></tr></tbody></table>
+<p>Launch argv: <code>/tmp/opencode/mcphi-runs/mcphi-run-y4cz_o4p/venv/bin/python -m mainbook_mcp</code>
 </p>
 </div>
 <div class="card" data-reveal>
@@ -104,7 +104,7 @@ three ranked fixes, and one re-run — $19.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-06 15:29 UTC</p>
+generated 2026-12-07 05:41 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

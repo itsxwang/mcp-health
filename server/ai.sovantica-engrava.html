@@ -41,7 +41,7 @@ document.documentElement.dataset.theme=t;})();</script>
 <div class="verdict-meta">
 <h1>ai.sovantica/engrava</h1>
 <p class="tagline"><span class="mute">stage:</span> <code>handshake</code>
-<span class="dotsep">·</span> last tested <strong>2026-12-04</strong> · full run took 4.42s</p>
+<span class="dotsep">·</span> last tested <strong>2026-12-07</strong> · full run took 16.84s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.sovantica-engrava.svg" alt="badge" width="208" height="20">
 </div>
@@ -55,13 +55,13 @@ document.documentElement.dataset.theme=t;})();</script>
 <pre class="term-body"><span class="tl err">handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</span></pre>
 </div><div class="term" data-reveal>
 <div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl mut">hon/3.12.16/x64/lib/python3.12/contextlib.py&quot;, line 210, in __aenter__</span><span class="tl mut">    |     return await anext(self.gen)</span><span class="tl mut">    |            ^^^^^^^^^^^^^^^^^^^^^</span><span class="tl mut">    |   File &quot;/tmp/opencode/mcphi-runs/mcphi-run-fmpxjwn1/venv/lib/python3.12/site-packages/engrava_mcp/server.py&quot;, line 2787, in lifespan</span><span class="tl mut">    |     resolved: ResolvedStore = await resolve_store()</span><span class="tl mut">    |                               ^^^^^^^^^^^^^^^^^^^^^</span><span class="tl mut">    |   File &quot;/tmp/opencode/mcphi-runs/mcphi-run-fmpxjwn1/venv/lib/python3.12/site-packages/engrava_mcp/config.py&quot;, line 326, in resolve_store</span><span class="tl err">    |     raise StoreResolutionError(msg)</span><span class="tl err">    | engrava_mcp.config.StoreResolutionError: No engrava store configured. Set ENGRAVA_MCP_CONFIG to an engrava.yaml path or ENGRAVA_DB_PATH to a SQLite database path.</span><span class="tl mut">    +------------------------------------</span></pre>
+<pre class="term-body"><span class="tl mut"> |   File &quot;/usr/lib/python3.14/contextlib.py&quot;, line 214, in __aenter__</span><span class="tl mut">    |     return await anext(self.gen)</span><span class="tl mut">    |            ^^^^^^^^^^^^^^^^^^^^^</span><span class="tl mut">    |   File &quot;/tmp/opencode/mcphi-runs/mcphi-run-5c3hdnm5/venv/lib/python3.14/site-packages/engrava_mcp/server.py&quot;, line 2787, in lifespan</span><span class="tl mut">    |     resolved: ResolvedStore = await resolve_store()</span><span class="tl mut">    |                               ^^^^^^^^^^^^^^^^^^^^^</span><span class="tl mut">    |   File &quot;/tmp/opencode/mcphi-runs/mcphi-run-5c3hdnm5/venv/lib/python3.14/site-packages/engrava_mcp/config.py&quot;, line 326, in resolve_store</span><span class="tl err">    |     raise StoreResolutionError(msg)</span><span class="tl err">    | engrava_mcp.config.StoreResolutionError: No engrava store configured. Set ENGRAVA_MCP_CONFIG to an engrava.yaml path or ENGRAVA_DB_PATH to a SQLite database path.</span><span class="tl mut">    +------------------------------------</span></pre>
 </div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>✅</td><td>0.93s</td><td>pypi:python -m</td></tr><tr><td><code>handshake</code></td><td>❌</td><td>–</td><td>handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</td></tr></tbody></table>
-<p>Launch argv: <code>/tmp/opencode/mcphi-runs/mcphi-run-fmpxjwn1/venv/bin/python -m engrava_mcp</code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>11.18s</td><td>pypi:python -m</td></tr><tr><td><code>handshake</code></td><td>❌</td><td>–</td><td>handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</td></tr></tbody></table>
+<p>Launch argv: <code>/tmp/opencode/mcphi-runs/mcphi-run-5c3hdnm5/venv/bin/python -m engrava_mcp</code>
 </p>
 </div>
 <div class="card" data-reveal>
@@ -110,7 +110,7 @@ three ranked fixes, and one re-run — $19.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-06 15:29 UTC</p>
+generated 2026-12-07 05:41 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

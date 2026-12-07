@@ -41,7 +41,7 @@ document.documentElement.dataset.theme=t;})();</script>
 <div class="verdict-meta">
 <h1>Variel MCP Server</h1>
 <p class="tagline"><span class="mute">stage:</span> <code>install</code>
-<span class="dotsep">·</span> last tested <strong>2026-12-05</strong> · full run took 1.11s</p>
+<span class="dotsep">·</span> last tested <strong>2026-12-07</strong> · full run took 4.52s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.variel-mcp-server.svg" alt="badge" width="208" height="20">
 </div>
@@ -49,15 +49,19 @@ document.documentElement.dataset.theme=t;})();</script>
 <main class="wrap">
 <div class="term" data-reveal>
 <div class="term-bar"><i></i><i></i><i></i><span>captured error — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl err">npm install failed: npm error A complete log of this run can be found in: /tmp/opencode/mcphi-npm-cache/_logs/2026-12-05T15_27_41_605Z-debug-0.log</span></pre>
+<pre class="term-body"><span class="tl err">npm install failed: npm ERR! code EUNSUPPORTEDPROTOCOL</span><span class="tl mut">npm ERR! Unsupported URL Type &quot;workspace:&quot;: workspace:*</span><span class="tl mut">npm ERR! A complete log of this run can be found in:</span><span class="tl mut">npm ERR!     /tmp/opencode/mcphi-npm-cache/_logs/2026-12-07T05_31_11_813Z-debug-0.log</span></pre>
 </div><div class="term" data-reveal>
 <div class="term-bar"><i></i><i></i><i></i><span>harness errors — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl err">npm install failed: npm error A complete log of this run can be found in: /tmp/opencode/mcphi-npm-cache/_logs/2026-12-05T15_27_41_605Z-debug-0.log</span></pre>
+<pre class="term-body"><span class="tl err">npm install failed: npm ERR! code EUNSUPPORTEDPROTOCOL</span><span class="tl mut">npm ERR! Unsupported URL Type &quot;workspace:&quot;: workspace:*</span><span class="tl mut">npm ERR! A complete log of this run can be found in:</span><span class="tl mut">npm ERR!     /tmp/opencode/mcphi-npm-cache/_logs/2026-12-07T05_31_11_813Z-debug-0.log</span></pre>
 </div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>❌</td><td>1.06s</td><td>npm — npm install failed: npm error A complete log of this run can be found in: /tmp/opencode/mcphi-npm-cache/_logs/2026-12-05T15_27_41_605Z-debug-0.log
+<tbody><tr><td><code>install</code></td><td>❌</td><td>4.40s</td><td>npm — npm install failed: npm ERR! code EUNSUPPORTEDPROTOCOL
+npm ERR! Unsupported URL Type &quot;workspace:&quot;: workspace:*
+
+npm ERR! A complete log of this run can be found in:
+npm ERR!     /tmp/opencode/mcphi-npm-cache/_logs/2026-12-07T05_31_11_813Z-debug-0.log
 </td></tr></tbody></table>
 <p>Launch argv: <code></code>
 </p>
@@ -108,7 +112,7 @@ three ranked fixes, and one re-run — $19.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-06 15:29 UTC</p>
+generated 2026-12-07 05:41 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

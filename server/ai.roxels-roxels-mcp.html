@@ -41,7 +41,7 @@ document.documentElement.dataset.theme=t;})();</script>
 <div class="verdict-meta">
 <h1>Roxels</h1>
 <p class="tagline"><span class="mute">stage:</span> <code>handshake</code>
-<span class="dotsep">·</span> last tested <strong>2026-11-16</strong> · full run took 2.71s <span class="stale">stale — will be refreshed by the next daily run</span></p>
+<span class="dotsep">·</span> last tested <strong>2026-12-06</strong> · full run took 3.74s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.roxels-roxels-mcp.svg" alt="badge" width="208" height="20">
 </div>
@@ -55,13 +55,13 @@ document.documentElement.dataset.theme=t;})();</script>
 <pre class="term-body"><span class="tl err">handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</span></pre>
 </div><div class="term" data-reveal>
 <div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl mut">/python3.14/site-packages/roxels_mcp/__main__.py&quot;, line 7, in &lt;module&gt;</span><span class="tl mut">    from .server import create_server</span><span class="tl mut">  File &quot;/tmp/opencode/mcphi-runs/mcphi-run-nvyl0po5/venv/lib/python3.14/site-packages/roxels_mcp/server.py&quot;, line 8, in &lt;module&gt;</span><span class="tl mut">    from mcp.server.fastmcp import FastMCP</span><span class="tl mut">  File &quot;/tmp/opencode/mcphi-runs/mcphi-run-nvyl0po5/venv/lib/python3.14/site-packages/mcp/server/fastmcp.py&quot;, line 16, in &lt;module&gt;</span><span class="tl err">    raise ModuleNotFoundError(_MESSAGE, name=__name__)</span><span class="tl err">ModuleNotFoundError: No module named &#x27;mcp.server.fastmcp&#x27;. This is mcp 2.x, where FastMCP was renamed to MCPServer (from mcp.server.mcpserver import MCPServer) and other APIs changed; see the migration guide at https://py.sdk.modelcontextprotocol.io/v2/migration/#fastmcp-renamed-to-mcpserver or pin &#x27;mcp&lt;2&#x27; to keep running v1 code.</span></pre>
+<pre class="term-body"><span class="tl mut">/python3.14/site-packages/roxels_mcp/__main__.py&quot;, line 7, in &lt;module&gt;</span><span class="tl mut">    from .server import create_server</span><span class="tl mut">  File &quot;/tmp/opencode/mcphi-runs/mcphi-run-rhd1lo7_/venv/lib/python3.14/site-packages/roxels_mcp/server.py&quot;, line 8, in &lt;module&gt;</span><span class="tl mut">    from mcp.server.fastmcp import FastMCP</span><span class="tl mut">  File &quot;/tmp/opencode/mcphi-runs/mcphi-run-rhd1lo7_/venv/lib/python3.14/site-packages/mcp/server/fastmcp.py&quot;, line 16, in &lt;module&gt;</span><span class="tl err">    raise ModuleNotFoundError(_MESSAGE, name=__name__)</span><span class="tl err">ModuleNotFoundError: No module named &#x27;mcp.server.fastmcp&#x27;. This is mcp 2.x, where FastMCP was renamed to MCPServer (from mcp.server.mcpserver import MCPServer) and other APIs changed; see the migration guide at https://py.sdk.modelcontextprotocol.io/v2/migration/#fastmcp-renamed-to-mcpserver or pin &#x27;mcp&lt;2&#x27; to keep running v1 code.</span></pre>
 </div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>✅</td><td>1.06s</td><td>pypi:python -m</td></tr><tr><td><code>handshake</code></td><td>❌</td><td>–</td><td>handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</td></tr></tbody></table>
-<p>Launch argv: <code>/tmp/opencode/mcphi-runs/mcphi-run-nvyl0po5/venv/bin/python -m roxels_mcp</code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>0.51s</td><td>pypi:python -m</td></tr><tr><td><code>handshake</code></td><td>❌</td><td>–</td><td>handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</td></tr></tbody></table>
+<p>Launch argv: <code>/tmp/opencode/mcphi-runs/mcphi-run-rhd1lo7_/venv/bin/python -m roxels_mcp</code>
 </p>
 </div>
 <div class="card" data-reveal>
@@ -110,7 +110,7 @@ three ranked fixes, and one re-run — $19.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-06 15:29 UTC</p>
+generated 2026-12-07 05:41 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

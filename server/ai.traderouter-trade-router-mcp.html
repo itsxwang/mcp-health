@@ -41,7 +41,7 @@ document.documentElement.dataset.theme=t;})();</script>
 <div class="verdict-meta">
 <h1>ai.traderouter/trade-router-mcp</h1>
 <p class="tagline"><span class="mute">stage:</span> <code>call</code>
-<span class="dotsep">·</span> last tested <strong>2026-12-05</strong> · full run took 7.85s</p>
+<span class="dotsep">·</span> last tested <strong>2026-12-07</strong> · full run took 15.13s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.traderouter-trade-router-mcp.svg" alt="badge" width="208" height="20">
 </div>
@@ -49,13 +49,13 @@ document.documentElement.dataset.theme=t;})();</script>
 <main class="wrap">
 <div class="term" data-reveal>
 <div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl mut">[traderouter] WARN TRADEROUTER_PRIVATE_KEY not set — WS auth and auto-sign unavailable</span><span class="tl mut">[traderouter] INFO traderouter MCP server running (stdio)</span><span class="tl mut">node:internal/deps/undici/undici:6054</span><span class="tl mut">      return await WebAssembly.instantiate(mod, {</span><span class="tl mut">                               ^</span><span class="tl err">RangeError: WebAssembly.instantiate(): Out of memory: Cannot allocate Wasm memory for new instance</span><span class="tl mut">    at lazyllhttp (node:internal/deps/undici/undici:6054:32)</span><span class="tl mut">Node.js v22.23.5</span></pre>
+<pre class="term-body"><span class="tl mut">[traderouter] WARN TRADEROUTER_PRIVATE_KEY not set — WS auth and auto-sign unavailable</span><span class="tl mut">[traderouter] INFO traderouter MCP server running (stdio)</span><span class="tl mut">(node:11252) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.</span><span class="tl mut">(Use `node --trace-deprecation ...` to show where the warning was created)</span></pre>
 </div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>✅</td><td>7.07s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>0.38s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.01s</td><td></td></tr><tr><td><code>list_resources</code></td><td>❌</td><td>–</td><td>MCPError: Method not found</td></tr><tr><td><code>call</code></td><td>✅</td><td>0.06s</td><td>tool=get_holdings args={}</td></tr></tbody></table>
-<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-0ej2dxwt/node_modules/@traderouter/trade-router-mcp/trade-router-mcp.mjs</code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>14.53s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>0.45s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.01s</td><td></td></tr><tr><td><code>list_resources</code></td><td>❌</td><td>–</td><td>MCPError: Method not found</td></tr><tr><td><code>call</code></td><td>✅</td><td>0.07s</td><td>tool=get_holdings args={}</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-0iars_3r/node_modules/@traderouter/trade-router-mcp/trade-router-mcp.mjs</code>
 </p>
 </div>
 <div class="card" data-reveal>
@@ -122,7 +122,7 @@ three ranked fixes, and one re-run — $19.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-06 15:29 UTC</p>
+generated 2026-12-07 05:41 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>

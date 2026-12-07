@@ -41,7 +41,7 @@ document.documentElement.dataset.theme=t;})();</script>
 <div class="verdict-meta">
 <h1>Zils</h1>
 <p class="tagline"><span class="mute">stage:</span> <code>handshake</code>
-<span class="dotsep">·</span> last tested <strong>2026-12-06</strong> · full run took 13.20s</p>
+<span class="dotsep">·</span> last tested <strong>2026-12-07</strong> · full run took 2.32s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.zils-zils.svg" alt="badge" width="208" height="20">
 </div>
@@ -55,13 +55,13 @@ document.documentElement.dataset.theme=t;})();</script>
 <pre class="term-body"><span class="tl err">handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</span></pre>
 </div><div class="term" data-reveal>
 <div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl mut">e versions of zils-sdk to determine which version is compatible with other requirements. This could take a while.</span><span class="tl err">ERROR: Could not find a version that satisfies the requirement typesafe-sdk==0.7.2 (from zils-sdk) (from versions: none)</span><span class="tl err">ERROR: No matching distribution found for typesafe-sdk==0.7.2</span><span class="tl err">Zils setup failed: Command &#x27;[&#x27;/tmp/opencode/mcphi-runs/mcphi-run-s24btctr/.cache/zils/cli/0.4.22-38c21faabe95272f-py3.12/runtime/bin/python&#x27;, &#x27;-I&#x27;, &#x27;-m&#x27;, &#x27;pip&#x27;, &#x27;--isolated&#x27;, &#x27;--disable-pip-version-check&#x27;, &#x27;install&#x27;, &#x27;--no-input&#x27;, &#x27;--only-binary=:all:&#x27;, &#x27;--index-url&#x27;, &#x27;https://pypi.org/simple&#x27;, &#x27;/tmp/opencode/mcphi-runs/mcphi-run-s24btctr/node_modules/@zils/cli/vendor/zils_sdk-0.4.22-py3-none-any.whl&#x27;]&#x27; returned non-zero exit status 1.. Check Python&#x27;s venv/pip installation and network, then retry.</span></pre>
+<pre class="term-body"><span class="tl mut">Setting up Zils CLI dependencies (first use only)...</span><span class="tl mut">The virtual environment was not created successfully because ensurepip is not</span><span class="tl mut">available.  On Debian/Ubuntu systems, you need to install the python3-venv</span><span class="tl mut">package using the following command.</span><span class="tl mut">    apt install python3.14-venv</span><span class="tl mut">You may need to use sudo with that command.  After installing the python3-venv</span><span class="tl mut">package, recreate your virtual environment.</span><span class="tl mut">Failing command: /tmp/opencode/mcphi-runs/mcphi-run-51ud121t/.cache/zils/cli/0.4.22-38c21faabe95272f-py3.14/runtime/bin/python3</span><span class="tl err">Zils setup failed: /usr/bin/python3 cannot create a virtual environment (python3 -m venv failed). On Debian or Ubuntu run: sudo apt install python3-venv (or python3.X-venv for your Python), then retry. Check Python&#x27;s venv/pip installation and network, then retry.</span></pre>
 </div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>✅</td><td>1.07s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>❌</td><td>–</td><td>handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</td></tr></tbody></table>
-<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-s24btctr/node_modules/@zils/cli/bin/zils.cjs</code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>1.87s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>❌</td><td>–</td><td>handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-51ud121t/node_modules/@zils/cli/bin/zils.cjs</code>
 </p>
 </div>
 <div class="card" data-reveal>
@@ -110,7 +110,7 @@ three ranked fixes, and one re-run — $19.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-06 15:29 UTC</p>
+generated 2026-12-07 05:41 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>
