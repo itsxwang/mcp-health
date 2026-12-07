@@ -10,6 +10,9 @@ WT=/tmp/mcphi-ghp
 # /tmp is tmpfs: after a reboot the registered worktree path is gone but still
 # listed. Prune stale entries, then (re)create the checkout.
 git worktree prune
+# The local origin/gh-pages ref can be stale after the laptop is off while CI
+# publishes. Fetch it before resetting, otherwise the push is rejected.
+git fetch -q origin gh-pages
 git worktree add "$WT" gh-pages 2>/dev/null || {
   git worktree list | grep -q "$WT" || { echo "worktree add failed" >&2; exit 1; }; }
 ( cd "$WT" && git reset -q --hard origin/gh-pages )
