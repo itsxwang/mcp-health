@@ -5,3 +5,7 @@ data/results.db-journal
 data/specs/
 /site/
 node_modules/
+
+data/.last_daily_complete
+data/cron.log
+data/refresh.log
