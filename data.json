@@ -1,6 +1,6 @@
 {
  "generated_at": "2026-12-09T01:12:15Z",
- "base_url": "https://itsxwang.github.io/mcp-health",
+ "base_url": "https://vedanshio.github.io/mcp-health",
  "environment": {
   "net_isolation": "bubblewrap --unshare-net",
   "python": "3.14.4",

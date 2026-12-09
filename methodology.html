@@ -9,12 +9,12 @@
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fd">
 <meta property="og:title" content="Methodology — MCP Health Index">
 <meta property="og:description" content="How 359 MCP servers are smoke-tested: ephemeral install, isolated handshake, tool listing and one harmless call — plus what PASS does and does not prove.">
-<meta property="og:image" content="https://itsxwang.github.io/mcp-health/og/index.png">
+<meta property="og:image" content="https://vedanshio.github.io/mcp-health/og/index.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Methodology — MCP Health Index">
 <meta name="twitter:description" content="How 359 MCP servers are smoke-tested: ephemeral install, isolated handshake, tool listing and one harmless call — plus what PASS does and does not prove.">
-<meta name="twitter:image" content="https://itsxwang.github.io/mcp-health/og/index.png">
+<meta name="twitter:image" content="https://vedanshio.github.io/mcp-health/og/index.png">
 <title>Methodology — MCP Health Index</title>
 <link rel="preload" href="fonts/spacegrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -122,7 +122,7 @@ history →</a></p>
 <strong>Open a pre-filled GitHub issue</strong> with your package name; the daily workflow
 ingests open submission issues automatically, adds them to the queue, and tests them in the
 next batch — results appear on this site within ~24h. No signup, no cost.
-<div class="cta-row"><a class="btn btn-primary" href="https://github.com/itsxwang/mcp-health/issues/new?labels=server-submission&title=Server+test+request%3A+%3Cpackage+name%3E&body=%23%23%23%20MCP%20server%20submission%0A%0APackage%20registry%3A%20npm%20%20%20%20%20%20%20%20%20%20%20%20%3C%21--%20npm%20or%20pypi%20--%3E%0APackage%20name%3A%20%40scope/name%0AVersion%20%28optional%29%3A%0ARepository%20URL%3A%0ARequired%20env%20vars%20%28names%20only%29%3A%0ANotes%3A%0A%0A---%0ASubmitted%20via%20the%20MCP%20Health%20Index%20site.%20Open%20issues%20are%20ingested%20by%20the%20daily%0Aharness%20cron%20and%20tested%20in%20the%20next%20batch%20%E2%80%94%20check%20the%20server%27s%20page%20within%20~24h.">Open the submission form</a>
+<div class="cta-row"><a class="btn btn-primary" href="https://github.com/vedanshio/mcp-health/issues/new?labels=server-submission&title=Server+test+request%3A+%3Cpackage+name%3E&body=%23%23%23%20MCP%20server%20submission%0A%0APackage%20registry%3A%20npm%20%20%20%20%20%20%20%20%20%20%20%20%3C%21--%20npm%20or%20pypi%20--%3E%0APackage%20name%3A%20%40scope/name%0AVersion%20%28optional%29%3A%0ARepository%20URL%3A%0ARequired%20env%20vars%20%28names%20only%29%3A%0ANotes%3A%0A%0A---%0ASubmitted%20via%20the%20MCP%20Health%20Index%20site.%20Open%20issues%20are%20ingested%20by%20the%20daily%0Aharness%20cron%20and%20tested%20in%20the%20next%20batch%20%E2%80%94%20check%20the%20server%27s%20page%20within%20~24h.">Open the submission form</a>
 <a class="btn btn-ghost" href="summary.html">Exact run environment</a></div>
 </div>
 
@@ -141,8 +141,8 @@ the exact captured error;</li>
 </ul>
 <p><strong>Do not send secrets or private keys</strong> — env names and placeholders only.
 You get a self-contained HTML report by email within 2 business days. One re-run after you ship a fix is included.</p>
-<div class="cta-row"><a class="btn btn-primary" href="https://itsxwang.github.io/cash-register/tools/mcp-private-report/checkout.html">Buy the private report — $19</a>
-<a class="btn btn-ghost" href="mailto:xion.dev7@gmail.com?subject=MCP%20private%20report%20question">Ask a question first</a></div>
+<div class="cta-row"><a class="btn btn-primary" href="https://vedanshio.github.io/cash-register/tools/mcp-private-report/checkout.html">Buy the private report — $19</a>
+<a class="btn btn-ghost" href="mailto:vedansh.desk@gmail.com?subject=MCP%20private%20report%20question">Ask a question first</a></div>
 <p class="hint"><a href="sample-private-report.html">See a real sample report →</a> (public package, actual error output).</p>
 </div>
 
@@ -156,7 +156,7 @@ Anthropic, and not part of the Model Context Protocol project.</p></details>
 (ephemeral installs, resource limits, no secrets, hard kill, own process group) on a
 throwaway machine. See the "Isolation that exists" and "does NOT protect against"
 sections above, plus the SAFETY section in the repo's
-<a href="https://github.com/itsxwang/mcp-health#readme">README</a>. There is no perfect
+<a href="https://github.com/vedanshio/mcp-health#readme">README</a>. There is no perfect
 sandbox here; the honest answer is "limits + throwaway environment", not "safety".</p></details>
 <details><summary>Why did my server fail?</summary>
 <p>Every server's page shows the exact captured error and the server's stderr tail from
@@ -165,9 +165,9 @@ causes: (1) the package requires API keys at boot, (2) the package is a CLI tool
 than a stdio MCP server (prints usage and exits), (3) declared bin/entrypoint doesn't
 resolve, (4) it needs services (databases, daemons, browsers) we don't provide.</p></details>
 <details><summary>How do I get a re-test?</summary>
-<p><a href="https://github.com/itsxwang/mcp-health/issues/new?labels=server-submission&title=Server+test+request%3A+%3Cpackage+name%3E&body=%23%23%23%20MCP%20server%20submission%0A%0APackage%20registry%3A%20npm%20%20%20%20%20%20%20%20%20%20%20%20%3C%21--%20npm%20or%20pypi%20--%3E%0APackage%20name%3A%20%40scope/name%0AVersion%20%28optional%29%3A%0ARepository%20URL%3A%0ARequired%20env%20vars%20%28names%20only%29%3A%0ANotes%3A%0A%0A---%0ASubmitted%20via%20the%20MCP%20Health%20Index%20site.%20Open%20issues%20are%20ingested%20by%20the%20daily%0Aharness%20cron%20and%20tested%20in%20the%20next%20batch%20%E2%80%94%20check%20the%20server%27s%20page%20within%20~24h.">Open the submission form</a> with your package name — open
+<p><a href="https://github.com/vedanshio/mcp-health/issues/new?labels=server-submission&title=Server+test+request%3A+%3Cpackage+name%3E&body=%23%23%23%20MCP%20server%20submission%0A%0APackage%20registry%3A%20npm%20%20%20%20%20%20%20%20%20%20%20%20%3C%21--%20npm%20or%20pypi%20--%3E%0APackage%20name%3A%20%40scope/name%0AVersion%20%28optional%29%3A%0ARepository%20URL%3A%0ARequired%20env%20vars%20%28names%20only%29%3A%0ANotes%3A%0A%0A---%0ASubmitted%20via%20the%20MCP%20Health%20Index%20site.%20Open%20issues%20are%20ingested%20by%20the%20daily%0Aharness%20cron%20and%20tested%20in%20the%20next%20batch%20%E2%80%94%20check%20the%20server%27s%20page%20within%20~24h.">Open the submission form</a> with your package name — open
 issues are ingested by the daily cron and re-queued automatically. For urgent re-tests,
-email <a href="mailto:xion.dev7@gmail.com">xion.dev7@gmail.com</a>.</p></details>
+email <a href="mailto:vedansh.desk@gmail.com">vedansh.desk@gmail.com</a>.</p></details>
 </main>
 <footer><div class="wrap">
 <nav class="foot-nav">
@@ -175,7 +175,7 @@ email <a href="mailto:xion.dev7@gmail.com">xion.dev7@gmail.com</a>.</p></details
 <a href="methodology.html">Methodology</a>
 <a href="badges.html">Badges</a>
 <a href="summary.html">Run environment</a>
-<a href="mailto:xion.dev7@gmail.com">xion.dev7@gmail.com</a>
+<a href="mailto:vedansh.desk@gmail.com">vedansh.desk@gmail.com</a>
 </nav>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
