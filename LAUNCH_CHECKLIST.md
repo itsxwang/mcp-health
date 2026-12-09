@@ -6,7 +6,7 @@ only, revenue in BTC/SOL/USDT via the separate crypto checkout project.
 
 ## 1. Deploy the static site to GitHub Pages (free)
 
-Live at **https://itsxwang.github.io/mcp-health/** — deployed from the `gh-pages`
+Live at **https://vedanshio.github.io/mcp-health/** — deployed from the `gh-pages`
 branch (orphan branch containing only the built site + `.nojekyll`).
 
 Deploy pattern (what the daily workflow automates):

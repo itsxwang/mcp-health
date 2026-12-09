@@ -38,9 +38,9 @@ from harness import badges, db  # noqa: E402
 FONTS_DIR = Path(__file__).resolve().parent / "assets" / "fonts"
 FONT_FILES = ("inter-var.woff2", "jetbrainsmono-var.woff2", "spacegrotesk-var.woff2")
 
-DEFAULT_BASE = "https://itsxwang.github.io/mcp-health"
-GITHUB_REPO = "itsxwang/mcp-health"
-CONTACT_EMAIL = "xion.dev7@gmail.com"
+DEFAULT_BASE = "https://vedanshio.github.io/mcp-health"
+GITHUB_REPO = "vedanshio/mcp-health"
+CONTACT_EMAIL = "vedansh.desk@gmail.com"
 STALE_DAYS = 7
 
 SUBMIT_BODY = """### MCP server submission
@@ -371,7 +371,7 @@ see <a href="methodology.html">exactly how</a>.</p>
 <a class="btn btn-ghost" href="methodology.html">Read the methodology</a>
 </div>
 <p class="subnote">Server author with a config-dependent server?
-<a href="https://itsxwang.github.io/cash-register/tools/mcp-private-report/checkout.html">Get a private, config-aware run — $19</a>.</p>
+<a href="https://vedanshio.github.io/cash-register/tools/mcp-private-report/checkout.html">Get a private, config-aware run — $19</a>.</p>
 </div></header>
 <main class="wrap">
 <div class="card table-card">
@@ -515,7 +515,7 @@ the exact captured error;</li>
 </ul>
 <p><strong>Do not send secrets or private keys</strong> — env names and placeholders only.
 You get a self-contained HTML report by email within 2 business days. One re-run after you ship a fix is included.</p>
-<div class="cta-row"><a class="btn btn-primary" href="https://itsxwang.github.io/cash-register/tools/mcp-private-report/checkout.html">Buy the private report — $19</a>
+<div class="cta-row"><a class="btn btn-primary" href="https://vedanshio.github.io/cash-register/tools/mcp-private-report/checkout.html">Buy the private report — $19</a>
 <a class="btn btn-ghost" href="mailto:{CONTACT_EMAIL}?subject=MCP%20private%20report%20question">Ask a question first</a></div>
 <p class="hint"><a href="sample-private-report.html">See a real sample report →</a> (public package, actual error output).</p>
 </div>
@@ -819,7 +819,7 @@ run, or email <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a>.</p>
 <p class="subnote">Need this exact pipeline run with your own non-secret configuration?
 A private, config-aware report includes stage timings, the captured stderr, the tool list,
 three ranked fixes, and one re-run — $19.</p>
-<div class="cta-row"><a class="btn btn-primary" href="https://itsxwang.github.io/cash-register/tools/mcp-private-report/checkout.html">Private run — $19</a>
+<div class="cta-row"><a class="btn btn-primary" href="https://vedanshio.github.io/cash-register/tools/mcp-private-report/checkout.html">Private run — $19</a>
 <a class="btn btn-ghost" href="../index.html">← back to the index</a></div>
 </div>
 </main>'''

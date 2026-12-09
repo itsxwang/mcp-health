@@ -25,7 +25,7 @@ from pathlib import Path
 
 from . import db, spec as specmod
 
-DEFAULT_REPO = "itsxwang/mcp-health"
+DEFAULT_REPO = "vedanshio/mcp-health"
 UA = "mcp-health-index/0.1 (issue intake)"
 NPM_NAME = re.compile(r"^(@[a-z0-9-~][a-z0-9-._~]*/)?[a-z0-9-~][a-z0-9-._~]*$")
 PYPI_NAME = re.compile(r"^[A-Za-z0-9]([A-Za-z0-9._-]*[A-Za-z0-9])?$")

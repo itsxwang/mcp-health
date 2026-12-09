@@ -468,7 +468,7 @@ def render(result: dict, spec: dict, client: str, sample: bool = False) -> str:
 <footer>
   <button class="print" onclick="window.print()">Print / Save as PDF</button>
   <div>Prepared {esc(now)} for {esc(client) if client else 'the purchasing team'}.</div>
-  <div>MCP Health Index · private config-aware report · support: <a href="mailto:xion.dev7@gmail.com">xion.dev7@gmail.com</a></div>
+  <div>MCP Health Index · private config-aware report · support: <a href="mailto:vedansh.desk@gmail.com">vedansh.desk@gmail.com</a></div>
   <div>Results are specific to the pinned version and configuration supplied. This is a smoke test, not a security audit.</div>
 </footer>
 </div>

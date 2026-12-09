@@ -145,14 +145,14 @@ runs untrusted code on purpose; here is exactly what is and isn't contained.
 ## Reproduce
 
 See `LAUNCH_CHECKLIST.md` (§Daily operation). Live site:
-https://itsxwang.github.io/mcp-health/ · submit your server via a pre-filled
-[GitHub issue](https://github.com/itsxwang/mcp-health/issues/new?labels=server-submission).
+https://vedanshio.github.io/mcp-health/ · submit your server via a pre-filled
+[GitHub issue](https://github.com/vedanshio/mcp-health/issues/new?labels=server-submission).
 Requirements: Python ≥3.10 (the official `mcp` SDK is the only pinned runtime dep),
 Node/npm for npm candidates, `uv` for PyPI candidates, network access.
 
 ## Contact
 
-xion.dev7@gmail.com · not affiliated with Anthropic or the Model Context Protocol project.
+vedansh.desk@gmail.com · not affiliated with Anthropic or the Model Context Protocol project.
 
 ## License
 
@@ -160,7 +160,7 @@ MIT. Test results are facts about public packages; publish freely with attributi
 
 ## Related projects
 
-- **Citation Monitor** — weekly AI-visibility digests ($19/mo, crypto-only): https://itsxwang.github.io/citation-monitor/
-- **Cash Register** — the static crypto-checkout stack that sells our tools (BTC/ETH/SOL, keyless on-chain confirmation): https://itsxwang.github.io/cash-register/
+- **Citation Monitor** — weekly AI-visibility digests ($19/mo, crypto-only): https://vedanshio.github.io/citation-monitor/
+- **Cash Register** — the static crypto-checkout stack that sells our tools (BTC/ETH/SOL, keyless on-chain confirmation): https://vedanshio.github.io/cash-register/
 
-Contact: xion.dev7@gmail.com
+Contact: vedansh.desk@gmail.com

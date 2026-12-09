@@ -68,10 +68,10 @@ Every report has a test date and is marked stale after 7 days. The daily run re-
 
 You can browse the results, filter by status or source, and see the exact error for every server:
 
-**https://itsxwang.github.io/mcp-health/**
+**https://vedanshio.github.io/mcp-health/**
 
 If you maintain an MCP server, you can submit it for testing. If you want to see how your server behaves with zero configuration, that's exactly what the index measures.
 
-Methodology, including the resource limits and the call-selection rules: **https://itsxwang.github.io/mcp-health/methodology.html**
+Methodology, including the resource limits and the call-selection rules: **https://vedanshio.github.io/mcp-health/methodology.html**
 
 If you've been burned by an MCP server that looked fine in the README and died on `npx`, I'd like to hear which one — and whether the failure was credentials or something more interesting.
