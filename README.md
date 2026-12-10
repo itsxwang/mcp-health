@@ -161,6 +161,6 @@ MIT. Test results are facts about public packages; publish freely with attributi
 ## Related projects
 
 - **Citation Monitor** — weekly AI-visibility digests ($19/mo, crypto-only): https://vedanshio.github.io/citation-monitor/
-- **Cash Register** — the static crypto-checkout stack that sells our tools (BTC/ETH/SOL, keyless on-chain confirmation): https://vedanshio.github.io/cash-register/
+- **CiteSignal** — the static crypto-checkout stack and AI-visibility audit store (BTC/ETH/SOL, keyless on-chain confirmation): https://vedanshio.github.io/cash-register/
 
 Contact: vedansh.desk@gmail.com
