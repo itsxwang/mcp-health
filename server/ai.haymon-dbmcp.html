@@ -41,7 +41,7 @@ document.documentElement.dataset.theme=t;})();</script>
 <div class="verdict-meta">
 <h1>ai.haymon/dbmcp</h1>
 <p class="tagline"><span class="mute">stage:</span> <code>list_tools</code>
-<span class="dotsep">·</span> last tested <strong>2026-12-10</strong> · full run took 10.08s</p>
+<span class="dotsep">·</span> last tested <strong>2026-12-06</strong> · full run took 4.12s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.haymon-dbmcp.svg" alt="badge" width="208" height="20">
 </div>
@@ -49,13 +49,13 @@ document.documentElement.dataset.theme=t;})();</script>
 <main class="wrap">
 <div class="term" data-reveal>
 <div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl mut"> version: &quot;0.1.0&quot;, description: None, icons: None, website_url: None } })</span><span class="tl mut">2026-12-10T17:30:22.623746Z  INFO serve_inner: rmcp::service: received notification notification=InitializedNotification(NotificationNoParam { method: InitializedNotificationMethod, extensions: Extensions })</span><span class="tl mut">2026-12-10T17:30:22.623783Z  INFO serve_inner: rmcp::handler::server: client initialized</span><span class="tl err">2026-12-10T17:30:22.626892Z  WARN serve_inner: rmcp::service: response error id=3 error=ErrorData { code: ErrorCode(-32601), message: &quot;resources/list&quot;, data: None }</span><span class="tl mut">2026-12-10T17:30:22.627744Z  INFO serve_inner: rmcp::service: input stream terminated</span><span class="tl mut">2026-12-10T17:30:22.627772Z  INFO serve_inner: rmcp::service: serve finished quit_reason=Closed</span><span class="tl mut">2026-12-10T17:30:22.627871Z  INFO dbmcp_cli::server: All connection pools closed.</span></pre>
+<pre class="term-body"><span class="tl mut"> version: &quot;0.1.0&quot;, description: None, icons: None, website_url: None } })</span><span class="tl mut">2026-12-06T19:50:16.726716Z  INFO serve_inner: rmcp::service: received notification notification=InitializedNotification(NotificationNoParam { method: InitializedNotificationMethod, extensions: Extensions })</span><span class="tl mut">2026-12-06T19:50:16.726802Z  INFO serve_inner: rmcp::handler::server: client initialized</span><span class="tl err">2026-12-06T19:50:16.732969Z  WARN serve_inner: rmcp::service: response error id=3 error=ErrorData { code: ErrorCode(-32601), message: &quot;resources/list&quot;, data: None }</span><span class="tl mut">2026-12-06T19:50:16.735072Z  INFO serve_inner: rmcp::service: input stream terminated</span><span class="tl mut">2026-12-06T19:50:16.735111Z  INFO serve_inner: rmcp::service: serve finished quit_reason=Closed</span><span class="tl mut">2026-12-06T19:50:16.735317Z  INFO dbmcp_cli::server: All connection pools closed.</span></pre>
 </div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>✅</td><td>9.87s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>0.15s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.00s</td><td></td></tr><tr><td><code>list_resources</code></td><td>❌</td><td>–</td><td>MCPError: resources/list</td></tr><tr><td><code>call</code></td><td>⏭</td><td>–</td><td>tool= args={} — no read-only-looking tool name found; call skipped by policy</td></tr></tbody></table>
-<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-03nx18i6/node_modules/@haymon-ai/dbmcp/bin/dbmcp.js</code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>3.72s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>✅</td><td>0.28s</td><td></td></tr><tr><td><code>list_tools</code></td><td>✅</td><td>0.01s</td><td></td></tr><tr><td><code>list_resources</code></td><td>❌</td><td>–</td><td>MCPError: resources/list</td></tr><tr><td><code>call</code></td><td>⏭</td><td>–</td><td>tool= args={} — no read-only-looking tool name found; call skipped by policy</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-3l9cq4v4/node_modules/@haymon-ai/dbmcp/bin/dbmcp.js</code>
 </p>
 </div>
 <div class="card" data-reveal>
@@ -122,7 +122,7 @@ three ranked fixes, and one re-run — $19.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-10 17:32 UTC</p>
+generated 2026-12-10 22:18 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>
