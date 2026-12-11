@@ -46,7 +46,16 @@ def badge_svg(status: str, tool_count: int | None, call_s: float | None, stage: 
 </svg>'''
 
 
-def badge_markdown(base_url: str, slug: str) -> str:
+def badge_markdown(base_url: str, slug: str, status: str | None = None,
+                   stage: str | None = None) -> str:
     url = base_url.rstrip("/")
-    return (f"[![MCP Health: PASS](<{url}/badges/{slug}.svg>)]"
+    if status == "pass":
+        alt = "MCP Health: PASS"
+    elif status in ("partial", "fail"):
+        alt = f"MCP Health: {status.upper()}" + (f" · {stage}" if stage else "")
+    elif status == "untested":
+        alt = "MCP Health: UNTESTED"
+    else:
+        alt = "MCP Health"
+    return (f"[![{alt}](<{url}/badges/{slug}.svg>)]"
             f"(<{url}/server/{slug}.html>)")

@@ -556,7 +556,7 @@ def badges_page(rows, out: Path, base: str) -> None:
     top = sorted(tested, key=lambda r: (-(r["stars"] or 0), r["name"]))[:30]
     gallery = []
     for r in top:
-        md = badges.badge_markdown(base, r["slug"])
+        md = badges.badge_markdown(base, r["slug"], r["status"], r["stage"])
         gallery.append(f'''<div class="badge-card">
 <img src="badges/{esc(r['slug'])}.svg" alt="{esc(r['title'])} badge" loading="lazy">
 <div class="sub">{esc(r['title'] or r['slug'])} · {STATUS_LABEL.get(r['status'] or 'untested', 'UNTESTED')}</div>
@@ -575,7 +575,7 @@ boots and answers.</p>
 <div class="card" data-reveal>
 <h3>How to embed</h3>
 <p>Copy the markdown below into your README (replace the URL with your server's badge):</p>
-<pre class="call">[![MCP Health: PASS](&lt;{base}/badges/YOUR-SLUG.svg&gt;)](&lt;{base}/server/YOUR-SLUG.html&gt;)</pre>
+<pre class="call">[![MCP Health](&lt;{base}/badges/YOUR-SLUG.svg&gt;)](&lt;{base}/server/YOUR-SLUG.html&gt;)</pre>
 <p>Or plain HTML:</p>
 <pre class="call">&lt;a href="{base}/server/YOUR-SLUG.html"&gt;&lt;img src="{base}/badges/YOUR-SLUG.svg" alt="MCP Health" width="208" height="20"&gt;&lt;/a&gt;</pre>
 <p class="subnote">Badges are static SVG files regenerated on each daily run — no JS, no
@@ -701,7 +701,7 @@ def detail_page(r, out: Path, base: str) -> None:
         f"<tr><td><code>{esc(t['name'])}</code></td><td>{esc(t.get('description') or '')}</td>"
         f"<td><code>{esc(', '.join(t.get('required_args') or []))}</code></td></tr>"
         for t in tools[:40])
-    md = badges.badge_markdown(base, slug)
+    md = badges.badge_markdown(base, slug, r["status"], r["stage"])
     html_snippet = (f'<a href="{abs_url(f"server/{slug}.html", base)}">'
                     f'<img src="{abs_url(f"badges/{slug}.svg", base)}" alt="MCP Health" '
                     f'width="208" height="20"></a>')
