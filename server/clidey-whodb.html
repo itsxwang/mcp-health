@@ -41,7 +41,7 @@ document.documentElement.dataset.theme=t;})();</script>
 <div class="verdict-meta">
 <h1>whodb</h1>
 <p class="tagline"><span class="mute">stage:</span> <code>handshake</code>
-<span class="dotsep">·</span> last tested <strong>2026-12-06</strong> · full run took 16.28s</p>
+<span class="dotsep">·</span> last tested <strong>2026-12-12</strong> · full run took 46.58s</p>
 </div>
 <img class="verdict-badge" src="../badges/clidey-whodb.svg" alt="badge" width="208" height="20">
 </div>
@@ -55,13 +55,13 @@ document.documentElement.dataset.theme=t;})();</script>
 <pre class="term-body"><span class="tl err">handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</span></pre>
 </div><div class="term" data-reveal>
 <div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl err">shared library: dlopen error for /tmp/opencode/mcphi-runs/mcphi-run-ux07x3r3/node_modules/@clidey/whodb-cli-linux-x64/bin/libbaml_cffi-x86_64-unknown-linux-gnu.so: /tmp/opencode/mcphi-runs/mcphi-run-ux07x3r3/node_modules/@clidey/whodb-cli-linux-x64/bin/libbaml_cffi-x86_64-unknown-linux-gnu.so: failed to map segment from shared object</span><span class="tl mut">goroutine 1 [running]:</span><span class="tl mut">github.com/boundaryml/baml/engine/language_client_go/baml_go.init.0.func1()</span><span class="tl mut">	github.com/boundaryml/baml@v0.226.2/engine/language_client_go/baml_go/lib_common.go:110 +0x54</span><span class="tl mut">sync.(*Once).doSlow(0x26?, 0xec0524bef30?)</span><span class="tl mut">	sync/once.go:78 +0xab</span><span class="tl mut">sync.(*Once).Do(...)</span><span class="tl mut">	sync/once.go:69</span><span class="tl mut">github.com/boundaryml/baml/engine/language_client_go/baml_go.init.0()</span><span class="tl mut">	github.com/boundaryml/baml@v0.226.2/engine/language_client_go/baml_go/lib_common.go:107 +0x31</span></pre>
+<pre class="term-body"><span class="tl err">hared library: dlopen error for /tmp/opencode/mcphi-runs/mcphi-run-izgpe_rs/node_modules/@clidey/whodb-cli-linux-x64/bin/libbaml_cffi-x86_64-unknown-linux-gnu.so: /tmp/opencode/mcphi-runs/mcphi-run-izgpe_rs/node_modules/@clidey/whodb-cli-linux-x64/bin/libbaml_cffi-x86_64-unknown-linux-gnu.so: failed to map segment from shared object</span><span class="tl mut">goroutine 1 [running]:</span><span class="tl mut">github.com/boundaryml/baml/engine/language_client_go/baml_go.init.0.func1()</span><span class="tl mut">	github.com/boundaryml/baml@v0.226.2/engine/language_client_go/baml_go/lib_common.go:110 +0x54</span><span class="tl mut">sync.(*Once).doSlow(0x26?, 0x19c05a0e4600?)</span><span class="tl mut">	sync/once.go:78 +0xab</span><span class="tl mut">sync.(*Once).Do(...)</span><span class="tl mut">	sync/once.go:69</span><span class="tl mut">github.com/boundaryml/baml/engine/language_client_go/baml_go.init.0()</span><span class="tl mut">	github.com/boundaryml/baml@v0.226.2/engine/language_client_go/baml_go/lib_common.go:107 +0x31</span></pre>
 </div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>✅</td><td>13.97s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>❌</td><td>–</td><td>handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</td></tr></tbody></table>
-<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-ux07x3r3/node_modules/whodb/bin/whodb</code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>46.20s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>❌</td><td>–</td><td>handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-izgpe_rs/node_modules/whodb/bin/whodb</code>
 </p>
 </div>
 <div class="card" data-reveal>
@@ -110,7 +110,7 @@ three ranked fixes, and one re-run — $19.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-11 23:10 UTC</p>
+generated 2026-12-12 06:04 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>
